@@ -1,0 +1,1280 @@
+[
+  {
+    "id": "openai-academy",
+    "title": "OpenAI Academy",
+    "provider": "OpenAI",
+    "type": "learning hub",
+    "url": "https://academy.openai.com/",
+    "level": [
+      "student",
+      "junior",
+      "mid",
+      "senior",
+      "lead",
+      "manager",
+      "founder"
+    ],
+    "track_ids": [
+      "*"
+    ],
+    "category_ids": [],
+    "duration": "Self-paced",
+    "outcome": "Build practical AI literacy through public training, examples and events.",
+    "last_reviewed": "2026-07-25"
+  },
+  {
+    "id": "openai-prompting",
+    "title": "OpenAI Prompt Engineering Guide",
+    "provider": "OpenAI",
+    "type": "guide",
+    "url": "https://developers.openai.com/api/docs/guides/prompt-engineering",
+    "level": [
+      "student",
+      "junior",
+      "mid",
+      "senior",
+      "lead",
+      "manager",
+      "founder"
+    ],
+    "track_ids": [
+      "*"
+    ],
+    "category_ids": [],
+    "duration": "45–90 minutes",
+    "outcome": "Write clearer instructions, constraints, examples and verification criteria.",
+    "last_reviewed": "2026-07-25"
+  },
+  {
+    "id": "elements-of-ai",
+    "title": "Elements of AI",
+    "provider": "University of Helsinki & MinnaLearn",
+    "type": "self-paced course",
+    "url": "https://www.elementsofai.com/",
+    "level": [
+      "student",
+      "junior",
+      "mid",
+      "senior",
+      "lead",
+      "manager",
+      "founder"
+    ],
+    "track_ids": [
+      "*"
+    ],
+    "category_ids": [],
+    "duration": "Approximately 30 hours",
+    "outcome": "Understand core AI concepts, limitations and societal implications without requiring programming.",
+    "last_reviewed": "2026-07-25"
+  },
+  {
+    "id": "ibm-ai-fundamentals",
+    "title": "Artificial Intelligence Fundamentals",
+    "provider": "IBM SkillsBuild",
+    "type": "self-paced course",
+    "url": "https://skillsbuild.org/students/course-catalog/artificial-intelligence",
+    "level": [
+      "student",
+      "junior",
+      "mid",
+      "senior",
+      "lead",
+      "manager",
+      "founder"
+    ],
+    "track_ids": [
+      "*"
+    ],
+    "category_ids": [],
+    "duration": "Several hours",
+    "outcome": "Develop foundational AI literacy and responsible-use awareness.",
+    "last_reviewed": "2026-07-25"
+  },
+  {
+    "id": "nist-ai-rmf",
+    "title": "NIST AI Risk Management Framework",
+    "provider": "NIST",
+    "type": "framework",
+    "url": "https://www.nist.gov/itl/ai-risk-management-framework",
+    "level": [
+      "student",
+      "junior",
+      "mid",
+      "senior",
+      "lead",
+      "manager",
+      "founder"
+    ],
+    "track_ids": [
+      "*"
+    ],
+    "category_ids": [],
+    "duration": "2–5 hours",
+    "outcome": "Learn a practical structure for governing, mapping, measuring and managing AI risk.",
+    "last_reviewed": "2026-07-25"
+  },
+  {
+    "id": "canada-guide-generative-ai",
+    "title": "Guide on the Use of Generative AI",
+    "provider": "Government of Canada",
+    "type": "public-sector guide",
+    "url": "https://www.canada.ca/en/government/system/digital-government/digital-government-innovations/responsible-use-ai/guide-use-generative-ai.html",
+    "level": [
+      "student",
+      "junior",
+      "mid",
+      "senior",
+      "lead",
+      "manager",
+      "founder"
+    ],
+    "track_ids": [
+      "*"
+    ],
+    "category_ids": [],
+    "duration": "60–120 minutes",
+    "outcome": "Understand privacy, security, bias, transparency and human-review considerations for professional AI use.",
+    "last_reviewed": "2026-07-25"
+  },
+  {
+    "id": "openai-code-generation",
+    "title": "OpenAI Code Generation Guide",
+    "provider": "OpenAI",
+    "type": "guide",
+    "url": "https://developers.openai.com/api/docs/guides/code-generation",
+    "level": [
+      "junior",
+      "mid",
+      "senior",
+      "lead",
+      "manager",
+      "founder"
+    ],
+    "track_ids": [],
+    "category_ids": [
+      "technology-data"
+    ],
+    "duration": "45–90 minutes",
+    "outcome": "Understand reliable patterns for AI-assisted software development.",
+    "last_reviewed": "2026-07-25"
+  },
+  {
+    "id": "github-skills",
+    "title": "GitHub Skills: Learn with Interactive Repositories",
+    "provider": "GitHub",
+    "type": "hands-on course",
+    "url": "https://skills.github.com/",
+    "level": [
+      "student",
+      "junior",
+      "mid",
+      "senior",
+      "lead",
+      "manager",
+      "founder"
+    ],
+    "track_ids": [],
+    "category_ids": [
+      "technology-data"
+    ],
+    "duration": "1–4 hours per module",
+    "outcome": "Practice version control, pull requests, automation and secure collaboration.",
+    "last_reviewed": "2026-07-25"
+  },
+  {
+    "id": "microsoft-ai-assisted-development",
+    "title": "Get Started with AI-Assisted Development",
+    "provider": "Microsoft Learn",
+    "type": "learning path",
+    "url": "https://learn.microsoft.com/en-us/training/paths/accelerate-app-development-using-github-copilot/",
+    "level": [
+      "student",
+      "junior",
+      "mid",
+      "senior",
+      "lead",
+      "manager",
+      "founder"
+    ],
+    "track_ids": [],
+    "category_ids": [
+      "technology-data"
+    ],
+    "duration": "Several hours",
+    "outcome": "Practice using an AI coding assistant while retaining review and engineering judgment.",
+    "last_reviewed": "2026-07-25"
+  },
+  {
+    "id": "owasp-top-ten",
+    "title": "OWASP Top 10",
+    "provider": "OWASP Foundation",
+    "type": "security guide",
+    "url": "https://owasp.org/www-project-top-ten/",
+    "level": [
+      "student",
+      "junior",
+      "mid",
+      "senior",
+      "lead",
+      "manager",
+      "founder"
+    ],
+    "track_ids": [],
+    "category_ids": [
+      "technology-data"
+    ],
+    "duration": "2–4 hours",
+    "outcome": "Recognize common web-application risks that generated code can introduce or overlook.",
+    "last_reviewed": "2026-07-25"
+  },
+  {
+    "id": "google-sre-book",
+    "title": "Site Reliability Engineering Book",
+    "provider": "Google",
+    "type": "open book",
+    "url": "https://sre.google/sre-book/table-of-contents/",
+    "level": [
+      "student",
+      "junior",
+      "mid",
+      "senior",
+      "lead",
+      "manager",
+      "founder"
+    ],
+    "track_ids": [
+      "software-developer",
+      "web-app-developer",
+      "it-support",
+      "engineering-leader"
+    ],
+    "category_ids": [],
+    "duration": "Selected chapters: 4–10 hours",
+    "outcome": "Build reliability, monitoring, incident and operational judgment beyond code generation.",
+    "last_reviewed": "2026-07-25"
+  },
+  {
+    "id": "cs50-python",
+    "title": "CS50's Introduction to Programming with Python",
+    "provider": "Harvard University",
+    "type": "open course",
+    "url": "https://cs50.harvard.edu/python/",
+    "level": [
+      "student",
+      "junior",
+      "mid",
+      "senior",
+      "lead",
+      "manager",
+      "founder"
+    ],
+    "track_ids": [
+      "software-developer",
+      "qa-test-engineer",
+      "it-support",
+      "cs-student"
+    ],
+    "category_ids": [],
+    "duration": "Self-paced, multi-week",
+    "outcome": "Strengthen programming fundamentals so AI output can be understood and debugged.",
+    "last_reviewed": "2026-07-25"
+  },
+  {
+    "id": "full-stack-open",
+    "title": "Full Stack Open",
+    "provider": "University of Helsinki",
+    "type": "open course",
+    "url": "https://fullstackopen.com/en/",
+    "level": [
+      "student",
+      "junior",
+      "mid",
+      "senior",
+      "lead",
+      "manager",
+      "founder"
+    ],
+    "track_ids": [
+      "software-developer",
+      "web-app-developer",
+      "cs-student"
+    ],
+    "category_ids": [],
+    "duration": "Self-paced, multi-week",
+    "outcome": "Build complete modern web applications with testing, APIs and deployment concepts.",
+    "last_reviewed": "2026-07-25"
+  },
+  {
+    "id": "mdn-javascript-guide",
+    "title": "JavaScript Guide",
+    "provider": "MDN Web Docs",
+    "type": "reference and tutorial",
+    "url": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide",
+    "level": [
+      "student",
+      "junior",
+      "mid",
+      "senior",
+      "lead",
+      "manager",
+      "founder"
+    ],
+    "track_ids": [
+      "software-developer",
+      "web-app-developer",
+      "mobile-developer",
+      "qa-test-engineer",
+      "cs-student"
+    ],
+    "category_ids": [],
+    "duration": "Self-paced",
+    "outcome": "Build durable JavaScript understanding for reviewing generated front-end code.",
+    "last_reviewed": "2026-07-25"
+  },
+  {
+    "id": "fastapi-tutorial",
+    "title": "FastAPI Tutorial",
+    "provider": "FastAPI",
+    "type": "official tutorial",
+    "url": "https://fastapi.tiangolo.com/tutorial/",
+    "level": [
+      "student",
+      "junior",
+      "mid",
+      "senior",
+      "lead",
+      "manager",
+      "founder"
+    ],
+    "track_ids": [
+      "software-developer",
+      "web-app-developer",
+      "qa-test-engineer",
+      "cs-student"
+    ],
+    "category_ids": [],
+    "duration": "4–10 hours",
+    "outcome": "Build and understand typed Python APIs rather than relying on opaque generated code.",
+    "last_reviewed": "2026-07-25"
+  },
+  {
+    "id": "pytest-getting-started",
+    "title": "pytest Getting Started",
+    "provider": "pytest project",
+    "type": "official tutorial",
+    "url": "https://docs.pytest.org/en/stable/getting-started.html",
+    "level": [
+      "student",
+      "junior",
+      "mid",
+      "senior",
+      "lead",
+      "manager",
+      "founder"
+    ],
+    "track_ids": [
+      "software-developer",
+      "web-app-developer",
+      "qa-test-engineer",
+      "it-support",
+      "cs-student"
+    ],
+    "category_ids": [],
+    "duration": "1–2 hours",
+    "outcome": "Create repeatable Python tests and evaluate generated behavior with evidence.",
+    "last_reviewed": "2026-07-25"
+  },
+  {
+    "id": "playwright-intro",
+    "title": "Playwright Introduction",
+    "provider": "Microsoft",
+    "type": "official tutorial",
+    "url": "https://playwright.dev/docs/intro",
+    "level": [
+      "student",
+      "junior",
+      "mid",
+      "senior",
+      "lead",
+      "manager",
+      "founder"
+    ],
+    "track_ids": [
+      "software-developer",
+      "web-app-developer",
+      "qa-test-engineer",
+      "cs-student"
+    ],
+    "category_ids": [],
+    "duration": "2–5 hours",
+    "outcome": "Automate critical browser workflows and verify AI-assisted web changes.",
+    "last_reviewed": "2026-07-25"
+  },
+  {
+    "id": "docker-get-started",
+    "title": "Docker Get Started",
+    "provider": "Docker",
+    "type": "official tutorial",
+    "url": "https://docs.docker.com/get-started/",
+    "level": [
+      "student",
+      "junior",
+      "mid",
+      "senior",
+      "lead",
+      "manager",
+      "founder"
+    ],
+    "track_ids": [
+      "software-developer",
+      "web-app-developer",
+      "qa-test-engineer",
+      "it-support",
+      "cs-student"
+    ],
+    "category_ids": [],
+    "duration": "2–5 hours",
+    "outcome": "Package applications in reproducible environments and understand deployment basics.",
+    "last_reviewed": "2026-07-25"
+  },
+  {
+    "id": "cloud-run-python",
+    "title": "Build and Deploy a Python Service to Cloud Run",
+    "provider": "Google Cloud",
+    "type": "official tutorial",
+    "url": "https://cloud.google.com/run/docs/quickstarts/build-and-deploy/deploy-python-service",
+    "level": [
+      "student",
+      "junior",
+      "mid",
+      "senior",
+      "lead",
+      "manager",
+      "founder"
+    ],
+    "track_ids": [
+      "software-developer",
+      "web-app-developer",
+      "qa-test-engineer",
+      "it-support",
+      "cs-student",
+      "engineering-leader"
+    ],
+    "category_ids": [],
+    "duration": "1–2 hours",
+    "outcome": "Deploy a small service and understand the operational steps around generated code.",
+    "last_reviewed": "2026-07-25"
+  },
+  {
+    "id": "microsoft-copilot-learning",
+    "title": "Microsoft 365 Copilot Learning",
+    "provider": "Microsoft Learn",
+    "type": "learning hub",
+    "url": "https://learn.microsoft.com/en-us/copilot/microsoft-365/",
+    "level": [
+      "student",
+      "junior",
+      "mid",
+      "senior",
+      "lead",
+      "manager",
+      "founder"
+    ],
+    "track_ids": [],
+    "category_ids": [
+      "business-operations",
+      "regulated-services",
+      "education-knowledge",
+      "independent-business"
+    ],
+    "duration": "Self-paced",
+    "outcome": "Use workplace AI with clearer permissions, verification and task-specific workflows.",
+    "last_reviewed": "2026-07-25"
+  },
+  {
+    "id": "power-automate-learning",
+    "title": "Power Automate Learning Path",
+    "provider": "Microsoft Learn",
+    "type": "learning path",
+    "url": "https://learn.microsoft.com/en-us/training/powerplatform/power-automate",
+    "level": [
+      "student",
+      "junior",
+      "mid",
+      "senior",
+      "lead",
+      "manager",
+      "founder"
+    ],
+    "track_ids": [],
+    "category_ids": [
+      "business-operations",
+      "regulated-services",
+      "independent-business",
+      "technology-data"
+    ],
+    "duration": "Several hours",
+    "outcome": "Map and automate low-risk workflows with approvals, testing and error handling.",
+    "last_reviewed": "2026-07-25"
+  },
+  {
+    "id": "google-workspace-learning",
+    "title": "Google Workspace Learning Center",
+    "provider": "Google",
+    "type": "learning hub",
+    "url": "https://support.google.com/a/users/",
+    "level": [
+      "student",
+      "junior",
+      "mid",
+      "senior",
+      "lead",
+      "manager",
+      "founder"
+    ],
+    "track_ids": [],
+    "category_ids": [
+      "business-operations",
+      "education-knowledge",
+      "independent-business"
+    ],
+    "duration": "Self-paced",
+    "outcome": "Improve document, communication and collaboration workflows using approved Workspace features.",
+    "last_reviewed": "2026-07-25"
+  },
+  {
+    "id": "microsoft-power-bi-learning",
+    "title": "Power BI Learning Paths",
+    "provider": "Microsoft Learn",
+    "type": "learning hub",
+    "url": "https://learn.microsoft.com/en-us/training/powerplatform/power-bi",
+    "level": [
+      "student",
+      "junior",
+      "mid",
+      "senior",
+      "lead",
+      "manager",
+      "founder"
+    ],
+    "track_ids": [
+      "data-analyst",
+      "finance-analyst",
+      "accountant-bookkeeper",
+      "operations-logistics"
+    ],
+    "category_ids": [],
+    "duration": "Self-paced, multi-module",
+    "outcome": "Build governed data models, measures, reports and decision-ready dashboards.",
+    "last_reviewed": "2026-07-25"
+  },
+  {
+    "id": "kaggle-pandas",
+    "title": "Pandas Micro-Course",
+    "provider": "Kaggle Learn",
+    "type": "hands-on course",
+    "url": "https://www.kaggle.com/learn/pandas",
+    "level": [
+      "student",
+      "junior",
+      "mid",
+      "senior",
+      "lead",
+      "manager",
+      "founder"
+    ],
+    "track_ids": [
+      "data-analyst",
+      "finance-analyst",
+      "researcher-academic",
+      "cs-student"
+    ],
+    "category_ids": [],
+    "duration": "Approximately 4 hours",
+    "outcome": "Practice transparent data manipulation and validation in notebooks.",
+    "last_reviewed": "2026-07-25"
+  },
+  {
+    "id": "kaggle-data-visualization",
+    "title": "Data Visualization Micro-Course",
+    "provider": "Kaggle Learn",
+    "type": "hands-on course",
+    "url": "https://www.kaggle.com/learn/data-visualization",
+    "level": [
+      "student",
+      "junior",
+      "mid",
+      "senior",
+      "lead",
+      "manager",
+      "founder"
+    ],
+    "track_ids": [
+      "data-analyst",
+      "finance-analyst",
+      "researcher-academic"
+    ],
+    "category_ids": [],
+    "duration": "Approximately 4 hours",
+    "outcome": "Choose and build visualizations that communicate evidence clearly.",
+    "last_reviewed": "2026-07-25"
+  },
+  {
+    "id": "nist-csf",
+    "title": "NIST Cybersecurity Framework 2.0",
+    "provider": "NIST",
+    "type": "framework",
+    "url": "https://www.nist.gov/cyberframework",
+    "level": [
+      "student",
+      "junior",
+      "mid",
+      "senior",
+      "lead",
+      "manager",
+      "founder"
+    ],
+    "track_ids": [
+      "cybersecurity-professional",
+      "it-support",
+      "engineering-leader"
+    ],
+    "category_ids": [],
+    "duration": "2–5 hours",
+    "outcome": "Organize cybersecurity governance, risk, protection, detection, response and recovery.",
+    "last_reviewed": "2026-07-25"
+  },
+  {
+    "id": "cisa-secure-ai",
+    "title": "Secure by Design: AI Resources",
+    "provider": "CISA",
+    "type": "security resource hub",
+    "url": "https://www.cisa.gov/ai",
+    "level": [
+      "student",
+      "junior",
+      "mid",
+      "senior",
+      "lead",
+      "manager",
+      "founder"
+    ],
+    "track_ids": [
+      "cybersecurity-professional",
+      "it-support",
+      "engineering-leader"
+    ],
+    "category_ids": [],
+    "duration": "Self-paced",
+    "outcome": "Review public guidance for secure and responsible AI adoption and defense.",
+    "last_reviewed": "2026-07-25"
+  },
+  {
+    "id": "pmi-ai-project-management",
+    "title": "Artificial Intelligence in Project Management",
+    "provider": "Project Management Institute",
+    "type": "resource hub",
+    "url": "https://www.pmi.org/learning/ai-in-project-management",
+    "level": [
+      "student",
+      "junior",
+      "mid",
+      "senior",
+      "lead",
+      "manager",
+      "founder"
+    ],
+    "track_ids": [
+      "project-manager",
+      "product-manager",
+      "engineering-leader",
+      "operations-logistics"
+    ],
+    "category_ids": [],
+    "duration": "Self-paced",
+    "outcome": "Explore AI use cases while retaining project governance, stakeholder accountability and delivery judgment.",
+    "last_reviewed": "2026-07-25"
+  },
+  {
+    "id": "quickbooks-training",
+    "title": "QuickBooks Tutorials and Training",
+    "provider": "Intuit QuickBooks",
+    "type": "learning hub",
+    "url": "https://quickbooks.intuit.com/learn-support/en-ca/help-article/get-started/quickbooks-online-tutorials/L2NqgH7d4_CA_en_CA",
+    "level": [
+      "student",
+      "junior",
+      "mid",
+      "senior",
+      "lead",
+      "manager",
+      "founder"
+    ],
+    "track_ids": [
+      "accountant-bookkeeper",
+      "small-business-owner"
+    ],
+    "category_ids": [],
+    "duration": "Self-paced",
+    "outcome": "Strengthen bookkeeping workflows and controls before automating classifications or reports.",
+    "last_reviewed": "2026-07-25"
+  },
+  {
+    "id": "excel-training",
+    "title": "Excel Help & Learning",
+    "provider": "Microsoft",
+    "type": "learning hub",
+    "url": "https://support.microsoft.com/en-us/excel",
+    "level": [
+      "student",
+      "junior",
+      "mid",
+      "senior",
+      "lead",
+      "manager",
+      "founder"
+    ],
+    "track_ids": [
+      "accountant-bookkeeper",
+      "finance-analyst",
+      "data-analyst",
+      "administrative-professional"
+    ],
+    "category_ids": [],
+    "duration": "Self-paced",
+    "outcome": "Improve formulas, data validation, analysis and model transparency.",
+    "last_reviewed": "2026-07-25"
+  },
+  {
+    "id": "zendesk-training",
+    "title": "Zendesk Training",
+    "provider": "Zendesk",
+    "type": "learning hub",
+    "url": "https://training.zendesk.com/",
+    "level": [
+      "student",
+      "junior",
+      "mid",
+      "senior",
+      "lead",
+      "manager",
+      "founder"
+    ],
+    "track_ids": [
+      "customer-support"
+    ],
+    "category_ids": [],
+    "duration": "Self-paced",
+    "outcome": "Build disciplined support workflows, knowledge management and quality practices.",
+    "last_reviewed": "2026-07-25"
+  },
+  {
+    "id": "intercom-academy",
+    "title": "Intercom Academy",
+    "provider": "Intercom",
+    "type": "learning hub",
+    "url": "https://academy.intercom.com/",
+    "level": [
+      "student",
+      "junior",
+      "mid",
+      "senior",
+      "lead",
+      "manager",
+      "founder"
+    ],
+    "track_ids": [
+      "customer-support"
+    ],
+    "category_ids": [],
+    "duration": "Self-paced",
+    "outcome": "Learn knowledge-grounded support automation and human handoff design.",
+    "last_reviewed": "2026-07-25"
+  },
+  {
+    "id": "hubspot-ai-sales",
+    "title": "AI for Sales",
+    "provider": "HubSpot Academy",
+    "type": "course",
+    "url": "https://academy.hubspot.com/courses/ai-for-sales",
+    "level": [
+      "student",
+      "junior",
+      "mid",
+      "senior",
+      "lead",
+      "manager",
+      "founder"
+    ],
+    "track_ids": [
+      "sales-business-development",
+      "freelancer-consultant",
+      "small-business-owner"
+    ],
+    "category_ids": [],
+    "duration": "36 minutes",
+    "outcome": "Use AI to qualify leads, prioritize pipeline, personalize outreach and improve deal management while retaining seller judgment.",
+    "last_reviewed": "2026-07-28"
+  },
+  {
+    "id": "salesforce-trailhead-ai",
+    "title": "Artificial Intelligence Learning on Trailhead",
+    "provider": "Salesforce Trailhead",
+    "type": "learning trail",
+    "url": "https://trailhead.salesforce.com/content/learn/trails/get-started-with-ai-data",
+    "level": [
+      "student",
+      "junior",
+      "mid",
+      "senior",
+      "lead",
+      "manager",
+      "founder"
+    ],
+    "track_ids": [
+      "sales-business-development",
+      "customer-support"
+    ],
+    "category_ids": [],
+    "duration": "Several hours",
+    "outcome": "Build AI and data literacy for governed CRM workflows.",
+    "last_reviewed": "2026-07-25"
+  },
+  {
+    "id": "cipd-ai-workplace",
+    "title": "Artificial Intelligence in the Workplace",
+    "provider": "CIPD",
+    "type": "professional resource",
+    "url": "https://www.cipd.org/en/knowledge/factsheets/artificial-intelligence-factsheet/",
+    "level": [
+      "student",
+      "junior",
+      "mid",
+      "senior",
+      "lead",
+      "manager",
+      "founder"
+    ],
+    "track_ids": [
+      "hr-recruiter",
+      "project-manager",
+      "engineering-leader"
+    ],
+    "category_ids": [],
+    "duration": "60–120 minutes",
+    "outcome": "Understand workforce, fairness, governance and people-practice implications of AI.",
+    "last_reviewed": "2026-07-25"
+  },
+  {
+    "id": "hubspot-content-marketing",
+    "title": "Content Marketing Certification",
+    "provider": "HubSpot Academy",
+    "type": "free course",
+    "url": "https://academy.hubspot.com/courses/content-marketing",
+    "level": [
+      "student",
+      "junior",
+      "mid",
+      "senior",
+      "lead",
+      "manager",
+      "founder"
+    ],
+    "track_ids": [
+      "marketing-content",
+      "writer-editor",
+      "freelancer-consultant"
+    ],
+    "category_ids": [],
+    "duration": "Several hours",
+    "outcome": "Build audience, strategy, storytelling and measurement skills beyond generic content generation.",
+    "last_reviewed": "2026-07-25"
+  },
+  {
+    "id": "hubspot-ai-marketing",
+    "title": "AI for Marketing Course",
+    "provider": "HubSpot Academy",
+    "type": "course",
+    "url": "https://academy.hubspot.com/courses/AI-for-Marketers",
+    "level": [
+      "student",
+      "junior",
+      "mid",
+      "senior",
+      "lead",
+      "manager",
+      "founder"
+    ],
+    "track_ids": [
+      "marketing-content",
+      "small-business-owner"
+    ],
+    "category_ids": [],
+    "duration": "2 hours 49 minutes",
+    "outcome": "Apply AI to prompting, content, personalization, reporting and campaign decisions while evaluating outputs responsibly.",
+    "last_reviewed": "2026-07-28"
+  },
+  {
+    "id": "google-digital-marketing",
+    "title": "Fundamentals of Digital Marketing",
+    "provider": "Google Skillshop",
+    "type": "self-paced course",
+    "url": "https://skillshop.exceedlms.com/student/catalog/list?category_ids=53-google-ads",
+    "level": [
+      "student",
+      "junior",
+      "mid",
+      "senior",
+      "lead",
+      "manager",
+      "founder"
+    ],
+    "track_ids": [
+      "marketing-content",
+      "small-business-owner",
+      "sales-business-development"
+    ],
+    "category_ids": [],
+    "duration": "Self-paced",
+    "outcome": "Strengthen channel, measurement and campaign fundamentals that direct AI-generated assets.",
+    "last_reviewed": "2026-07-25"
+  },
+  {
+    "id": "canva-design-school",
+    "title": "Canva Design School",
+    "provider": "Canva",
+    "type": "learning hub",
+    "url": "https://www.canva.com/designschool/",
+    "level": [
+      "student",
+      "junior",
+      "mid",
+      "senior",
+      "lead",
+      "manager",
+      "founder"
+    ],
+    "track_ids": [],
+    "category_ids": [
+      "creative-communication",
+      "independent-business"
+    ],
+    "duration": "Self-paced",
+    "outcome": "Develop design, presentation and brand fundamentals to direct generative tools.",
+    "last_reviewed": "2026-07-25"
+  },
+  {
+    "id": "adobe-firefly-learn",
+    "title": "Learn Adobe Firefly",
+    "provider": "Adobe",
+    "type": "official tutorials",
+    "url": "https://helpx.adobe.com/firefly/get-set-up/learn-the-basics.html",
+    "level": [
+      "student",
+      "junior",
+      "mid",
+      "senior",
+      "lead",
+      "manager",
+      "founder"
+    ],
+    "track_ids": [
+      "graphic-ui-designer",
+      "media-video-producer",
+      "marketing-content"
+    ],
+    "category_ids": [],
+    "duration": "1–4 hours",
+    "outcome": "Practice responsible generative design workflows and human creative direction.",
+    "last_reviewed": "2026-07-25"
+  },
+  {
+    "id": "w3c-accessibility",
+    "title": "WAI Accessibility Fundamentals",
+    "provider": "W3C Web Accessibility Initiative",
+    "type": "guidance and tutorials",
+    "url": "https://www.w3.org/WAI/fundamentals/",
+    "level": [
+      "student",
+      "junior",
+      "mid",
+      "senior",
+      "lead",
+      "manager",
+      "founder"
+    ],
+    "track_ids": [
+      "graphic-ui-designer",
+      "web-app-developer",
+      "media-video-producer",
+      "marketing-content"
+    ],
+    "category_ids": [],
+    "duration": "2–5 hours",
+    "outcome": "Build accessibility judgment that generated layouts, media and interfaces still require.",
+    "last_reviewed": "2026-07-25"
+  },
+  {
+    "id": "purdue-writing-lab",
+    "title": "Purdue Online Writing Lab",
+    "provider": "Purdue University",
+    "type": "writing reference",
+    "url": "https://owl.purdue.edu/owl/general_writing/index.html",
+    "level": [
+      "student",
+      "junior",
+      "mid",
+      "senior",
+      "lead",
+      "manager",
+      "founder"
+    ],
+    "track_ids": [
+      "writer-editor",
+      "marketing-content",
+      "researcher-academic",
+      "cs-student"
+    ],
+    "category_ids": [],
+    "duration": "Self-paced",
+    "outcome": "Strengthen structure, clarity, research and editing fundamentals beyond first-draft generation.",
+    "last_reviewed": "2026-07-25"
+  },
+  {
+    "id": "unesco-ai-competency-teachers",
+    "title": "AI Competency Framework for Teachers",
+    "provider": "UNESCO",
+    "type": "competency framework",
+    "url": "https://www.unesco.org/en/articles/ai-competency-framework-teachers",
+    "level": [
+      "student",
+      "junior",
+      "mid",
+      "senior",
+      "lead",
+      "manager",
+      "founder"
+    ],
+    "track_ids": [
+      "teacher-educator"
+    ],
+    "category_ids": [],
+    "duration": "2–4 hours",
+    "outcome": "Plan responsible AI use around human agency, pedagogy, ethics and professional learning.",
+    "last_reviewed": "2026-07-25"
+  },
+  {
+    "id": "microsoft-ai-educators",
+    "title": "AI for Educators",
+    "provider": "Microsoft Learn",
+    "type": "learning path",
+    "url": "https://learn.microsoft.com/en-us/training/educator-center/topics/ai-for-educators",
+    "level": [
+      "student",
+      "junior",
+      "mid",
+      "senior",
+      "lead",
+      "manager",
+      "founder"
+    ],
+    "track_ids": [
+      "teacher-educator"
+    ],
+    "category_ids": [],
+    "duration": "Several hours",
+    "outcome": "Build practical, responsible classroom and training use of AI.",
+    "last_reviewed": "2026-07-25"
+  },
+  {
+    "id": "elicit-research-guide",
+    "title": "Elicit Help Center and Research Guides",
+    "provider": "Elicit",
+    "type": "research guide",
+    "url": "https://support.elicit.com/",
+    "level": [
+      "student",
+      "junior",
+      "mid",
+      "senior",
+      "lead",
+      "manager",
+      "founder"
+    ],
+    "track_ids": [
+      "researcher-academic",
+      "data-analyst"
+    ],
+    "category_ids": [],
+    "duration": "1–3 hours",
+    "outcome": "Use evidence tables and literature discovery while preserving source verification and method transparency.",
+    "last_reviewed": "2026-07-25"
+  },
+  {
+    "id": "scite-research-guide",
+    "title": "scite Help Center",
+    "provider": "scite",
+    "type": "research guide",
+    "url": "https://help.scite.ai/",
+    "level": [
+      "student",
+      "junior",
+      "mid",
+      "senior",
+      "lead",
+      "manager",
+      "founder"
+    ],
+    "track_ids": [
+      "researcher-academic",
+      "writer-editor"
+    ],
+    "category_ids": [],
+    "duration": "1–2 hours",
+    "outcome": "Interpret citation context and investigate supporting and contrasting evidence.",
+    "last_reviewed": "2026-07-25"
+  },
+  {
+    "id": "unesco-ai-ethics",
+    "title": "Recommendation on the Ethics of Artificial Intelligence",
+    "provider": "UNESCO",
+    "type": "global policy framework",
+    "url": "https://www.unesco.org/en/artificial-intelligence/recommendation-ethics",
+    "level": [
+      "student",
+      "junior",
+      "mid",
+      "senior",
+      "lead",
+      "manager",
+      "founder"
+    ],
+    "track_ids": [
+      "researcher-academic",
+      "teacher-educator",
+      "healthcare-administration"
+    ],
+    "category_ids": [],
+    "duration": "2–4 hours",
+    "outcome": "Understand human rights, transparency, accountability and societal risk in AI use.",
+    "last_reviewed": "2026-07-25"
+  },
+  {
+    "id": "aba-generative-ai-opinion",
+    "title": "Formal Opinion 512: Generative Artificial Intelligence Tools",
+    "provider": "American Bar Association",
+    "type": "professional guidance",
+    "url": "https://www.americanbar.org/content/dam/aba/administrative/professional_responsibility/ethics-opinions/aba-formal-opinion-512.pdf",
+    "level": [
+      "student",
+      "junior",
+      "mid",
+      "senior",
+      "lead",
+      "manager",
+      "founder"
+    ],
+    "track_ids": [
+      "legal-paralegal"
+    ],
+    "category_ids": [],
+    "duration": "60–120 minutes",
+    "outcome": "Review professional duties involving competence, confidentiality, communication, candor and fees when using generative AI.",
+    "last_reviewed": "2026-07-25"
+  },
+  {
+    "id": "who-ai-ethics",
+    "title": "Ethics and Governance of Artificial Intelligence for Health",
+    "provider": "World Health Organization",
+    "type": "governance guidance",
+    "url": "https://www.who.int/publications/i/item/9789240029200",
+    "level": [
+      "student",
+      "junior",
+      "mid",
+      "senior",
+      "lead",
+      "manager",
+      "founder"
+    ],
+    "track_ids": [
+      "healthcare-administration"
+    ],
+    "category_ids": [],
+    "duration": "3–6 hours",
+    "outcome": "Understand health-specific safety, autonomy, transparency, accountability and equity concerns.",
+    "last_reviewed": "2026-07-25"
+  },
+  {
+    "id": "hhs-hipaa-security",
+    "title": "HIPAA Security Rule Guidance",
+    "provider": "U.S. Department of Health & Human Services",
+    "type": "regulatory guidance",
+    "url": "https://www.hhs.gov/hipaa/for-professionals/security/guidance/index.html",
+    "level": [
+      "student",
+      "junior",
+      "mid",
+      "senior",
+      "lead",
+      "manager",
+      "founder"
+    ],
+    "track_ids": [
+      "healthcare-administration"
+    ],
+    "category_ids": [],
+    "duration": "2–5 hours",
+    "outcome": "Understand safeguards and risk considerations for protected health information in U.S. contexts.",
+    "last_reviewed": "2026-07-25"
+  },
+  {
+    "id": "bdc-ai-business-guide",
+    "title": "Artificial Intelligence for Business",
+    "provider": "Business Development Bank of Canada",
+    "type": "business guide",
+    "url": "https://www.bdc.ca/en/articles-tools/technology/invest-technology/artificial-intelligence",
+    "level": [
+      "student",
+      "junior",
+      "mid",
+      "senior",
+      "lead",
+      "manager",
+      "founder"
+    ],
+    "track_ids": [
+      "small-business-owner",
+      "freelancer-consultant"
+    ],
+    "category_ids": [],
+    "duration": "1–3 hours",
+    "outcome": "Identify practical AI use cases, adoption steps and risks for small businesses.",
+    "last_reviewed": "2026-07-25"
+  },
+  {
+    "id": "sba-ai-small-business",
+    "title": "AI for Small Business",
+    "provider": "U.S. Small Business Administration",
+    "type": "business resource",
+    "url": "https://www.sba.gov/business-guide/manage-your-business/ai-small-business",
+    "level": [
+      "student",
+      "junior",
+      "mid",
+      "senior",
+      "lead",
+      "manager",
+      "founder"
+    ],
+    "track_ids": [
+      "small-business-owner",
+      "freelancer-consultant"
+    ],
+    "category_ids": [],
+    "duration": "60–120 minutes",
+    "outcome": "Explore practical, responsible AI adoption for small-business operations and customer work.",
+    "last_reviewed": "2026-07-25"
+  }
+]

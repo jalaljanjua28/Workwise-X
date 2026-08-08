@@ -1,0 +1,2633 @@
+[
+  {
+    "id": "software-developer",
+    "name": "Software Developer",
+    "icon": "</>",
+    "category": "technology-data",
+    "category_label": "Technology & Data",
+    "audience": "Junior through senior developers working across backend, full-stack, platform or enterprise software.",
+    "why_people_feel_threatened": "AI can generate routine code quickly, making raw code volume feel less valuable.",
+    "advantage_shift": "Move from producing every line manually to specifying, reviewing, integrating and operating reliable systems.",
+    "exposure_base": 68,
+    "common_tasks": [
+      "Implement application features",
+      "Debug defects",
+      "Write tests",
+      "Review pull requests",
+      "Design APIs",
+      "Deploy and monitor services"
+    ],
+    "human_value": [
+      "Architecture and trade-offs",
+      "Understanding business requirements",
+      "Security and reliability judgment",
+      "Ownership of production outcomes"
+    ],
+    "task_examples": {
+      "automate": "Generate first drafts of tests and routine documentation",
+      "accelerate": "Debug a defect using logs and source evidence",
+      "human_led": "Choose architecture and accept production risk",
+      "develop": "Strengthen system design, security and observability"
+    },
+    "task_keywords": {
+      "automate": [
+        "boilerplate",
+        "documentation",
+        "unit test",
+        "scaffold",
+        "format"
+      ],
+      "human_led": [
+        "architecture",
+        "security",
+        "production",
+        "requirement",
+        "trade-off"
+      ],
+      "develop": [
+        "system design",
+        "observability",
+        "cloud",
+        "performance"
+      ]
+    },
+    "preferred_tools": [
+      "openai-codex",
+      "github-copilot",
+      "pytest",
+      "semgrep"
+    ],
+    "preferred_resources": [
+      "openai-code-generation",
+      "github-skills",
+      "owasp-top-ten",
+      "cloud-run-python",
+      "nist-ai-rmf"
+    ],
+    "portfolio": {
+      "title": "AI-supervised software delivery case study",
+      "problem": "Deliver a small production-style service that solves a real user problem while documenting where AI accelerated work and where human judgment changed the outcome.",
+      "deliverables": [
+        "Requirements and acceptance criteria",
+        "Architecture decision record",
+        "Version-controlled implementation",
+        "Automated tests and threat review",
+        "Deployment and monitoring evidence",
+        "Measured before-and-after case study"
+      ],
+      "proof_metrics": [
+        "Cycle time",
+        "Escaped defects",
+        "Review corrections",
+        "Test coverage",
+        "Production reliability"
+      ]
+    },
+    "adjacent_tracks": [
+      "web-app-developer",
+      "product-manager",
+      "engineering-leader"
+    ],
+    "starter_experiments": [
+      "Draft a test suite for a familiar module and compare defect coverage",
+      "Refactor one small component using a plan-first, diff-reviewed workflow",
+      "Create an incident-summary template from synthetic logs"
+    ]
+  },
+  {
+    "id": "web-app-developer",
+    "name": "Web & App Developer",
+    "icon": "WEB",
+    "category": "technology-data",
+    "category_label": "Technology & Data",
+    "audience": "Front-end, full-stack, freelance, agency, no-code and low-code application builders.",
+    "why_people_feel_threatened": "AI can assemble basic interfaces, CRUD flows and prototypes from short descriptions.",
+    "advantage_shift": "Compete on product understanding, accessibility, integration, performance, security and complete delivery—not boilerplate alone.",
+    "exposure_base": 76,
+    "common_tasks": [
+      "Build responsive interfaces",
+      "Connect APIs",
+      "Implement authentication",
+      "Manage application state",
+      "Fix browser or device issues",
+      "Deploy web applications"
+    ],
+    "human_value": [
+      "User experience judgment",
+      "Accessibility and performance",
+      "Safe authentication and data handling",
+      "Client communication and scope control"
+    ],
+    "task_examples": {
+      "automate": "Draft repetitive components and basic documentation",
+      "accelerate": "Prototype a user flow and test responsive behavior",
+      "human_led": "Approve authentication, privacy and user-experience decisions",
+      "develop": "Deepen accessibility, performance and secure deployment skills"
+    },
+    "task_keywords": {
+      "automate": [
+        "component",
+        "crud",
+        "boilerplate",
+        "style",
+        "documentation"
+      ],
+      "human_led": [
+        "authentication",
+        "privacy",
+        "user experience",
+        "client",
+        "accessibility"
+      ],
+      "develop": [
+        "performance",
+        "accessibility",
+        "deployment",
+        "security"
+      ]
+    },
+    "preferred_tools": [
+      "openai-codex",
+      "github-copilot",
+      "playwright",
+      "docker"
+    ],
+    "preferred_resources": [
+      "openai-code-generation",
+      "full-stack-open",
+      "mdn-javascript-guide",
+      "owasp-top-ten",
+      "playwright-intro"
+    ],
+    "portfolio": {
+      "title": "AI-supervised customer web application",
+      "problem": "Design, test and deploy a small application whose value depends on a clear user journey, safe data handling and reliable integration rather than generated screens alone.",
+      "deliverables": [
+        "User stories and usability criteria",
+        "Accessible responsive interface",
+        "Secure API and authentication flow",
+        "Automated browser tests",
+        "Performance and privacy review",
+        "Deployment runbook"
+      ],
+      "proof_metrics": [
+        "Task completion rate",
+        "Accessibility findings",
+        "Page performance",
+        "Defects before release",
+        "Client revision cycles"
+      ]
+    },
+    "adjacent_tracks": [
+      "software-developer",
+      "product-manager",
+      "graphic-ui-designer"
+    ],
+    "starter_experiments": [
+      "Generate a low-fidelity UI draft and manually audit accessibility",
+      "Create Playwright tests for a stable user journey",
+      "Compare manual and AI-assisted API integration time"
+    ]
+  },
+  {
+    "id": "mobile-developer",
+    "name": "Mobile Developer",
+    "icon": "APP",
+    "category": "technology-data",
+    "category_label": "Technology & Data",
+    "audience": "Native iOS/Android and cross-platform Flutter or React Native developers.",
+    "why_people_feel_threatened": "AI can draft screens, data models and common platform integrations.",
+    "advantage_shift": "Build expertise in device behavior, app-store quality, privacy, observability and polished end-to-end experiences.",
+    "exposure_base": 70,
+    "common_tasks": [
+      "Implement mobile screens",
+      "Integrate device capabilities",
+      "Manage offline data",
+      "Test across devices",
+      "Optimize performance",
+      "Prepare releases"
+    ],
+    "human_value": [
+      "Platform-specific judgment",
+      "Privacy and permission design",
+      "Real-device testing",
+      "Release accountability"
+    ],
+    "task_examples": {
+      "automate": "Draft routine screen and model code",
+      "accelerate": "Diagnose device-specific defects and create test scenarios",
+      "human_led": "Approve permissions, privacy and release readiness",
+      "develop": "Strengthen offline, performance and platform expertise"
+    },
+    "task_keywords": {
+      "automate": [
+        "screen",
+        "model",
+        "boilerplate",
+        "documentation"
+      ],
+      "human_led": [
+        "permission",
+        "privacy",
+        "release",
+        "store",
+        "device"
+      ],
+      "develop": [
+        "offline",
+        "performance",
+        "platform",
+        "observability"
+      ]
+    },
+    "preferred_tools": [
+      "github-copilot",
+      "openai-codex",
+      "semgrep",
+      "figma-ai"
+    ],
+    "preferred_resources": [
+      "openai-code-generation",
+      "github-skills",
+      "owasp-top-ten",
+      "microsoft-ai-assisted-development",
+      "openai-academy"
+    ],
+    "portfolio": {
+      "title": "AI-supervised mobile experience",
+      "problem": "Create a small mobile workflow that works reliably on real devices and demonstrates privacy, offline behavior, performance and release judgment.",
+      "deliverables": [
+        "Platform requirements",
+        "Screen and state implementation",
+        "Permission and privacy review",
+        "Device test matrix",
+        "Performance evidence",
+        "Release checklist"
+      ],
+      "proof_metrics": [
+        "Crash-free sessions",
+        "Device defects",
+        "Permission clarity",
+        "Performance budget",
+        "Review corrections"
+      ]
+    },
+    "adjacent_tracks": [
+      "software-developer",
+      "web-app-developer",
+      "product-manager"
+    ],
+    "starter_experiments": [
+      "Draft screen scaffolding then verify platform conventions",
+      "Generate a device test matrix and run it manually",
+      "Use AI to summarize crash logs without sharing user data"
+    ]
+  },
+  {
+    "id": "qa-test-engineer",
+    "name": "QA & Test Engineer",
+    "icon": "QA",
+    "category": "technology-data",
+    "category_label": "Technology & Data",
+    "audience": "Manual testers, automation engineers, quality analysts and software-development engineers in test.",
+    "why_people_feel_threatened": "AI can draft test cases, generate automation code and summarize defects.",
+    "advantage_shift": "Become the professional who designs risk-based quality strategy, verifies AI output and builds dependable automated evidence.",
+    "exposure_base": 72,
+    "common_tasks": [
+      "Create test cases",
+      "Perform exploratory testing",
+      "Automate regression tests",
+      "Report and reproduce defects",
+      "Validate releases",
+      "Assess product risk"
+    ],
+    "human_value": [
+      "Risk-based test design",
+      "Exploratory curiosity",
+      "Failure analysis",
+      "Independent release judgment"
+    ],
+    "task_examples": {
+      "automate": "Draft repetitive regression cases and defect summaries",
+      "accelerate": "Generate test data and automation skeletons",
+      "human_led": "Set risk coverage and release confidence",
+      "develop": "Build model-testing, security and observability skills"
+    },
+    "task_keywords": {
+      "automate": [
+        "regression",
+        "test case",
+        "report",
+        "repetitive"
+      ],
+      "human_led": [
+        "risk",
+        "release",
+        "exploratory",
+        "failure",
+        "quality"
+      ],
+      "develop": [
+        "automation",
+        "security",
+        "performance",
+        "model testing"
+      ]
+    },
+    "preferred_tools": [
+      "playwright",
+      "pytest",
+      "github-copilot",
+      "semgrep"
+    ],
+    "preferred_resources": [
+      "pytest-getting-started",
+      "playwright-intro",
+      "owasp-top-ten",
+      "openai-code-generation",
+      "nist-ai-rmf"
+    ],
+    "portfolio": {
+      "title": "Risk-based AI-assisted quality case study",
+      "problem": "Build a test strategy and automation pack for a small application, showing that generated tests were challenged, corrected and tied to product risk.",
+      "deliverables": [
+        "Risk inventory",
+        "Exploratory charter",
+        "Automated regression suite",
+        "Synthetic test data",
+        "Defect evidence",
+        "Release recommendation"
+      ],
+      "proof_metrics": [
+        "Unique defects found",
+        "False-positive rate",
+        "Coverage of high-risk paths",
+        "Maintenance time",
+        "Review corrections"
+      ]
+    },
+    "adjacent_tracks": [
+      "software-developer",
+      "cybersecurity-professional",
+      "product-manager"
+    ],
+    "starter_experiments": [
+      "Generate regression cases from acceptance criteria and identify omissions",
+      "Create synthetic edge-case data",
+      "Use AI to cluster duplicate defect reports and manually verify the clusters"
+    ]
+  },
+  {
+    "id": "it-support",
+    "name": "IT Support & Operations",
+    "icon": "IT",
+    "category": "technology-data",
+    "category_label": "Technology & Data",
+    "audience": "Help-desk, desktop support, systems operations and junior cloud professionals.",
+    "why_people_feel_threatened": "AI can answer common support questions and draft troubleshooting steps.",
+    "advantage_shift": "Use AI to resolve routine requests faster while specializing in diagnosis, automation, security and difficult escalations.",
+    "exposure_base": 64,
+    "common_tasks": [
+      "Triage support tickets",
+      "Troubleshoot endpoints",
+      "Manage accounts and access",
+      "Document solutions",
+      "Monitor services",
+      "Escalate incidents"
+    ],
+    "human_value": [
+      "Context-aware diagnosis",
+      "Security-sensitive access decisions",
+      "Calm incident communication",
+      "Automation of repeatable operations"
+    ],
+    "task_examples": {
+      "automate": "Draft ticket summaries and knowledge-base articles",
+      "accelerate": "Suggest diagnostic sequences from sanitized symptoms",
+      "human_led": "Approve access, security and incident escalation decisions",
+      "develop": "Learn automation, cloud operations and root-cause analysis"
+    },
+    "task_keywords": {
+      "automate": [
+        "ticket summary",
+        "knowledge base",
+        "password reset",
+        "routine"
+      ],
+      "human_led": [
+        "access",
+        "security",
+        "incident",
+        "escalation",
+        "outage"
+      ],
+      "develop": [
+        "automation",
+        "cloud",
+        "root cause",
+        "monitoring"
+      ]
+    },
+    "preferred_tools": [
+      "chatgpt",
+      "microsoft-365-copilot",
+      "power-automate",
+      "notebooklm"
+    ],
+    "preferred_resources": [
+      "openai-prompting",
+      "google-sre-book",
+      "docker-get-started",
+      "microsoft-copilot-learning",
+      "nist-ai-rmf"
+    ],
+    "portfolio": {
+      "title": "AI-assisted support operations improvement",
+      "problem": "Redesign one high-volume support workflow so routine information is prepared automatically while access, diagnosis and escalation remain human-controlled.",
+      "deliverables": [
+        "Ticket taxonomy",
+        "Approved response templates",
+        "Troubleshooting decision tree",
+        "Automation prototype",
+        "Security escalation rules",
+        "Service improvement report"
+      ],
+      "proof_metrics": [
+        "Resolution time",
+        "Reopen rate",
+        "Escalation accuracy",
+        "Customer satisfaction",
+        "Unsafe suggestions rejected"
+      ]
+    },
+    "adjacent_tracks": [
+      "cybersecurity-professional",
+      "operations-logistics",
+      "project-manager"
+    ],
+    "starter_experiments": [
+      "Summarize sanitized tickets into a draft knowledge article",
+      "Create a troubleshooting checklist and test it against past incidents",
+      "Automate a low-risk status-notification workflow"
+    ]
+  },
+  {
+    "id": "data-analyst",
+    "name": "Data Analyst & BI Professional",
+    "icon": "DATA",
+    "category": "technology-data",
+    "category_label": "Technology & Data",
+    "audience": "Analysts who clean data, build reports, create dashboards and explain business performance.",
+    "why_people_feel_threatened": "AI can draft queries, formulas, summaries and visualizations, reducing the value of mechanical reporting alone.",
+    "advantage_shift": "Compete on data quality, metric design, causal caution, business interpretation and decision-ready communication.",
+    "exposure_base": 74,
+    "common_tasks": [
+      "Clean and combine data",
+      "Write queries or formulas",
+      "Build dashboards",
+      "Investigate trends",
+      "Prepare recurring reports",
+      "Present findings"
+    ],
+    "human_value": [
+      "Choosing trustworthy metrics",
+      "Detecting data-quality problems",
+      "Interpreting uncertainty",
+      "Connecting analysis to decisions"
+    ],
+    "task_examples": {
+      "automate": "Draft routine formulas, queries and report commentary",
+      "accelerate": "Explore trends and generate visualization alternatives",
+      "human_led": "Define metrics and approve conclusions with business consequences",
+      "develop": "Strengthen statistics, data governance and experiment design"
+    },
+    "task_keywords": {
+      "automate": [
+        "formula",
+        "query",
+        "recurring report",
+        "format",
+        "clean"
+      ],
+      "human_led": [
+        "metric",
+        "conclusion",
+        "forecast",
+        "decision",
+        "governance"
+      ],
+      "develop": [
+        "statistics",
+        "experiment",
+        "data quality",
+        "causal"
+      ]
+    },
+    "preferred_tools": [
+      "chatgpt",
+      "power-bi-copilot",
+      "notebooklm",
+      "jupyter"
+    ],
+    "preferred_resources": [
+      "microsoft-power-bi-learning",
+      "kaggle-pandas",
+      "kaggle-data-visualization",
+      "openai-prompting",
+      "nist-ai-rmf"
+    ],
+    "portfolio": {
+      "title": "AI-assisted decision dashboard",
+      "problem": "Turn a public or synthetic dataset into a decision-ready dashboard with documented metric definitions, data-quality checks and human-reviewed conclusions.",
+      "deliverables": [
+        "Question and decision context",
+        "Data dictionary",
+        "Cleaning and validation notebook",
+        "Dashboard or report",
+        "Assumption and uncertainty log",
+        "Executive explanation"
+      ],
+      "proof_metrics": [
+        "Preparation time",
+        "Data errors caught",
+        "Metric consistency",
+        "Stakeholder comprehension",
+        "Conclusions revised after review"
+      ]
+    },
+    "adjacent_tracks": [
+      "finance-analyst",
+      "product-manager",
+      "researcher-academic"
+    ],
+    "starter_experiments": [
+      "Ask AI to draft a query then validate every row count",
+      "Generate three chart options and test which communicates best",
+      "Compare an AI narrative with your own evidence-based summary"
+    ]
+  },
+  {
+    "id": "cybersecurity-professional",
+    "name": "Cybersecurity Professional",
+    "icon": "SEC",
+    "category": "technology-data",
+    "category_label": "Technology & Data",
+    "audience": "Security analysts, governance specialists, SOC staff, application-security professionals and incident responders.",
+    "why_people_feel_threatened": "AI can summarize alerts, draft detection logic and accelerate reconnaissance, while attackers also gain similar capabilities.",
+    "advantage_shift": "Become stronger at threat modeling, evidence validation, response judgment, governance and secure automation.",
+    "exposure_base": 58,
+    "common_tasks": [
+      "Review security alerts",
+      "Investigate incidents",
+      "Assess vulnerabilities",
+      "Write policies",
+      "Build detections",
+      "Advise teams on risk"
+    ],
+    "human_value": [
+      "Adversarial judgment",
+      "Evidence preservation",
+      "Risk prioritization",
+      "Accountability during incidents"
+    ],
+    "task_examples": {
+      "automate": "Draft low-risk alert summaries and policy templates",
+      "accelerate": "Correlate sanitized indicators and propose investigation steps",
+      "human_led": "Declare incidents, approve containment and accept residual risk",
+      "develop": "Strengthen AI threat modeling, detection engineering and governance"
+    },
+    "task_keywords": {
+      "automate": [
+        "summary",
+        "policy template",
+        "routine alert"
+      ],
+      "human_led": [
+        "incident",
+        "containment",
+        "risk acceptance",
+        "forensic",
+        "access"
+      ],
+      "develop": [
+        "threat model",
+        "detection",
+        "governance",
+        "adversarial"
+      ]
+    },
+    "preferred_tools": [
+      "microsoft-security-copilot",
+      "chatgpt",
+      "semgrep",
+      "notebooklm"
+    ],
+    "preferred_resources": [
+      "nist-csf",
+      "nist-ai-rmf",
+      "cisa-secure-ai",
+      "owasp-top-ten",
+      "openai-prompting"
+    ],
+    "portfolio": {
+      "title": "Human-controlled security investigation workflow",
+      "problem": "Build a safe workflow using public or synthetic events to show how AI can accelerate triage without controlling containment, attribution or risk acceptance.",
+      "deliverables": [
+        "Threat model",
+        "Synthetic event set",
+        "Triage prompts and output schema",
+        "Evidence validation checklist",
+        "Escalation rules",
+        "After-action review"
+      ],
+      "proof_metrics": [
+        "Triage time",
+        "False positives",
+        "Evidence errors",
+        "Escalation quality",
+        "Unsafe actions blocked"
+      ]
+    },
+    "adjacent_tracks": [
+      "qa-test-engineer",
+      "it-support",
+      "engineering-leader"
+    ],
+    "starter_experiments": [
+      "Summarize synthetic alerts and verify all claims against raw events",
+      "Draft a threat model and red-team its missing abuse cases",
+      "Generate detection-rule ideas without granting execution access"
+    ]
+  },
+  {
+    "id": "product-manager",
+    "name": "Product Manager",
+    "icon": "PM",
+    "category": "technology-data",
+    "category_label": "Technology & Data",
+    "audience": "Product managers, product owners and business analysts connecting customer needs to delivery teams.",
+    "why_people_feel_threatened": "AI can summarize research, draft requirements and generate product concepts rapidly.",
+    "advantage_shift": "Compete on choosing the right problem, synthesizing conflicting evidence, prioritizing trade-offs and aligning people around outcomes.",
+    "exposure_base": 61,
+    "common_tasks": [
+      "Interview users",
+      "Analyze feedback",
+      "Write requirements",
+      "Prioritize roadmaps",
+      "Coordinate delivery",
+      "Measure product outcomes"
+    ],
+    "human_value": [
+      "Problem selection",
+      "Customer empathy",
+      "Prioritization and trade-offs",
+      "Cross-functional influence"
+    ],
+    "task_examples": {
+      "automate": "Draft requirement formats and summarize non-sensitive feedback",
+      "accelerate": "Cluster themes and compare solution options",
+      "human_led": "Choose priorities, define success and make ethical product decisions",
+      "develop": "Strengthen experimentation, data literacy and AI product governance"
+    },
+    "task_keywords": {
+      "automate": [
+        "summary",
+        "requirement format",
+        "meeting notes"
+      ],
+      "human_led": [
+        "priority",
+        "roadmap",
+        "customer",
+        "trade-off",
+        "ethics"
+      ],
+      "develop": [
+        "experiment",
+        "data literacy",
+        "governance",
+        "discovery"
+      ]
+    },
+    "preferred_tools": [
+      "chatgpt",
+      "notion-ai",
+      "miro-ai",
+      "figma-ai"
+    ],
+    "preferred_resources": [
+      "openai-prompting",
+      "pmi-ai-project-management",
+      "nist-ai-rmf",
+      "microsoft-copilot-learning",
+      "openai-academy"
+    ],
+    "portfolio": {
+      "title": "Evidence-led AI product discovery case study",
+      "problem": "Use synthetic or consented research data to move from customer problem to prioritized experiment, documenting where AI helped organize evidence and where human judgment set direction.",
+      "deliverables": [
+        "Research plan",
+        "Theme synthesis with source traceability",
+        "Problem statement",
+        "Prioritization rationale",
+        "Experiment design",
+        "Decision memo"
+      ],
+      "proof_metrics": [
+        "Research time",
+        "Traceable insights",
+        "Assumptions tested",
+        "Stakeholder alignment",
+        "Decisions changed by evidence"
+      ]
+    },
+    "adjacent_tracks": [
+      "project-manager",
+      "data-analyst",
+      "software-developer"
+    ],
+    "starter_experiments": [
+      "Cluster anonymized feedback and manually check every source link",
+      "Draft acceptance criteria then challenge edge cases with the team",
+      "Generate experiment options and score them against agreed criteria"
+    ]
+  },
+  {
+    "id": "engineering-leader",
+    "name": "Engineering Lead or Manager",
+    "icon": "LEAD",
+    "category": "technology-data",
+    "category_label": "Technology & Data",
+    "audience": "Technical leads, engineering managers, architects and technology founders.",
+    "why_people_feel_threatened": "AI changes team throughput, role design, review practices and expectations for delivery speed.",
+    "advantage_shift": "Create safe AI development standards, redesign workflows, measure outcomes and protect quality as generation volume increases.",
+    "exposure_base": 52,
+    "common_tasks": [
+      "Set technical direction",
+      "Review architecture",
+      "Plan delivery",
+      "Coach engineers",
+      "Manage risk",
+      "Evaluate tools and vendors"
+    ],
+    "human_value": [
+      "Accountability and prioritization",
+      "Technical governance",
+      "Team development",
+      "Organizational judgment"
+    ],
+    "task_examples": {
+      "automate": "Draft status summaries and reusable engineering templates",
+      "accelerate": "Compare architecture options and review change patterns",
+      "human_led": "Set standards, approve risk and develop people",
+      "develop": "Build AI governance, evaluation and change-management capability"
+    },
+    "task_keywords": {
+      "automate": [
+        "status",
+        "template",
+        "documentation"
+      ],
+      "human_led": [
+        "architecture",
+        "people",
+        "risk",
+        "standard",
+        "strategy"
+      ],
+      "develop": [
+        "governance",
+        "evaluation",
+        "change management",
+        "measurement"
+      ]
+    },
+    "preferred_tools": [
+      "chatgpt",
+      "github-copilot",
+      "notion-ai",
+      "miro-ai"
+    ],
+    "preferred_resources": [
+      "nist-ai-rmf",
+      "openai-code-generation",
+      "google-sre-book",
+      "owasp-top-ten",
+      "pmi-ai-project-management"
+    ],
+    "portfolio": {
+      "title": "Team AI adoption operating system",
+      "problem": "Design a controlled team workflow with approved use cases, review gates, quality metrics, escalation rules and a small pilot.",
+      "deliverables": [
+        "Use-case inventory",
+        "Data classification rules",
+        "Review and approval matrix",
+        "Pilot workflow",
+        "Quality and productivity scorecard",
+        "Retrospective and rollout decision"
+      ],
+      "proof_metrics": [
+        "Lead time",
+        "Defect escape",
+        "Review burden",
+        "Engineer learning",
+        "Policy exceptions"
+      ]
+    },
+    "adjacent_tracks": [
+      "product-manager",
+      "cybersecurity-professional",
+      "project-manager"
+    ],
+    "starter_experiments": [
+      "Baseline one team workflow before introducing AI",
+      "Define a code-review checklist for generated changes",
+      "Run a two-week pilot with quality and rework metrics"
+    ]
+  },
+  {
+    "id": "cs-student",
+    "name": "CS Student or New Graduate",
+    "icon": "01",
+    "category": "technology-data",
+    "category_label": "Technology & Data",
+    "audience": "Students, bootcamp graduates and people entering software or IT careers.",
+    "why_people_feel_threatened": "Entry-level coding tasks are increasingly easy to generate, and employers may expect stronger portfolios sooner.",
+    "advantage_shift": "Use AI as a tutor and accelerator while proving that you can explain, test, debug and deploy what you build.",
+    "exposure_base": 72,
+    "common_tasks": [
+      "Learn programming concepts",
+      "Complete assignments",
+      "Build portfolio projects",
+      "Practice interviews",
+      "Read documentation",
+      "Apply for roles"
+    ],
+    "human_value": [
+      "Fundamental understanding",
+      "Ability to debug without blind regeneration",
+      "Evidence of complete project ownership",
+      "Communication and learning speed"
+    ],
+    "task_examples": {
+      "automate": "Generate practice questions and boilerplate after learning the concept",
+      "accelerate": "Explain errors and compare alternative solutions",
+      "human_led": "Complete assessed work honestly and explain every submission",
+      "develop": "Strengthen fundamentals, debugging, testing and deployment"
+    },
+    "task_keywords": {
+      "automate": [
+        "practice",
+        "boilerplate",
+        "flashcard"
+      ],
+      "human_led": [
+        "assignment",
+        "exam",
+        "explain",
+        "honesty"
+      ],
+      "develop": [
+        "fundamental",
+        "debug",
+        "test",
+        "deploy"
+      ]
+    },
+    "preferred_tools": [
+      "chatgpt",
+      "github-copilot",
+      "notebooklm",
+      "openai-codex"
+    ],
+    "preferred_resources": [
+      "cs50-python",
+      "github-skills",
+      "full-stack-open",
+      "openai-prompting",
+      "microsoft-ai-assisted-development"
+    ],
+    "portfolio": {
+      "title": "Explainable end-to-end portfolio project",
+      "problem": "Build and deploy a project you can explain without the assistant, including tests, debugging notes and a transparent AI-use log.",
+      "deliverables": [
+        "Learning objectives",
+        "Architecture explanation",
+        "Implementation history",
+        "Tests and debugging diary",
+        "Deployment",
+        "AI assistance disclosure"
+      ],
+      "proof_metrics": [
+        "Concepts explained unaided",
+        "Bugs fixed independently",
+        "Test quality",
+        "Project completeness",
+        "Interview readiness"
+      ]
+    },
+    "adjacent_tracks": [
+      "software-developer",
+      "qa-test-engineer",
+      "data-analyst"
+    ],
+    "starter_experiments": [
+      "Ask AI for a hint ladder rather than a full solution",
+      "Explain generated code line by line and rewrite one part yourself",
+      "Create tests before asking AI to implement a feature"
+    ]
+  },
+  {
+    "id": "administrative-professional",
+    "name": "Administrative & Office Professional",
+    "icon": "ADMIN",
+    "category": "business-operations",
+    "category_label": "Business & Operations",
+    "audience": "Administrative assistants, executive assistants, coordinators, data-entry staff and office professionals.",
+    "why_people_feel_threatened": "AI can draft messages, summarize meetings, format documents and automate repetitive office workflows.",
+    "advantage_shift": "Move from processing information manually to coordinating people, exceptions, priorities and trusted workflows.",
+    "exposure_base": 80,
+    "common_tasks": [
+      "Manage calendars and inboxes",
+      "Prepare documents",
+      "Take meeting notes",
+      "Enter and reconcile information",
+      "Coordinate travel or events",
+      "Follow up on requests"
+    ],
+    "human_value": [
+      "Discretion and trust",
+      "Priority judgment",
+      "Relationship coordination",
+      "Handling exceptions and sensitive context"
+    ],
+    "task_examples": {
+      "automate": "Draft routine correspondence, summaries and standardized documents",
+      "accelerate": "Prepare agendas, compare schedules and organize action items",
+      "human_led": "Handle sensitive priorities, approvals and interpersonal exceptions",
+      "develop": "Learn workflow automation, data quality and executive communication"
+    },
+    "task_keywords": {
+      "automate": [
+        "data entry",
+        "format",
+        "minutes",
+        "routine email",
+        "template"
+      ],
+      "human_led": [
+        "confidential",
+        "priority",
+        "executive",
+        "approval",
+        "relationship"
+      ],
+      "develop": [
+        "automation",
+        "data quality",
+        "communication",
+        "coordination"
+      ]
+    },
+    "preferred_tools": [
+      "microsoft-365-copilot",
+      "google-workspace-gemini",
+      "power-automate",
+      "adobe-acrobat-ai"
+    ],
+    "preferred_resources": [
+      "microsoft-copilot-learning",
+      "power-automate-learning",
+      "google-workspace-learning",
+      "openai-prompting",
+      "canada-guide-generative-ai"
+    ],
+    "portfolio": {
+      "title": "AI-assisted office workflow redesign",
+      "problem": "Redesign one recurring office process so drafts and routing become faster while approvals, sensitive information and exceptions remain controlled.",
+      "deliverables": [
+        "Current-state process map",
+        "Data classification",
+        "Approved templates",
+        "Automation prototype",
+        "Exception and approval rules",
+        "Time-and-quality comparison"
+      ],
+      "proof_metrics": [
+        "Hours per cycle",
+        "Missed follow-ups",
+        "Correction rate",
+        "Approval turnaround",
+        "Sensitive-data incidents"
+      ]
+    },
+    "adjacent_tracks": [
+      "project-manager",
+      "operations-logistics",
+      "customer-support"
+    ],
+    "starter_experiments": [
+      "Turn non-sensitive meeting notes into an action register and verify owners",
+      "Draft three versions of a routine email and standardize the best template",
+      "Automate reminders for a low-risk recurring process"
+    ]
+  },
+  {
+    "id": "project-manager",
+    "name": "Project & Program Manager",
+    "icon": "PLAN",
+    "category": "business-operations",
+    "category_label": "Business & Operations",
+    "audience": "Project coordinators, project managers, program managers and PMO professionals.",
+    "why_people_feel_threatened": "AI can draft plans, status reports, risk lists and meeting summaries.",
+    "advantage_shift": "Compete on dependency judgment, negotiation, escalation, decision quality and keeping people aligned under uncertainty.",
+    "exposure_base": 63,
+    "common_tasks": [
+      "Build project plans",
+      "Track actions and dependencies",
+      "Run meetings",
+      "Manage risks",
+      "Report status",
+      "Coordinate stakeholders"
+    ],
+    "human_value": [
+      "Negotiation and influence",
+      "Dependency awareness",
+      "Escalation judgment",
+      "Accountability for outcomes"
+    ],
+    "task_examples": {
+      "automate": "Draft status reports, action logs and standard project documents",
+      "accelerate": "Surface dependencies and generate scenario options",
+      "human_led": "Negotiate priorities, escalate risks and secure commitments",
+      "develop": "Strengthen data-driven delivery, AI governance and change management"
+    },
+    "task_keywords": {
+      "automate": [
+        "status report",
+        "minutes",
+        "action log",
+        "template"
+      ],
+      "human_led": [
+        "stakeholder",
+        "escalation",
+        "commitment",
+        "priority",
+        "conflict"
+      ],
+      "develop": [
+        "governance",
+        "change management",
+        "forecast",
+        "measurement"
+      ]
+    },
+    "preferred_tools": [
+      "microsoft-365-copilot",
+      "asana-ai",
+      "miro-ai",
+      "otter-ai"
+    ],
+    "preferred_resources": [
+      "pmi-ai-project-management",
+      "microsoft-copilot-learning",
+      "openai-prompting",
+      "nist-ai-rmf",
+      "power-automate-learning"
+    ],
+    "portfolio": {
+      "title": "AI-assisted project control system",
+      "problem": "Create a project operating rhythm that converts meetings and updates into traceable actions while keeping commitments, risk acceptance and escalation human-owned.",
+      "deliverables": [
+        "Project charter",
+        "Dependency map",
+        "AI-assisted status template",
+        "Risk and decision log",
+        "Escalation criteria",
+        "Delivery scorecard"
+      ],
+      "proof_metrics": [
+        "Reporting time",
+        "Overdue actions",
+        "Forecast accuracy",
+        "Unresolved risks",
+        "Stakeholder confidence"
+      ]
+    },
+    "adjacent_tracks": [
+      "product-manager",
+      "operations-logistics",
+      "engineering-leader"
+    ],
+    "starter_experiments": [
+      "Convert sanitized notes into a draft action log and verify every owner",
+      "Generate a risk pre-mortem and challenge it with stakeholders",
+      "Create weekly status summaries from structured updates"
+    ]
+  },
+  {
+    "id": "operations-logistics",
+    "name": "Operations & Logistics Professional",
+    "icon": "OPS",
+    "category": "business-operations",
+    "category_label": "Business & Operations",
+    "audience": "Operations coordinators, logistics planners, procurement staff and process-improvement professionals.",
+    "why_people_feel_threatened": "AI can classify requests, forecast patterns, draft procedures and automate routine coordination.",
+    "advantage_shift": "Compete on exception management, supplier relationships, process design, safety and accountable operational decisions.",
+    "exposure_base": 69,
+    "common_tasks": [
+      "Schedule resources",
+      "Track orders or inventory",
+      "Coordinate suppliers",
+      "Prepare procedures",
+      "Resolve exceptions",
+      "Report operational performance"
+    ],
+    "human_value": [
+      "Exception handling",
+      "Safety and service judgment",
+      "Supplier negotiation",
+      "End-to-end process understanding"
+    ],
+    "task_examples": {
+      "automate": "Classify routine requests and draft standard procedures",
+      "accelerate": "Analyze recurring delays and model scenarios",
+      "human_led": "Approve exceptions, supplier choices and safety-sensitive decisions",
+      "develop": "Build process automation, forecasting and data-governance skills"
+    },
+    "task_keywords": {
+      "automate": [
+        "classify",
+        "routine request",
+        "procedure",
+        "data entry"
+      ],
+      "human_led": [
+        "supplier",
+        "safety",
+        "exception",
+        "approval",
+        "service failure"
+      ],
+      "develop": [
+        "forecast",
+        "automation",
+        "process design",
+        "data governance"
+      ]
+    },
+    "preferred_tools": [
+      "power-automate",
+      "zapier-ai",
+      "chatgpt",
+      "notebooklm"
+    ],
+    "preferred_resources": [
+      "power-automate-learning",
+      "openai-prompting",
+      "microsoft-copilot-learning",
+      "nist-ai-rmf",
+      "google-workspace-learning"
+    ],
+    "portfolio": {
+      "title": "AI-assisted operational bottleneck improvement",
+      "problem": "Use public or synthetic operational data to improve one bottleneck while documenting exception rules, approvals and human service responsibilities.",
+      "deliverables": [
+        "Process map",
+        "Baseline performance data",
+        "Automation or analysis prototype",
+        "Exception matrix",
+        "Control plan",
+        "Measured pilot results"
+      ],
+      "proof_metrics": [
+        "Cycle time",
+        "Exception rate",
+        "Service level",
+        "Manual corrections",
+        "Escalation quality"
+      ]
+    },
+    "adjacent_tracks": [
+      "project-manager",
+      "data-analyst",
+      "administrative-professional"
+    ],
+    "starter_experiments": [
+      "Cluster reasons for delay from sanitized records",
+      "Draft a standard operating procedure and run a human safety review",
+      "Automate one low-risk notification or handoff"
+    ]
+  },
+  {
+    "id": "accountant-bookkeeper",
+    "name": "Accountant & Bookkeeper",
+    "icon": "ACC",
+    "category": "business-operations",
+    "category_label": "Business & Operations",
+    "audience": "Bookkeepers, accounting technicians, accountants and finance-operations staff.",
+    "why_people_feel_threatened": "Document extraction, coding, reconciliation and first-draft reporting are increasingly automatable.",
+    "advantage_shift": "Compete on controls, exception investigation, compliance, interpretation and trusted advice—not manual transaction entry alone.",
+    "exposure_base": 78,
+    "common_tasks": [
+      "Record and categorize transactions",
+      "Reconcile accounts",
+      "Prepare reports",
+      "Review invoices and receipts",
+      "Support tax or audit work",
+      "Explain financial results"
+    ],
+    "human_value": [
+      "Control design",
+      "Professional skepticism",
+      "Compliance judgment",
+      "Client and management advice"
+    ],
+    "task_examples": {
+      "automate": "Extract and classify standard documents with review",
+      "accelerate": "Investigate variances and draft management commentary",
+      "human_led": "Approve entries, controls, filings and professional conclusions",
+      "develop": "Strengthen analytics, advisory communication and AI control testing"
+    },
+    "task_keywords": {
+      "automate": [
+        "invoice",
+        "receipt",
+        "categorize",
+        "data entry",
+        "reconcile"
+      ],
+      "human_led": [
+        "filing",
+        "audit",
+        "control",
+        "approve",
+        "compliance"
+      ],
+      "develop": [
+        "analytics",
+        "advisory",
+        "control testing",
+        "forecast"
+      ]
+    },
+    "preferred_tools": [
+      "microsoft-365-copilot",
+      "quickbooks-intuit-assist",
+      "adobe-acrobat-ai",
+      "chatgpt"
+    ],
+    "preferred_resources": [
+      "quickbooks-training",
+      "excel-training",
+      "openai-prompting",
+      "nist-ai-rmf",
+      "canada-guide-generative-ai"
+    ],
+    "portfolio": {
+      "title": "Controlled AI-assisted month-end workflow",
+      "problem": "Model a month-end process with synthetic transactions, showing how AI prepares classifications and explanations while reconciliation, approval and compliance remain controlled.",
+      "deliverables": [
+        "Synthetic source documents",
+        "Classification rules",
+        "Reconciliation schedule",
+        "Exception log",
+        "Management commentary",
+        "Control and approval evidence"
+      ],
+      "proof_metrics": [
+        "Processing time",
+        "Classification accuracy",
+        "Unresolved differences",
+        "Reviewer corrections",
+        "Control exceptions"
+      ]
+    },
+    "adjacent_tracks": [
+      "finance-analyst",
+      "operations-logistics",
+      "small-business-owner"
+    ],
+    "starter_experiments": [
+      "Extract fields from synthetic invoices and compare with source documents",
+      "Draft variance commentary only after reconciling the numbers",
+      "Create an exception checklist for unusual transactions"
+    ]
+  },
+  {
+    "id": "finance-analyst",
+    "name": "Financial Analyst",
+    "icon": "FIN",
+    "category": "business-operations",
+    "category_label": "Business & Operations",
+    "audience": "FP&A, investment support, commercial finance and reporting professionals.",
+    "why_people_feel_threatened": "AI can draft models, summarize filings and generate commentary quickly.",
+    "advantage_shift": "Compete on assumptions, scenario design, data integrity, decision framing and accountable financial interpretation.",
+    "exposure_base": 70,
+    "common_tasks": [
+      "Build financial models",
+      "Prepare forecasts",
+      "Analyze variances",
+      "Research companies or markets",
+      "Create management reports",
+      "Support decisions"
+    ],
+    "human_value": [
+      "Assumption judgment",
+      "Scenario design",
+      "Understanding incentives",
+      "Clear communication of uncertainty"
+    ],
+    "task_examples": {
+      "automate": "Draft routine commentary and model documentation",
+      "accelerate": "Compare scenarios and summarize public information",
+      "human_led": "Approve assumptions, valuation logic and recommendations",
+      "develop": "Strengthen data lineage, statistics and model governance"
+    },
+    "task_keywords": {
+      "automate": [
+        "commentary",
+        "documentation",
+        "format",
+        "summary"
+      ],
+      "human_led": [
+        "assumption",
+        "valuation",
+        "recommendation",
+        "forecast",
+        "capital"
+      ],
+      "develop": [
+        "model governance",
+        "statistics",
+        "scenario",
+        "data lineage"
+      ]
+    },
+    "preferred_tools": [
+      "power-bi-copilot",
+      "chatgpt",
+      "microsoft-365-copilot",
+      "notebooklm"
+    ],
+    "preferred_resources": [
+      "microsoft-power-bi-learning",
+      "excel-training",
+      "openai-prompting",
+      "nist-ai-rmf",
+      "canada-guide-generative-ai"
+    ],
+    "portfolio": {
+      "title": "AI-assisted scenario and decision memo",
+      "problem": "Build a transparent financial scenario model using public or synthetic data, with traceable assumptions and a decision memo that distinguishes facts, estimates and judgment.",
+      "deliverables": [
+        "Source and assumption register",
+        "Scenario model",
+        "Sensitivity analysis",
+        "Quality checks",
+        "Decision memo",
+        "Human approval log"
+      ],
+      "proof_metrics": [
+        "Model build time",
+        "Formula errors",
+        "Assumptions challenged",
+        "Forecast variance",
+        "Decision clarity"
+      ]
+    },
+    "adjacent_tracks": [
+      "data-analyst",
+      "accountant-bookkeeper",
+      "product-manager"
+    ],
+    "starter_experiments": [
+      "Draft a model structure then independently verify every formula",
+      "Summarize a public filing with page references and spot-check claims",
+      "Generate scenarios from explicit assumptions rather than asking for a prediction"
+    ]
+  },
+  {
+    "id": "customer-support",
+    "name": "Customer Support & Contact Centre",
+    "icon": "CARE",
+    "category": "business-operations",
+    "category_label": "Business & Operations",
+    "audience": "Customer-service representatives, contact-centre agents, support specialists and support team leads.",
+    "why_people_feel_threatened": "Bots can answer routine questions, summarize conversations and suggest replies.",
+    "advantage_shift": "Compete on empathy, difficult-case judgment, escalation, retention and improving the knowledge system behind support.",
+    "exposure_base": 82,
+    "common_tasks": [
+      "Answer customer questions",
+      "Troubleshoot issues",
+      "Document interactions",
+      "Handle complaints",
+      "Escalate cases",
+      "Update knowledge articles"
+    ],
+    "human_value": [
+      "Empathy and de-escalation",
+      "Exception judgment",
+      "Customer trust",
+      "Ownership of difficult outcomes"
+    ],
+    "task_examples": {
+      "automate": "Draft routine replies and summarize interactions",
+      "accelerate": "Retrieve policy-grounded answers and suggest troubleshooting steps",
+      "human_led": "Handle complaints, vulnerable customers and high-impact exceptions",
+      "develop": "Learn knowledge management, quality assurance and conversation design"
+    },
+    "task_keywords": {
+      "automate": [
+        "routine reply",
+        "summary",
+        "classification",
+        "faq"
+      ],
+      "human_led": [
+        "complaint",
+        "refund",
+        "vulnerable",
+        "escalation",
+        "retention"
+      ],
+      "develop": [
+        "knowledge management",
+        "quality",
+        "conversation design",
+        "analytics"
+      ]
+    },
+    "preferred_tools": [
+      "zendesk-ai",
+      "intercom-fin",
+      "chatgpt",
+      "notebooklm"
+    ],
+    "preferred_resources": [
+      "zendesk-training",
+      "intercom-academy",
+      "openai-prompting",
+      "canada-guide-generative-ai",
+      "nist-ai-rmf"
+    ],
+    "portfolio": {
+      "title": "Human-escalated AI support pilot",
+      "problem": "Design a small support flow where AI prepares grounded routine responses and humans retain control over exceptions, complaints and policy-sensitive outcomes.",
+      "deliverables": [
+        "Intent taxonomy",
+        "Approved knowledge sources",
+        "Response templates",
+        "Escalation matrix",
+        "Quality review sample",
+        "Pilot scorecard"
+      ],
+      "proof_metrics": [
+        "Handle time",
+        "Resolution rate",
+        "Escalation accuracy",
+        "Customer satisfaction",
+        "Unsupported claims"
+      ]
+    },
+    "adjacent_tracks": [
+      "sales-business-development",
+      "it-support",
+      "administrative-professional"
+    ],
+    "starter_experiments": [
+      "Draft a response from an approved knowledge article and verify every statement",
+      "Cluster sanitized tickets into knowledge gaps",
+      "Create an escalation checklist for emotional or high-impact cases"
+    ]
+  },
+  {
+    "id": "sales-business-development",
+    "name": "Sales & Business Development",
+    "icon": "SALE",
+    "category": "business-operations",
+    "category_label": "Business & Operations",
+    "audience": "Sales representatives, account executives, business-development staff and revenue leaders.",
+    "why_people_feel_threatened": "AI can research accounts, draft outreach, summarize calls and update CRM records.",
+    "advantage_shift": "Compete on trust, discovery, negotiation, commercial judgment and creating differentiated customer value.",
+    "exposure_base": 66,
+    "common_tasks": [
+      "Research prospects",
+      "Write outreach",
+      "Run discovery calls",
+      "Prepare proposals",
+      "Update CRM records",
+      "Negotiate and close deals"
+    ],
+    "human_value": [
+      "Relationship trust",
+      "Discovery and listening",
+      "Negotiation",
+      "Commercial accountability"
+    ],
+    "task_examples": {
+      "automate": "Draft CRM notes and first-pass outreach variants",
+      "accelerate": "Research public account context and prepare discovery questions",
+      "human_led": "Make commitments, negotiate terms and manage relationships",
+      "develop": "Strengthen consultative selling, data discipline and AI-assisted account planning"
+    },
+    "task_keywords": {
+      "automate": [
+        "crm",
+        "follow-up",
+        "outreach draft",
+        "summary"
+      ],
+      "human_led": [
+        "negotiate",
+        "commitment",
+        "relationship",
+        "pricing",
+        "contract"
+      ],
+      "develop": [
+        "discovery",
+        "account planning",
+        "data discipline",
+        "consultative"
+      ]
+    },
+    "preferred_tools": [
+      "hubspot-ai",
+      "salesforce-einstein",
+      "chatgpt",
+      "otter-ai"
+    ],
+    "preferred_resources": [
+      "hubspot-ai-sales",
+      "salesforce-trailhead-ai",
+      "openai-prompting",
+      "canada-guide-generative-ai",
+      "openai-academy"
+    ],
+    "portfolio": {
+      "title": "AI-assisted account planning case study",
+      "problem": "Build an account plan from public or synthetic information, showing how AI reduces preparation time while discovery, claims, pricing and commitments remain human-controlled.",
+      "deliverables": [
+        "Ideal-customer profile",
+        "Public-source research brief",
+        "Discovery guide",
+        "Personalized outreach sequence",
+        "CRM data-quality rules",
+        "Outcome review"
+      ],
+      "proof_metrics": [
+        "Research time",
+        "Reply quality",
+        "Discovery depth",
+        "CRM completeness",
+        "Unsupported claims removed"
+      ]
+    },
+    "adjacent_tracks": [
+      "marketing-content",
+      "customer-support",
+      "small-business-owner"
+    ],
+    "starter_experiments": [
+      "Create a public-source account brief and verify every fact",
+      "Draft outreach variants then rewrite for genuine relevance",
+      "Summarize a mock discovery call into CRM fields and check omissions"
+    ]
+  },
+  {
+    "id": "hr-recruiter",
+    "name": "HR & Recruiting Professional",
+    "icon": "HR",
+    "category": "business-operations",
+    "category_label": "Business & Operations",
+    "audience": "Recruiters, HR coordinators, talent partners and people-operations professionals.",
+    "why_people_feel_threatened": "AI can draft job descriptions, screen information, summarize interviews and answer routine employee questions.",
+    "advantage_shift": "Compete on fair judgment, human relationships, organizational context, sensitive-case handling and responsible workforce design.",
+    "exposure_base": 73,
+    "common_tasks": [
+      "Draft job descriptions",
+      "Source or screen candidates",
+      "Coordinate interviews",
+      "Support employee questions",
+      "Prepare policies",
+      "Analyze workforce data"
+    ],
+    "human_value": [
+      "Fairness and due process",
+      "Sensitive conversations",
+      "Organizational trust",
+      "Context-aware people decisions"
+    ],
+    "task_examples": {
+      "automate": "Draft standard documents and routine employee answers",
+      "accelerate": "Organize candidate evidence and workforce themes",
+      "human_led": "Make consequential people decisions and handle sensitive cases",
+      "develop": "Strengthen bias testing, data privacy and workforce planning"
+    },
+    "task_keywords": {
+      "automate": [
+        "job description",
+        "schedule",
+        "faq",
+        "template"
+      ],
+      "human_led": [
+        "hire",
+        "discipline",
+        "termination",
+        "sensitive",
+        "grievance"
+      ],
+      "develop": [
+        "bias",
+        "privacy",
+        "workforce planning",
+        "analytics"
+      ]
+    },
+    "preferred_tools": [
+      "microsoft-365-copilot",
+      "chatgpt",
+      "otter-ai",
+      "notion-ai"
+    ],
+    "preferred_resources": [
+      "cipd-ai-workplace",
+      "canada-guide-generative-ai",
+      "nist-ai-rmf",
+      "openai-prompting",
+      "microsoft-copilot-learning"
+    ],
+    "portfolio": {
+      "title": "Fair and auditable HR workflow",
+      "problem": "Redesign one low-risk HR process so drafting and organization improve without allowing AI to make employment decisions or expose sensitive data.",
+      "deliverables": [
+        "Process and legal boundary map",
+        "Data-minimization rules",
+        "Approved templates",
+        "Bias and quality checklist",
+        "Human decision points",
+        "Pilot review"
+      ],
+      "proof_metrics": [
+        "Processing time",
+        "Candidate or employee errors",
+        "Bias checks",
+        "Human overrides",
+        "Privacy exceptions"
+      ]
+    },
+    "adjacent_tracks": [
+      "administrative-professional",
+      "project-manager",
+      "teacher-educator"
+    ],
+    "starter_experiments": [
+      "Draft a job description and audit it for unnecessary or biased criteria",
+      "Summarize a synthetic interview against a fixed rubric without scoring the candidate",
+      "Create a routine policy FAQ from approved text"
+    ]
+  },
+  {
+    "id": "marketing-content",
+    "name": "Marketing & Content Professional",
+    "icon": "MKT",
+    "category": "creative-communication",
+    "category_label": "Creative & Communication",
+    "audience": "Digital marketers, content strategists, social-media professionals and campaign managers.",
+    "why_people_feel_threatened": "AI can produce large amounts of generic copy, images and campaign variants at very low cost.",
+    "advantage_shift": "Compete on audience insight, positioning, brand distinctiveness, experimentation and editorial judgment.",
+    "exposure_base": 79,
+    "common_tasks": [
+      "Research audiences",
+      "Plan campaigns",
+      "Write content",
+      "Create social posts",
+      "Analyze performance",
+      "Coordinate creative work"
+    ],
+    "human_value": [
+      "Brand and audience judgment",
+      "Original positioning",
+      "Experiment design",
+      "Ethical claims and reputation management"
+    ],
+    "task_examples": {
+      "automate": "Draft variants, repurpose approved content and format channel assets",
+      "accelerate": "Explore audience questions and campaign concepts",
+      "human_led": "Set positioning, approve claims and protect brand trust",
+      "develop": "Strengthen research, measurement and creative direction"
+    },
+    "task_keywords": {
+      "automate": [
+        "variant",
+        "repurpose",
+        "caption",
+        "format"
+      ],
+      "human_led": [
+        "brand",
+        "claim",
+        "positioning",
+        "reputation",
+        "ethics"
+      ],
+      "develop": [
+        "research",
+        "measurement",
+        "creative direction",
+        "experiment"
+      ]
+    },
+    "preferred_tools": [
+      "chatgpt",
+      "hubspot-ai",
+      "canva-magic-studio",
+      "grammarly"
+    ],
+    "preferred_resources": [
+      "hubspot-content-marketing",
+      "hubspot-ai-marketing",
+      "canva-design-school",
+      "openai-prompting",
+      "google-digital-marketing"
+    ],
+    "portfolio": {
+      "title": "Human-directed AI campaign experiment",
+      "problem": "Create a small campaign from evidence-based audience insight, using AI for variants while documenting originality, claim review and measured results.",
+      "deliverables": [
+        "Audience insight brief",
+        "Positioning statement",
+        "Channel plan",
+        "AI-assisted asset variants",
+        "Claim and brand review",
+        "Experiment results"
+      ],
+      "proof_metrics": [
+        "Production time",
+        "Engagement quality",
+        "Conversion signal",
+        "Brand corrections",
+        "Unsupported claims removed"
+      ]
+    },
+    "adjacent_tracks": [
+      "sales-business-development",
+      "writer-editor",
+      "graphic-ui-designer"
+    ],
+    "starter_experiments": [
+      "Generate five copy variants from one approved message and score them against brand criteria",
+      "Repurpose a long article into channel drafts and fact-check each",
+      "Use AI to propose hypotheses, not to invent customer evidence"
+    ]
+  },
+  {
+    "id": "graphic-ui-designer",
+    "name": "Graphic & UI Designer",
+    "icon": "DES",
+    "category": "creative-communication",
+    "category_label": "Creative & Communication",
+    "audience": "Graphic designers, UI designers, brand designers and digital creative professionals.",
+    "why_people_feel_threatened": "Generative tools can create rapid visual concepts and variations, putting pressure on routine production work.",
+    "advantage_shift": "Compete on concept quality, design systems, accessibility, taste, user understanding and consistent execution.",
+    "exposure_base": 77,
+    "common_tasks": [
+      "Develop visual concepts",
+      "Create layouts",
+      "Build design systems",
+      "Prepare assets",
+      "Review accessibility",
+      "Present and revise work"
+    ],
+    "human_value": [
+      "Taste and art direction",
+      "Design-system coherence",
+      "Accessibility judgment",
+      "Interpreting human feedback"
+    ],
+    "task_examples": {
+      "automate": "Create low-stakes variations and resize approved assets",
+      "accelerate": "Explore visual directions and prototype layouts",
+      "human_led": "Set concept, approve representation and protect brand integrity",
+      "develop": "Strengthen research, accessibility and design-system leadership"
+    },
+    "task_keywords": {
+      "automate": [
+        "resize",
+        "variant",
+        "background",
+        "format"
+      ],
+      "human_led": [
+        "concept",
+        "brand",
+        "representation",
+        "accessibility",
+        "user"
+      ],
+      "develop": [
+        "design system",
+        "research",
+        "accessibility",
+        "art direction"
+      ]
+    },
+    "preferred_tools": [
+      "figma-ai",
+      "canva-magic-studio",
+      "adobe-firefly",
+      "chatgpt"
+    ],
+    "preferred_resources": [
+      "canva-design-school",
+      "adobe-firefly-learn",
+      "w3c-accessibility",
+      "openai-prompting",
+      "nist-ai-rmf"
+    ],
+    "portfolio": {
+      "title": "AI-assisted accessible design system",
+      "problem": "Create a small design system and user flow, using generation for exploration while documenting accessibility, representation and final human art direction.",
+      "deliverables": [
+        "Design brief",
+        "Concept alternatives",
+        "Component system",
+        "Accessible user flow",
+        "AI asset provenance log",
+        "Critique and revision record"
+      ],
+      "proof_metrics": [
+        "Concept iteration time",
+        "Accessibility findings",
+        "Consistency defects",
+        "User feedback",
+        "Generated assets rejected"
+      ]
+    },
+    "adjacent_tracks": [
+      "web-app-developer",
+      "marketing-content",
+      "product-manager"
+    ],
+    "starter_experiments": [
+      "Generate mood-board directions then create an original system",
+      "Audit an AI-generated layout against accessibility requirements",
+      "Create asset variants only after locking brand constraints"
+    ]
+  },
+  {
+    "id": "writer-editor",
+    "name": "Writer, Editor & Communications Professional",
+    "icon": "WRITE",
+    "category": "creative-communication",
+    "category_label": "Creative & Communication",
+    "audience": "Writers, editors, corporate communicators, technical writers and publishing professionals.",
+    "why_people_feel_threatened": "AI can generate fluent first drafts and summaries, making generic writing easier to commoditize.",
+    "advantage_shift": "Compete on reporting, voice, structure, fact-checking, editorial judgment and accountable communication.",
+    "exposure_base": 81,
+    "common_tasks": [
+      "Research topics",
+      "Draft articles or documents",
+      "Edit for clarity",
+      "Fact-check claims",
+      "Adapt tone for audiences",
+      "Manage publication workflows"
+    ],
+    "human_value": [
+      "Source judgment",
+      "Distinctive voice",
+      "Narrative structure",
+      "Responsibility for accuracy and impact"
+    ],
+    "task_examples": {
+      "automate": "Create outlines, formatting variants and low-risk summaries",
+      "accelerate": "Compare structures and identify unclear passages",
+      "human_led": "Report facts, approve voice and take responsibility for claims",
+      "develop": "Strengthen source verification, interviewing and editorial strategy"
+    },
+    "task_keywords": {
+      "automate": [
+        "outline",
+        "format",
+        "summary",
+        "headline variant"
+      ],
+      "human_led": [
+        "source",
+        "fact",
+        "quote",
+        "voice",
+        "publish"
+      ],
+      "develop": [
+        "verification",
+        "interview",
+        "editorial strategy",
+        "research"
+      ]
+    },
+    "preferred_tools": [
+      "chatgpt",
+      "grammarly",
+      "notebooklm",
+      "notion-ai"
+    ],
+    "preferred_resources": [
+      "openai-prompting",
+      "purdue-writing-lab",
+      "canada-guide-generative-ai",
+      "openai-academy",
+      "nist-ai-rmf"
+    ],
+    "portfolio": {
+      "title": "Source-traceable AI-assisted publication",
+      "problem": "Produce a substantial article or professional document with a source ledger, transparent AI-use log and clear evidence that editorial judgment shaped the final work.",
+      "deliverables": [
+        "Editorial brief",
+        "Source ledger",
+        "Outline alternatives",
+        "Draft and revision history",
+        "Fact-check report",
+        "Publication and reflection"
+      ],
+      "proof_metrics": [
+        "Research time",
+        "Fact corrections",
+        "Revision cycles",
+        "Voice consistency",
+        "Reader comprehension"
+      ]
+    },
+    "adjacent_tracks": [
+      "marketing-content",
+      "researcher-academic",
+      "freelancer-consultant"
+    ],
+    "starter_experiments": [
+      "Ask AI to critique structure without rewriting the voice",
+      "Summarize sources with citations and compare against originals",
+      "Generate headline options after the article is fact-checked"
+    ]
+  },
+  {
+    "id": "media-video-producer",
+    "name": "Media & Video Producer",
+    "icon": "MEDIA",
+    "category": "creative-communication",
+    "category_label": "Creative & Communication",
+    "audience": "Video editors, producers, podcasters, presentation creators and digital media professionals.",
+    "why_people_feel_threatened": "AI can transcribe, edit, generate visuals and create rough media assets rapidly.",
+    "advantage_shift": "Compete on story, directing, rights, authenticity, production judgment and audience experience.",
+    "exposure_base": 72,
+    "common_tasks": [
+      "Plan stories",
+      "Record audio or video",
+      "Edit footage",
+      "Create graphics",
+      "Manage captions and transcripts",
+      "Publish and analyze content"
+    ],
+    "human_value": [
+      "Story and directing",
+      "Authenticity and consent",
+      "Rights and provenance",
+      "Production quality judgment"
+    ],
+    "task_examples": {
+      "automate": "Transcribe, caption and produce rough cuts",
+      "accelerate": "Generate storyboard alternatives and locate edit points",
+      "human_led": "Approve story, likeness, rights and final representation",
+      "develop": "Strengthen directing, provenance and multi-format production"
+    },
+    "task_keywords": {
+      "automate": [
+        "transcript",
+        "caption",
+        "rough cut",
+        "silence"
+      ],
+      "human_led": [
+        "story",
+        "consent",
+        "likeness",
+        "rights",
+        "publish"
+      ],
+      "develop": [
+        "directing",
+        "provenance",
+        "sound",
+        "production"
+      ]
+    },
+    "preferred_tools": [
+      "descript",
+      "adobe-firefly",
+      "canva-magic-studio",
+      "chatgpt"
+    ],
+    "preferred_resources": [
+      "adobe-firefly-learn",
+      "canva-design-school",
+      "openai-prompting",
+      "w3c-accessibility",
+      "canada-guide-generative-ai"
+    ],
+    "portfolio": {
+      "title": "Human-directed multimedia story",
+      "problem": "Produce a short multimedia story using AI for transcription and draft assets while documenting consent, rights, provenance and final editorial choices.",
+      "deliverables": [
+        "Story brief",
+        "Consent and rights checklist",
+        "Storyboard",
+        "Rough and final edit",
+        "Captions and accessibility",
+        "Asset provenance log"
+      ],
+      "proof_metrics": [
+        "Editing time",
+        "Caption accuracy",
+        "Rights issues",
+        "Audience retention",
+        "Human revisions"
+      ]
+    },
+    "adjacent_tracks": [
+      "marketing-content",
+      "graphic-ui-designer",
+      "writer-editor"
+    ],
+    "starter_experiments": [
+      "Generate a transcript and manually correct names and technical terms",
+      "Create a rough cut from a clearly defined story structure",
+      "Produce visual variants using only licensed or owned source material"
+    ]
+  },
+  {
+    "id": "teacher-educator",
+    "name": "Teacher, Tutor & Trainer",
+    "icon": "EDU",
+    "category": "education-knowledge",
+    "category_label": "Education & Knowledge Work",
+    "audience": "School teachers, tutors, instructors, corporate trainers and learning designers.",
+    "why_people_feel_threatened": "AI can explain concepts, generate practice material and provide instant feedback, creating concern about the teacher’s role.",
+    "advantage_shift": "Compete on motivation, diagnosis, safeguarding, curriculum judgment, human relationships and designing deep learning experiences.",
+    "exposure_base": 57,
+    "common_tasks": [
+      "Plan lessons",
+      "Explain concepts",
+      "Create practice activities",
+      "Give feedback",
+      "Assess learning",
+      "Support struggling or advanced learners"
+    ],
+    "human_value": [
+      "Trust and motivation",
+      "Diagnosing misconceptions",
+      "Safeguarding and inclusion",
+      "Accountability for learning quality"
+    ],
+    "task_examples": {
+      "automate": "Draft practice questions and differentiated examples",
+      "accelerate": "Generate explanation alternatives and rubric-aligned feedback drafts",
+      "human_led": "Assess learners, safeguard wellbeing and make instructional decisions",
+      "develop": "Strengthen AI literacy, assessment design and learning analytics"
+    },
+    "task_keywords": {
+      "automate": [
+        "worksheet",
+        "quiz",
+        "example",
+        "rubric draft"
+      ],
+      "human_led": [
+        "assess",
+        "safeguard",
+        "student",
+        "misconception",
+        "parent"
+      ],
+      "develop": [
+        "assessment design",
+        "learning analytics",
+        "ai literacy",
+        "inclusion"
+      ]
+    },
+    "preferred_tools": [
+      "chatgpt",
+      "notebooklm",
+      "khanmigo",
+      "microsoft-365-copilot"
+    ],
+    "preferred_resources": [
+      "unesco-ai-competency-teachers",
+      "openai-academy",
+      "microsoft-ai-educators",
+      "openai-prompting",
+      "nist-ai-rmf"
+    ],
+    "portfolio": {
+      "title": "Human-supervised AI learning unit",
+      "problem": "Design and teach a short learning unit where AI expands practice and explanation options while assessment, safeguarding and feedback decisions remain teacher-led.",
+      "deliverables": [
+        "Learning objectives",
+        "Lesson sequence",
+        "AI-use boundaries",
+        "Differentiated practice",
+        "Assessment evidence",
+        "Teacher reflection"
+      ],
+      "proof_metrics": [
+        "Preparation time",
+        "Learner progress",
+        "Misconceptions detected",
+        "Feedback corrections",
+        "Safeguarding issues"
+      ]
+    },
+    "adjacent_tracks": [
+      "researcher-academic",
+      "hr-recruiter",
+      "freelancer-consultant"
+    ],
+    "starter_experiments": [
+      "Generate practice at three levels and check curriculum alignment",
+      "Ask AI for misconception hypotheses then diagnose the learner yourself",
+      "Create feedback drafts from a rubric without exposing student identities"
+    ]
+  },
+  {
+    "id": "researcher-academic",
+    "name": "Researcher & Academic",
+    "icon": "R&D",
+    "category": "education-knowledge",
+    "category_label": "Education & Knowledge Work",
+    "audience": "Academic researchers, laboratory staff, research assistants, policy researchers and postgraduate students.",
+    "why_people_feel_threatened": "AI can search, summarize, code, analyze and draft, raising concerns about originality and research roles.",
+    "advantage_shift": "Compete on question quality, methods, evidence, reproducibility, disciplinary judgment and research integrity.",
+    "exposure_base": 62,
+    "common_tasks": [
+      "Review literature",
+      "Design studies",
+      "Collect and analyze data",
+      "Write papers",
+      "Prepare grants",
+      "Present findings"
+    ],
+    "human_value": [
+      "Research question selection",
+      "Methodological rigor",
+      "Evidence interpretation",
+      "Integrity and accountability"
+    ],
+    "task_examples": {
+      "automate": "Format references and draft non-substantive research administration",
+      "accelerate": "Map literature themes and debug analysis code",
+      "human_led": "Choose methods, interpret evidence and make originality claims",
+      "develop": "Strengthen reproducibility, source verification and AI research governance"
+    },
+    "task_keywords": {
+      "automate": [
+        "format citation",
+        "administration",
+        "template"
+      ],
+      "human_led": [
+        "method",
+        "interpret",
+        "original",
+        "ethics",
+        "conclusion"
+      ],
+      "develop": [
+        "reproducibility",
+        "verification",
+        "statistics",
+        "governance"
+      ]
+    },
+    "preferred_tools": [
+      "notebooklm",
+      "elicit",
+      "scite-assistant",
+      "chatgpt"
+    ],
+    "preferred_resources": [
+      "elicit-research-guide",
+      "scite-research-guide",
+      "openai-prompting",
+      "nist-ai-rmf",
+      "unesco-ai-ethics"
+    ],
+    "portfolio": {
+      "title": "Reproducible AI-assisted research mini-study",
+      "problem": "Complete a small study using public or synthetic data, with source traceability, reproducible analysis and explicit documentation of every AI contribution.",
+      "deliverables": [
+        "Research question",
+        "Search and inclusion protocol",
+        "Source ledger",
+        "Reproducible analysis",
+        "Limitations and integrity statement",
+        "Presentation or preprint"
+      ],
+      "proof_metrics": [
+        "Sources verified",
+        "Analysis reproducibility",
+        "Unsupported claims",
+        "Time saved",
+        "Method changes after review"
+      ]
+    },
+    "adjacent_tracks": [
+      "data-analyst",
+      "teacher-educator",
+      "writer-editor"
+    ],
+    "starter_experiments": [
+      "Use AI to suggest search terms but run and document the search yourself",
+      "Compare a generated literature map with source abstracts",
+      "Ask AI to debug code while preserving a reproducible notebook"
+    ]
+  },
+  {
+    "id": "legal-paralegal",
+    "name": "Legal Assistant & Paralegal",
+    "icon": "LAW",
+    "category": "regulated-services",
+    "category_label": "Regulated & Professional Services",
+    "audience": "Legal assistants, paralegals, law clerks and legal-operations staff working under applicable professional rules.",
+    "why_people_feel_threatened": "AI can summarize documents, draft clauses and accelerate legal research, increasing pressure on routine document work.",
+    "advantage_shift": "Compete on source verification, procedure, client context, confidentiality and professional accountability.",
+    "exposure_base": 75,
+    "common_tasks": [
+      "Organize case files",
+      "Summarize documents",
+      "Conduct legal research",
+      "Draft correspondence",
+      "Track deadlines",
+      "Support filings or discovery"
+    ],
+    "human_value": [
+      "Confidentiality",
+      "Citation and source verification",
+      "Procedural accuracy",
+      "Understanding client context"
+    ],
+    "task_examples": {
+      "automate": "Draft non-final summaries and routine document formats",
+      "accelerate": "Locate issues and compare clauses using approved sources",
+      "human_led": "Provide legal judgment, approve filings and protect privilege",
+      "develop": "Strengthen citation checking, AI governance and legal operations"
+    },
+    "task_keywords": {
+      "automate": [
+        "summary",
+        "chronology",
+        "template",
+        "format"
+      ],
+      "human_led": [
+        "legal advice",
+        "filing",
+        "privilege",
+        "court",
+        "client"
+      ],
+      "develop": [
+        "citation",
+        "governance",
+        "legal operations",
+        "verification"
+      ]
+    },
+    "preferred_tools": [
+      "thomson-reuters-cocounsel",
+      "adobe-acrobat-ai",
+      "notebooklm",
+      "chatgpt"
+    ],
+    "preferred_resources": [
+      "aba-generative-ai-opinion",
+      "canada-guide-generative-ai",
+      "nist-ai-rmf",
+      "openai-prompting",
+      "openai-academy"
+    ],
+    "portfolio": {
+      "title": "Source-verified legal document workflow",
+      "problem": "Using public or synthetic materials, build a document-review workflow that demonstrates citation verification, confidentiality boundaries and attorney or authorized human approval.",
+      "deliverables": [
+        "Matter and authority boundaries",
+        "Public or synthetic document set",
+        "Chronology or issue matrix",
+        "Citation verification log",
+        "Privilege and privacy checklist",
+        "Human approval record"
+      ],
+      "proof_metrics": [
+        "Review time",
+        "Citation errors",
+        "Missed issues",
+        "Human corrections",
+        "Confidentiality exceptions"
+      ]
+    },
+    "adjacent_tracks": [
+      "administrative-professional",
+      "project-manager",
+      "researcher-academic"
+    ],
+    "starter_experiments": [
+      "Create a chronology from public documents and verify each date",
+      "Compare clauses without requesting legal conclusions",
+      "Draft correspondence only after defining the applicable authority and reviewer"
+    ]
+  },
+  {
+    "id": "healthcare-administration",
+    "name": "Healthcare Administration",
+    "icon": "HLTH",
+    "category": "regulated-services",
+    "category_label": "Regulated & Professional Services",
+    "audience": "Clinic administrators, medical-office staff, health-information staff and non-clinical healthcare operations professionals.",
+    "why_people_feel_threatened": "AI can summarize documents, route messages, automate scheduling and draft administrative communication.",
+    "advantage_shift": "Compete on privacy, patient experience, regulatory procedure, exception handling and safe coordination across care teams.",
+    "exposure_base": 65,
+    "common_tasks": [
+      "Schedule and coordinate services",
+      "Process forms and records",
+      "Communicate with patients",
+      "Support billing",
+      "Prepare reports",
+      "Manage operational exceptions"
+    ],
+    "human_value": [
+      "Privacy and consent",
+      "Patient-centered communication",
+      "Regulatory procedure",
+      "Safe escalation"
+    ],
+    "task_examples": {
+      "automate": "Draft routine non-clinical communication and form summaries in approved systems",
+      "accelerate": "Route administrative requests and detect missing information",
+      "human_led": "Handle consent, identity, clinical escalation and sensitive exceptions",
+      "develop": "Strengthen privacy, workflow design and health-data governance"
+    },
+    "task_keywords": {
+      "automate": [
+        "schedule",
+        "form",
+        "routine message",
+        "summary"
+      ],
+      "human_led": [
+        "patient",
+        "consent",
+        "clinical",
+        "identity",
+        "emergency"
+      ],
+      "develop": [
+        "privacy",
+        "health data",
+        "workflow",
+        "governance"
+      ]
+    },
+    "preferred_tools": [
+      "microsoft-365-copilot",
+      "adobe-acrobat-ai",
+      "power-automate",
+      "chatgpt"
+    ],
+    "preferred_resources": [
+      "who-ai-ethics",
+      "hhs-hipaa-security",
+      "nist-ai-rmf",
+      "canada-guide-generative-ai",
+      "openai-prompting"
+    ],
+    "portfolio": {
+      "title": "Privacy-first healthcare administration workflow",
+      "problem": "Model a non-clinical administrative workflow with synthetic data, preserving privacy, identity checks, escalation and human accountability.",
+      "deliverables": [
+        "Process and data map",
+        "Synthetic records",
+        "Approved communication templates",
+        "Automation prototype",
+        "Escalation and consent rules",
+        "Privacy and quality review"
+      ],
+      "proof_metrics": [
+        "Processing time",
+        "Missing information",
+        "Privacy exceptions",
+        "Patient communication quality",
+        "Escalation accuracy"
+      ]
+    },
+    "adjacent_tracks": [
+      "administrative-professional",
+      "operations-logistics",
+      "project-manager"
+    ],
+    "starter_experiments": [
+      "Draft a routine reminder using synthetic details and review tone",
+      "Identify missing fields in synthetic forms without making clinical judgments",
+      "Automate an internal non-clinical handoff with explicit escalation rules"
+    ]
+  },
+  {
+    "id": "small-business-owner",
+    "name": "Small-Business Owner",
+    "icon": "BIZ",
+    "category": "independent-business",
+    "category_label": "Independent Work & Small Business",
+    "audience": "Owners and operators of small service, retail, local and online businesses.",
+    "why_people_feel_threatened": "Competitors can use AI to market, respond, analyze and automate at lower cost, creating pressure to adopt quickly.",
+    "advantage_shift": "Use AI to remove administrative drag while protecting customer trust, quality, cash control and the distinct value of the business.",
+    "exposure_base": 60,
+    "common_tasks": [
+      "Serve customers",
+      "Manage finances",
+      "Market the business",
+      "Prepare quotes or proposals",
+      "Coordinate operations",
+      "Plan growth"
+    ],
+    "human_value": [
+      "Customer trust",
+      "Local and domain knowledge",
+      "Quality control",
+      "Accountability for business decisions"
+    ],
+    "task_examples": {
+      "automate": "Draft routine marketing, follow-ups and internal records",
+      "accelerate": "Analyze customer themes and prepare quote options",
+      "human_led": "Set pricing, make commitments and protect customer relationships",
+      "develop": "Build workflow automation, financial visibility and AI policy"
+    },
+    "task_keywords": {
+      "automate": [
+        "follow-up",
+        "social post",
+        "invoice draft",
+        "template"
+      ],
+      "human_led": [
+        "pricing",
+        "customer promise",
+        "cash",
+        "contract",
+        "quality"
+      ],
+      "develop": [
+        "automation",
+        "financial visibility",
+        "policy",
+        "analytics"
+      ]
+    },
+    "preferred_tools": [
+      "chatgpt",
+      "microsoft-365-copilot",
+      "zapier-ai",
+      "quickbooks-intuit-assist"
+    ],
+    "preferred_resources": [
+      "bdc-ai-business-guide",
+      "sba-ai-small-business",
+      "openai-academy",
+      "quickbooks-training",
+      "openai-prompting"
+    ],
+    "portfolio": {
+      "title": "AI-assisted small-business operating playbook",
+      "problem": "Improve one customer or administrative workflow with measurable time savings, clear approval rules and no loss of service quality or trust.",
+      "deliverables": [
+        "Business problem and baseline",
+        "Customer and data boundaries",
+        "AI-assisted workflow",
+        "Quality checklist",
+        "Financial impact estimate",
+        "Pilot review and next decision"
+      ],
+      "proof_metrics": [
+        "Owner hours reclaimed",
+        "Response time",
+        "Customer satisfaction",
+        "Error or rework rate",
+        "Cash impact"
+      ]
+    },
+    "adjacent_tracks": [
+      "freelancer-consultant",
+      "sales-business-development",
+      "operations-logistics"
+    ],
+    "starter_experiments": [
+      "Draft quote and follow-up templates then personalize them",
+      "Summarize customer feedback into themes without uploading identities",
+      "Automate one internal reminder or data-transfer step"
+    ]
+  },
+  {
+    "id": "freelancer-consultant",
+    "name": "Freelancer & Consultant",
+    "icon": "PRO",
+    "category": "independent-business",
+    "category_label": "Independent Work & Small Business",
+    "audience": "Independent professionals selling expertise, project delivery or creative services.",
+    "why_people_feel_threatened": "AI lets clients and competitors create drafts quickly, challenging hourly work based on routine production.",
+    "advantage_shift": "Compete on diagnosis, specialized judgment, trust, integration and packaged outcomes rather than unstructured hours.",
+    "exposure_base": 71,
+    "common_tasks": [
+      "Find clients",
+      "Scope projects",
+      "Research and analyze",
+      "Create deliverables",
+      "Manage communication",
+      "Invoice and follow up"
+    ],
+    "human_value": [
+      "Client trust",
+      "Problem diagnosis",
+      "Scope and expectation control",
+      "Accountability for a useful outcome"
+    ],
+    "task_examples": {
+      "automate": "Draft proposals, summaries and routine administration",
+      "accelerate": "Research public context and generate deliverable alternatives",
+      "human_led": "Diagnose the problem, commit to scope and approve client advice",
+      "develop": "Productize expertise, measure value and build secure reusable workflows"
+    },
+    "task_keywords": {
+      "automate": [
+        "proposal draft",
+        "invoice",
+        "summary",
+        "follow-up"
+      ],
+      "human_led": [
+        "scope",
+        "advice",
+        "client",
+        "commitment",
+        "pricing"
+      ],
+      "develop": [
+        "productize",
+        "measurement",
+        "workflow",
+        "specialize"
+      ]
+    },
+    "preferred_tools": [
+      "chatgpt",
+      "notion-ai",
+      "canva-magic-studio",
+      "zapier-ai"
+    ],
+    "preferred_resources": [
+      "openai-academy",
+      "openai-prompting",
+      "hubspot-ai-sales",
+      "canva-design-school",
+      "bdc-ai-business-guide"
+    ],
+    "portfolio": {
+      "title": "Productized AI-assisted professional service",
+      "problem": "Turn one repeatable service into a clearly scoped, AI-assisted offer with quality gates, confidentiality rules and evidence of client value.",
+      "deliverables": [
+        "Ideal client and problem",
+        "Service scope and exclusions",
+        "Reusable workflow and templates",
+        "Quality and privacy checklist",
+        "Sample deliverable",
+        "Value and pricing rationale"
+      ],
+      "proof_metrics": [
+        "Delivery time",
+        "Revision cycles",
+        "Client outcome",
+        "Effective hourly value",
+        "Confidentiality exceptions"
+      ]
+    },
+    "adjacent_tracks": [
+      "small-business-owner",
+      "writer-editor",
+      "project-manager"
+    ],
+    "starter_experiments": [
+      "Draft a proposal from a structured scope checklist",
+      "Create a reusable research workflow using only public information",
+      "Compare time and revision cycles on one AI-assisted deliverable"
+    ]
+  }
+]

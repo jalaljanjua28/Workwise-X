@@ -1,0 +1,10 @@
+steps:
+  - name: gcr.io/google.com/cloudsdktool/cloud-sdk
+    entrypoint: gcloud
+    args:
+      - app
+      - deploy
+      - app.yaml
+      - --project=$PROJECT_ID
+      - --quiet
+timeout: 1800s

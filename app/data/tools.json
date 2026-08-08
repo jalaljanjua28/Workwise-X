@@ -1,0 +1,1093 @@
+[
+  {
+    "id": "chatgpt",
+    "name": "ChatGPT",
+    "vendor": "OpenAI",
+    "kind": "general AI assistant",
+    "url": "https://openai.com/chatgpt/overview/",
+    "best_for": [
+      "drafting and analysis",
+      "idea comparison",
+      "guided learning"
+    ],
+    "skill_level": [
+      "student",
+      "junior",
+      "mid",
+      "senior",
+      "lead",
+      "manager",
+      "founder"
+    ],
+    "track_ids": [
+      "*"
+    ],
+    "category_ids": [],
+    "privacy_note": "Use an approved account and workspace. Do not paste confidential, regulated or personally identifying information unless your organization has authorized the configuration.",
+    "first_step": "Choose one non-confidential repeated task, provide constraints and a quality checklist, then compare the draft with your normal process.",
+    "last_reviewed": "2026-07-25"
+  },
+  {
+    "id": "microsoft-365-copilot",
+    "name": "Microsoft 365 Copilot",
+    "vendor": "Microsoft",
+    "kind": "workplace assistant",
+    "url": "https://learn.microsoft.com/en-us/copilot/microsoft-365/",
+    "best_for": [
+      "documents and presentations",
+      "email and meeting support",
+      "workplace search"
+    ],
+    "skill_level": [
+      "student",
+      "junior",
+      "mid",
+      "senior",
+      "lead",
+      "manager",
+      "founder"
+    ],
+    "track_ids": [],
+    "category_ids": [
+      "business-operations",
+      "regulated-services",
+      "independent-business",
+      "education-knowledge"
+    ],
+    "privacy_note": "Confirm tenant controls, permissions and organizational policy before using workplace content.",
+    "first_step": "Use it on one approved document or meeting workflow and verify every action, owner and claim before sharing.",
+    "last_reviewed": "2026-07-25"
+  },
+  {
+    "id": "google-workspace-gemini",
+    "name": "Gemini for Google Workspace",
+    "vendor": "Google",
+    "kind": "workplace assistant",
+    "url": "https://support.google.com/a/answer/13623623",
+    "best_for": [
+      "drafting in Workspace",
+      "meeting and document assistance",
+      "summaries"
+    ],
+    "skill_level": [
+      "student",
+      "junior",
+      "mid",
+      "senior",
+      "lead",
+      "manager",
+      "founder"
+    ],
+    "track_ids": [],
+    "category_ids": [
+      "business-operations",
+      "education-knowledge",
+      "independent-business"
+    ],
+    "privacy_note": "Use only within an approved Workspace configuration and review data-protection settings.",
+    "first_step": "Draft one routine, non-sensitive document and compare accuracy, tone and time with the manual baseline.",
+    "last_reviewed": "2026-07-25"
+  },
+  {
+    "id": "notebooklm",
+    "name": "NotebookLM",
+    "vendor": "Google",
+    "kind": "source-grounded research assistant",
+    "url": "https://support.google.com/notebooklm/",
+    "best_for": [
+      "working from selected sources",
+      "study guides",
+      "source-grounded summaries"
+    ],
+    "skill_level": [
+      "student",
+      "junior",
+      "mid",
+      "senior",
+      "lead",
+      "manager",
+      "founder"
+    ],
+    "track_ids": [
+      "*"
+    ],
+    "category_ids": [],
+    "privacy_note": "Upload only sources you are permitted to use and check every citation against the original.",
+    "first_step": "Use three public documents, ask for a thematic summary, and verify each important claim against the source.",
+    "last_reviewed": "2026-07-25"
+  },
+  {
+    "id": "perplexity",
+    "name": "Perplexity",
+    "vendor": "Perplexity",
+    "kind": "web research assistant",
+    "url": "https://www.perplexity.ai/help-center/en/",
+    "best_for": [
+      "public web research",
+      "source discovery",
+      "question exploration"
+    ],
+    "skill_level": [
+      "student",
+      "junior",
+      "mid",
+      "senior",
+      "lead",
+      "manager",
+      "founder"
+    ],
+    "track_ids": [
+      "*"
+    ],
+    "category_ids": [],
+    "privacy_note": "Treat citations as leads, not proof. Open and verify primary sources before professional use.",
+    "first_step": "Research a low-risk public topic and create a source ledger that records which claims survived verification.",
+    "last_reviewed": "2026-07-25"
+  },
+  {
+    "id": "notion-ai",
+    "name": "Notion AI",
+    "vendor": "Notion",
+    "kind": "workspace assistant",
+    "url": "https://www.notion.com/help/guides/category/ai",
+    "best_for": [
+      "workspace writing",
+      "knowledge organization",
+      "project summaries"
+    ],
+    "skill_level": [
+      "student",
+      "junior",
+      "mid",
+      "senior",
+      "lead",
+      "manager",
+      "founder"
+    ],
+    "track_ids": [],
+    "category_ids": [
+      "business-operations",
+      "creative-communication",
+      "independent-business",
+      "technology-data"
+    ],
+    "privacy_note": "Confirm workspace permissions and do not expose client or employer material without approval.",
+    "first_step": "Use a non-sensitive project page to produce a summary, then correct missing decisions, owners and context.",
+    "last_reviewed": "2026-07-25"
+  },
+  {
+    "id": "grammarly",
+    "name": "Grammarly",
+    "vendor": "Grammarly",
+    "kind": "writing assistant",
+    "url": "https://support.grammarly.com/hc/en-us/categories/360002015271",
+    "best_for": [
+      "clarity and tone",
+      "editing support",
+      "writing consistency"
+    ],
+    "skill_level": [
+      "student",
+      "junior",
+      "mid",
+      "senior",
+      "lead",
+      "manager",
+      "founder"
+    ],
+    "track_ids": [],
+    "category_ids": [
+      "creative-communication",
+      "business-operations",
+      "independent-business"
+    ],
+    "privacy_note": "Review data handling and avoid sensitive text in unapproved accounts. Preserve the author’s meaning and voice.",
+    "first_step": "Edit one familiar document, review each suggestion individually and record which changes improved or distorted meaning.",
+    "last_reviewed": "2026-07-25"
+  },
+  {
+    "id": "otter-ai",
+    "name": "Otter.ai",
+    "vendor": "Otter.ai",
+    "kind": "meeting transcription assistant",
+    "url": "https://help.otter.ai/",
+    "best_for": [
+      "meeting transcription",
+      "action summaries",
+      "searchable notes"
+    ],
+    "skill_level": [
+      "student",
+      "junior",
+      "mid",
+      "senior",
+      "lead",
+      "manager",
+      "founder"
+    ],
+    "track_ids": [],
+    "category_ids": [
+      "business-operations",
+      "independent-business"
+    ],
+    "privacy_note": "Obtain required consent before recording and follow workplace, privacy and jurisdictional rules.",
+    "first_step": "Use a mock or consented meeting, then verify names, commitments, dates and sensitive statements against the recording.",
+    "last_reviewed": "2026-07-25"
+  },
+  {
+    "id": "zapier-ai",
+    "name": "Zapier AI",
+    "vendor": "Zapier",
+    "kind": "workflow automation platform",
+    "url": "https://zapier.com/ai",
+    "best_for": [
+      "cross-app automation",
+      "routing and notifications",
+      "repetitive workflows"
+    ],
+    "skill_level": [
+      "student",
+      "junior",
+      "mid",
+      "senior",
+      "lead",
+      "manager",
+      "founder"
+    ],
+    "track_ids": [],
+    "category_ids": [
+      "business-operations",
+      "independent-business",
+      "creative-communication"
+    ],
+    "privacy_note": "Start with low-risk data, least privilege and a reversible workflow. Review connected-app permissions.",
+    "first_step": "Automate one internal reminder using test data, then document failure handling and how to disable the workflow.",
+    "last_reviewed": "2026-07-25"
+  },
+  {
+    "id": "power-automate",
+    "name": "Microsoft Power Automate",
+    "vendor": "Microsoft",
+    "kind": "workflow automation platform",
+    "url": "https://learn.microsoft.com/en-us/power-automate/",
+    "best_for": [
+      "approvals and routing",
+      "desktop and cloud workflows",
+      "repetitive office processes"
+    ],
+    "skill_level": [
+      "student",
+      "junior",
+      "mid",
+      "senior",
+      "lead",
+      "manager",
+      "founder"
+    ],
+    "track_ids": [],
+    "category_ids": [
+      "business-operations",
+      "regulated-services",
+      "independent-business",
+      "technology-data"
+    ],
+    "privacy_note": "Use least-privilege connections, test with synthetic data and keep high-impact approvals human-controlled.",
+    "first_step": "Map one repetitive process, automate only the low-risk handoff, and test error, duplicate and missing-data cases.",
+    "last_reviewed": "2026-07-25"
+  },
+  {
+    "id": "adobe-acrobat-ai",
+    "name": "Acrobat AI Assistant",
+    "vendor": "Adobe",
+    "kind": "document assistant",
+    "url": "https://helpx.adobe.com/acrobat/using/generative-ai.html",
+    "best_for": [
+      "document summaries",
+      "question answering over PDFs",
+      "contract or form navigation"
+    ],
+    "skill_level": [
+      "student",
+      "junior",
+      "mid",
+      "senior",
+      "lead",
+      "manager",
+      "founder"
+    ],
+    "track_ids": [],
+    "category_ids": [
+      "business-operations",
+      "regulated-services"
+    ],
+    "privacy_note": "Use only documents you are permitted to process and verify every material point against the original page.",
+    "first_step": "Use a public PDF, extract a structured summary with page references, and manually check all high-impact statements.",
+    "last_reviewed": "2026-07-25"
+  },
+  {
+    "id": "openai-codex",
+    "name": "OpenAI Codex",
+    "vendor": "OpenAI",
+    "kind": "coding agent",
+    "url": "https://developers.openai.com/codex",
+    "best_for": [
+      "multi-file coding tasks",
+      "repository exploration",
+      "implementation and review workflows"
+    ],
+    "skill_level": [
+      "junior",
+      "mid",
+      "senior",
+      "lead",
+      "manager",
+      "founder"
+    ],
+    "track_ids": [],
+    "category_ids": [
+      "technology-data"
+    ],
+    "privacy_note": "Use approved repositories and review your organization's policy before exposing proprietary code or credentials.",
+    "first_step": "Give it one narrowly scoped issue with acceptance criteria, then review every changed file and run the full test suite.",
+    "last_reviewed": "2026-07-25"
+  },
+  {
+    "id": "github-copilot",
+    "name": "GitHub Copilot",
+    "vendor": "GitHub",
+    "kind": "AI coding assistant",
+    "url": "https://docs.github.com/en/copilot",
+    "best_for": [
+      "inline suggestions",
+      "code explanation",
+      "test and documentation drafts"
+    ],
+    "skill_level": [
+      "student",
+      "junior",
+      "mid",
+      "senior",
+      "lead",
+      "manager",
+      "founder"
+    ],
+    "track_ids": [],
+    "category_ids": [
+      "technology-data"
+    ],
+    "privacy_note": "Check plan-level data controls and employer policy before using private source code.",
+    "first_step": "Use it to explain a familiar module, draft tests and compare the result with tests you would write yourself.",
+    "last_reviewed": "2026-07-25"
+  },
+  {
+    "id": "cursor",
+    "name": "Cursor",
+    "vendor": "Anysphere",
+    "kind": "AI-first code editor",
+    "url": "https://cursor.com/docs",
+    "best_for": [
+      "codebase-aware edits",
+      "rapid prototyping",
+      "refactoring with context"
+    ],
+    "skill_level": [
+      "junior",
+      "mid",
+      "senior",
+      "lead",
+      "manager",
+      "founder"
+    ],
+    "track_ids": [
+      "software-developer",
+      "web-app-developer",
+      "mobile-developer",
+      "qa-test-engineer",
+      "cs-student"
+    ],
+    "category_ids": [],
+    "privacy_note": "Review privacy mode and organization rules before indexing confidential repositories.",
+    "first_step": "Ask for a plan before edits, approve a small change set and inspect the diff before accepting it.",
+    "last_reviewed": "2026-07-25"
+  },
+  {
+    "id": "gemini-code-assist",
+    "name": "Gemini Code Assist",
+    "vendor": "Google",
+    "kind": "AI coding assistant",
+    "url": "https://developers.google.com/gemini-code-assist/docs/overview",
+    "best_for": [
+      "code suggestions",
+      "code explanation",
+      "Google Cloud development"
+    ],
+    "skill_level": [
+      "student",
+      "junior",
+      "mid",
+      "senior",
+      "lead",
+      "manager",
+      "founder"
+    ],
+    "track_ids": [],
+    "category_ids": [
+      "technology-data"
+    ],
+    "privacy_note": "Confirm edition-specific data controls and repository policy before use.",
+    "first_step": "Use it on a small issue, require tests and compare the result with official framework documentation.",
+    "last_reviewed": "2026-07-25"
+  },
+  {
+    "id": "playwright",
+    "name": "Playwright",
+    "vendor": "Microsoft",
+    "kind": "browser test framework",
+    "url": "https://playwright.dev/docs/intro",
+    "best_for": [
+      "end-to-end browser testing",
+      "cross-browser checks",
+      "reliable user-flow evidence"
+    ],
+    "skill_level": [
+      "student",
+      "junior",
+      "mid",
+      "senior",
+      "lead",
+      "manager",
+      "founder"
+    ],
+    "track_ids": [
+      "software-developer",
+      "web-app-developer",
+      "qa-test-engineer",
+      "cs-student"
+    ],
+    "category_ids": [],
+    "privacy_note": "Test data and credentials must be isolated from production. Generated tests still need risk-based review.",
+    "first_step": "Automate one stable critical user journey and add at least two failure-path assertions.",
+    "last_reviewed": "2026-07-25"
+  },
+  {
+    "id": "pytest",
+    "name": "pytest",
+    "vendor": "pytest project",
+    "kind": "Python test framework",
+    "url": "https://docs.pytest.org/en/stable/getting-started.html",
+    "best_for": [
+      "unit and integration tests",
+      "fixtures",
+      "repeatable verification"
+    ],
+    "skill_level": [
+      "student",
+      "junior",
+      "mid",
+      "senior",
+      "lead",
+      "manager",
+      "founder"
+    ],
+    "track_ids": [
+      "software-developer",
+      "web-app-developer",
+      "qa-test-engineer",
+      "it-support",
+      "cs-student"
+    ],
+    "category_ids": [],
+    "privacy_note": "A passing generated test may only confirm the model’s own mistaken assumption. Review assertions and missing cases.",
+    "first_step": "Write tests before changing one small Python behavior, then use AI only to identify overlooked edge cases.",
+    "last_reviewed": "2026-07-25"
+  },
+  {
+    "id": "semgrep",
+    "name": "Semgrep",
+    "vendor": "Semgrep",
+    "kind": "static analysis platform",
+    "url": "https://semgrep.dev/docs/",
+    "best_for": [
+      "security scanning",
+      "code-quality rules",
+      "policy checks"
+    ],
+    "skill_level": [
+      "student",
+      "junior",
+      "mid",
+      "senior",
+      "lead",
+      "manager",
+      "founder"
+    ],
+    "track_ids": [
+      "software-developer",
+      "web-app-developer",
+      "mobile-developer",
+      "qa-test-engineer",
+      "cybersecurity-professional",
+      "engineering-leader"
+    ],
+    "category_ids": [],
+    "privacy_note": "Treat findings as signals requiring human triage; do not assume a clean scan proves security.",
+    "first_step": "Scan a small repository, triage every finding and document false positives and unresolved risk.",
+    "last_reviewed": "2026-07-25"
+  },
+  {
+    "id": "docker",
+    "name": "Docker",
+    "vendor": "Docker",
+    "kind": "container platform",
+    "url": "https://docs.docker.com/get-started/",
+    "best_for": [
+      "reproducible environments",
+      "local deployment",
+      "packaging services"
+    ],
+    "skill_level": [
+      "student",
+      "junior",
+      "mid",
+      "senior",
+      "lead",
+      "manager",
+      "founder"
+    ],
+    "track_ids": [],
+    "category_ids": [
+      "technology-data"
+    ],
+    "privacy_note": "Do not bake credentials into images; scan dependencies and run containers with minimal privileges.",
+    "first_step": "Containerize a small service and prove another person can run the same tests from a clean environment.",
+    "last_reviewed": "2026-07-25"
+  },
+  {
+    "id": "jupyter",
+    "name": "Jupyter",
+    "vendor": "Project Jupyter",
+    "kind": "analysis notebook environment",
+    "url": "https://docs.jupyter.org/en/latest/",
+    "best_for": [
+      "reproducible analysis",
+      "data exploration",
+      "documented code and results"
+    ],
+    "skill_level": [
+      "student",
+      "junior",
+      "mid",
+      "senior",
+      "lead",
+      "manager",
+      "founder"
+    ],
+    "track_ids": [
+      "data-analyst",
+      "finance-analyst",
+      "researcher-academic",
+      "cs-student"
+    ],
+    "category_ids": [],
+    "privacy_note": "Remove secrets and personal data; rerun notebooks from a clean kernel to verify reproducibility.",
+    "first_step": "Create a notebook with a data dictionary, validation checks and an executable top-to-bottom analysis.",
+    "last_reviewed": "2026-07-25"
+  },
+  {
+    "id": "power-bi-copilot",
+    "name": "Copilot in Power BI",
+    "vendor": "Microsoft",
+    "kind": "AI-assisted business intelligence",
+    "url": "https://learn.microsoft.com/en-us/power-bi/create-reports/copilot-introduction",
+    "best_for": [
+      "report creation",
+      "DAX assistance",
+      "narrative summaries"
+    ],
+    "skill_level": [
+      "student",
+      "junior",
+      "mid",
+      "senior",
+      "lead",
+      "manager",
+      "founder"
+    ],
+    "track_ids": [
+      "data-analyst",
+      "finance-analyst",
+      "operations-logistics",
+      "accountant-bookkeeper"
+    ],
+    "category_ids": [],
+    "privacy_note": "Use governed semantic models and verify calculations, filters and narratives against source data.",
+    "first_step": "Create one visual or measure from a governed sample model and independently validate totals and filter behavior.",
+    "last_reviewed": "2026-07-25"
+  },
+  {
+    "id": "microsoft-security-copilot",
+    "name": "Microsoft Security Copilot",
+    "vendor": "Microsoft",
+    "kind": "security AI assistant",
+    "url": "https://learn.microsoft.com/en-us/copilot/security/",
+    "best_for": [
+      "security investigation support",
+      "incident summaries",
+      "threat intelligence workflows"
+    ],
+    "skill_level": [
+      "student",
+      "junior",
+      "mid",
+      "senior",
+      "lead",
+      "manager",
+      "founder"
+    ],
+    "track_ids": [
+      "cybersecurity-professional",
+      "it-support",
+      "engineering-leader"
+    ],
+    "category_ids": [],
+    "privacy_note": "Keep containment and risk acceptance human-controlled; verify all evidence and follow security-data policy.",
+    "first_step": "Use synthetic events to draft an investigation summary and verify every indicator against the raw event set.",
+    "last_reviewed": "2026-07-25"
+  },
+  {
+    "id": "miro-ai",
+    "name": "Miro AI",
+    "vendor": "Miro",
+    "kind": "visual collaboration assistant",
+    "url": "https://help.miro.com/hc/en-us/articles/10254658142114-Miro-AI",
+    "best_for": [
+      "workshop synthesis",
+      "diagram drafts",
+      "brainstorm organization"
+    ],
+    "skill_level": [
+      "student",
+      "junior",
+      "mid",
+      "senior",
+      "lead",
+      "manager",
+      "founder"
+    ],
+    "track_ids": [
+      "product-manager",
+      "project-manager",
+      "engineering-leader",
+      "freelancer-consultant"
+    ],
+    "category_ids": [],
+    "privacy_note": "Avoid confidential board content in unapproved workspaces and verify generated groupings with participants.",
+    "first_step": "Use a mock workshop board, cluster notes, then have a person correct themes and missing dissenting views.",
+    "last_reviewed": "2026-07-25"
+  },
+  {
+    "id": "asana-ai",
+    "name": "Asana AI",
+    "vendor": "Asana",
+    "kind": "work-management assistant",
+    "url": "https://help.asana.com/s/article/asana-ai-features-and-admin-controls",
+    "best_for": [
+      "project summaries",
+      "status drafting",
+      "work prioritization support"
+    ],
+    "skill_level": [
+      "student",
+      "junior",
+      "mid",
+      "senior",
+      "lead",
+      "manager",
+      "founder"
+    ],
+    "track_ids": [
+      "project-manager",
+      "operations-logistics",
+      "product-manager"
+    ],
+    "category_ids": [],
+    "privacy_note": "Review workspace permissions and never let generated summaries replace owner confirmation.",
+    "first_step": "Use a test project to draft status, then verify every date, dependency, owner and risk.",
+    "last_reviewed": "2026-07-25"
+  },
+  {
+    "id": "hubspot-ai",
+    "name": "HubSpot AI",
+    "vendor": "HubSpot",
+    "kind": "marketing and sales assistant",
+    "url": "https://www.hubspot.com/artificial-intelligence",
+    "best_for": [
+      "content and outreach drafts",
+      "CRM productivity",
+      "campaign assistance"
+    ],
+    "skill_level": [
+      "student",
+      "junior",
+      "mid",
+      "senior",
+      "lead",
+      "manager",
+      "founder"
+    ],
+    "track_ids": [
+      "marketing-content",
+      "sales-business-development",
+      "small-business-owner"
+    ],
+    "category_ids": [],
+    "privacy_note": "Use approved customer data and review consent, claims and CRM accuracy before sending or publishing.",
+    "first_step": "Draft one outreach or campaign asset from synthetic data and score it against brand, relevance and claim criteria.",
+    "last_reviewed": "2026-07-25"
+  },
+  {
+    "id": "salesforce-einstein",
+    "name": "Einstein for Sales",
+    "vendor": "Salesforce",
+    "kind": "CRM AI assistant",
+    "url": "https://help.salesforce.com/s/articleView?id=sales.einstein_sales.htm",
+    "best_for": [
+      "CRM summaries",
+      "sales insights",
+      "account preparation"
+    ],
+    "skill_level": [
+      "student",
+      "junior",
+      "mid",
+      "senior",
+      "lead",
+      "manager",
+      "founder"
+    ],
+    "track_ids": [
+      "sales-business-development"
+    ],
+    "category_ids": [],
+    "privacy_note": "Use governed CRM access and verify any prediction, recommendation or customer fact before action.",
+    "first_step": "Use a training account to prepare an opportunity summary, then compare it with source CRM records.",
+    "last_reviewed": "2026-07-25"
+  },
+  {
+    "id": "zendesk-ai",
+    "name": "Zendesk AI",
+    "vendor": "Zendesk",
+    "kind": "customer-service AI",
+    "url": "https://www.zendesk.com/service/ai/",
+    "best_for": [
+      "ticket classification",
+      "agent assistance",
+      "knowledge-based support"
+    ],
+    "skill_level": [
+      "student",
+      "junior",
+      "mid",
+      "senior",
+      "lead",
+      "manager",
+      "founder"
+    ],
+    "track_ids": [
+      "customer-support"
+    ],
+    "category_ids": [],
+    "privacy_note": "Ground replies in approved knowledge and require escalation for exceptions, vulnerable users and high-impact decisions.",
+    "first_step": "Pilot one intent with test tickets and audit unsupported claims, wrong routing and escalation misses.",
+    "last_reviewed": "2026-07-25"
+  },
+  {
+    "id": "intercom-fin",
+    "name": "Fin AI Agent",
+    "vendor": "Intercom",
+    "kind": "customer-service AI agent",
+    "url": "https://www.intercom.com/fin",
+    "best_for": [
+      "knowledge-grounded answers",
+      "routine support automation",
+      "handoff to humans"
+    ],
+    "skill_level": [
+      "student",
+      "junior",
+      "mid",
+      "senior",
+      "lead",
+      "manager",
+      "founder"
+    ],
+    "track_ids": [
+      "customer-support"
+    ],
+    "category_ids": [],
+    "privacy_note": "Use approved knowledge, monitor answer quality and keep refunds, complaints and sensitive exceptions human-controlled.",
+    "first_step": "Test a small FAQ set and manually score grounding, completeness and correct human handoff.",
+    "last_reviewed": "2026-07-25"
+  },
+  {
+    "id": "quickbooks-intuit-assist",
+    "name": "Intuit Assist for QuickBooks",
+    "vendor": "Intuit",
+    "kind": "small-business finance assistant",
+    "url": "https://quickbooks.intuit.com/ai/",
+    "best_for": [
+      "bookkeeping assistance",
+      "business summaries",
+      "small-business workflows"
+    ],
+    "skill_level": [
+      "student",
+      "junior",
+      "mid",
+      "senior",
+      "lead",
+      "manager",
+      "founder"
+    ],
+    "track_ids": [
+      "accountant-bookkeeper",
+      "small-business-owner"
+    ],
+    "category_ids": [],
+    "privacy_note": "Review every classification, reconciliation and financial decision; protect banking and customer information.",
+    "first_step": "Use a sample company to review suggested classifications and record every correction before relying on automation.",
+    "last_reviewed": "2026-07-25"
+  },
+  {
+    "id": "canva-magic-studio",
+    "name": "Canva Magic Studio",
+    "vendor": "Canva",
+    "kind": "generative design suite",
+    "url": "https://www.canva.com/magic-studio/",
+    "best_for": [
+      "creative variants",
+      "social and presentation assets",
+      "rapid layout drafts"
+    ],
+    "skill_level": [
+      "student",
+      "junior",
+      "mid",
+      "senior",
+      "lead",
+      "manager",
+      "founder"
+    ],
+    "track_ids": [],
+    "category_ids": [
+      "creative-communication",
+      "independent-business"
+    ],
+    "privacy_note": "Check rights, brand policy, representation and factual claims before publishing generated assets.",
+    "first_step": "Create variants from an approved brief, then manually select and revise based on brand and accessibility criteria.",
+    "last_reviewed": "2026-07-25"
+  },
+  {
+    "id": "adobe-firefly",
+    "name": "Adobe Firefly",
+    "vendor": "Adobe",
+    "kind": "generative creative platform",
+    "url": "https://www.adobe.com/products/firefly.html",
+    "best_for": [
+      "image generation",
+      "creative exploration",
+      "asset variations"
+    ],
+    "skill_level": [
+      "student",
+      "junior",
+      "mid",
+      "senior",
+      "lead",
+      "manager",
+      "founder"
+    ],
+    "track_ids": [],
+    "category_ids": [
+      "creative-communication"
+    ],
+    "privacy_note": "Review licensing, provenance, likeness and brand rules; do not assume every generated asset is suitable for publication.",
+    "first_step": "Generate concept alternatives from a non-sensitive brief and maintain a provenance and human-selection log.",
+    "last_reviewed": "2026-07-25"
+  },
+  {
+    "id": "figma-ai",
+    "name": "Figma AI",
+    "vendor": "Figma",
+    "kind": "AI-assisted product design",
+    "url": "https://help.figma.com/hc/en-us/articles/24919293730327-Figma-AI",
+    "best_for": [
+      "design exploration",
+      "prototype drafts",
+      "content and layer assistance"
+    ],
+    "skill_level": [
+      "student",
+      "junior",
+      "mid",
+      "senior",
+      "lead",
+      "manager",
+      "founder"
+    ],
+    "track_ids": [
+      "graphic-ui-designer",
+      "web-app-developer",
+      "mobile-developer",
+      "product-manager"
+    ],
+    "category_ids": [],
+    "privacy_note": "Review design data permissions and audit accessibility, originality and design-system consistency.",
+    "first_step": "Use it for a low-fidelity flow, then rebuild and audit the final components against your system.",
+    "last_reviewed": "2026-07-25"
+  },
+  {
+    "id": "descript",
+    "name": "Descript",
+    "vendor": "Descript",
+    "kind": "AI media editor",
+    "url": "https://help.descript.com/hc/en-us",
+    "best_for": [
+      "transcription",
+      "audio and video editing",
+      "caption workflows"
+    ],
+    "skill_level": [
+      "student",
+      "junior",
+      "mid",
+      "senior",
+      "lead",
+      "manager",
+      "founder"
+    ],
+    "track_ids": [
+      "media-video-producer",
+      "marketing-content"
+    ],
+    "category_ids": [],
+    "privacy_note": "Obtain recording consent, verify transcripts and review any synthetic voice or likeness use carefully.",
+    "first_step": "Edit a consented or self-recorded clip, manually correct the transcript and document every generated media change.",
+    "last_reviewed": "2026-07-25"
+  },
+  {
+    "id": "khanmigo",
+    "name": "Khanmigo",
+    "vendor": "Khan Academy",
+    "kind": "AI learning assistant",
+    "url": "https://www.khanmigo.ai/",
+    "best_for": [
+      "guided tutoring",
+      "teacher support",
+      "learning practice"
+    ],
+    "skill_level": [
+      "student",
+      "junior",
+      "mid",
+      "senior",
+      "lead",
+      "manager",
+      "founder"
+    ],
+    "track_ids": [
+      "teacher-educator",
+      "cs-student"
+    ],
+    "category_ids": [],
+    "privacy_note": "Follow school policy, protect student data and keep assessment, safeguarding and instructional judgment teacher-led.",
+    "first_step": "Use it with a public practice concept and compare the hints with your learning objectives and misconception plan.",
+    "last_reviewed": "2026-07-25"
+  },
+  {
+    "id": "thomson-reuters-cocounsel",
+    "name": "CoCounsel",
+    "vendor": "Thomson Reuters",
+    "kind": "professional legal AI",
+    "url": "https://legal.thomsonreuters.com/en/products/cocounsel-legal",
+    "best_for": [
+      "legal research assistance",
+      "document review",
+      "drafting support"
+    ],
+    "skill_level": [
+      "student",
+      "junior",
+      "mid",
+      "senior",
+      "lead",
+      "manager",
+      "founder"
+    ],
+    "track_ids": [
+      "legal-paralegal"
+    ],
+    "category_ids": [],
+    "privacy_note": "Use only under applicable professional rules, approved systems and authorized human supervision; verify every authority.",
+    "first_step": "Use public materials to create an issue matrix and manually validate every cited authority and quoted proposition.",
+    "last_reviewed": "2026-07-25"
+  },
+  {
+    "id": "elicit",
+    "name": "Elicit",
+    "vendor": "Elicit",
+    "kind": "research assistant",
+    "url": "https://support.elicit.com/",
+    "best_for": [
+      "literature discovery",
+      "evidence tables",
+      "paper comparison"
+    ],
+    "skill_level": [
+      "student",
+      "junior",
+      "mid",
+      "senior",
+      "lead",
+      "manager",
+      "founder"
+    ],
+    "track_ids": [
+      "researcher-academic",
+      "data-analyst"
+    ],
+    "category_ids": [],
+    "privacy_note": "Verify paper identity, methods and claims in the source. Do not treat generated synthesis as a systematic review by itself.",
+    "first_step": "Build a small evidence table from public papers and spot-check every extracted field against the PDF.",
+    "last_reviewed": "2026-07-25"
+  },
+  {
+    "id": "scite-assistant",
+    "name": "scite Assistant",
+    "vendor": "scite",
+    "kind": "citation-aware research assistant",
+    "url": "https://help.scite.ai/",
+    "best_for": [
+      "citation context",
+      "literature questions",
+      "claim checking"
+    ],
+    "skill_level": [
+      "student",
+      "junior",
+      "mid",
+      "senior",
+      "lead",
+      "manager",
+      "founder"
+    ],
+    "track_ids": [
+      "researcher-academic",
+      "writer-editor"
+    ],
+    "category_ids": [],
+    "privacy_note": "Read the underlying papers and do not infer consensus from citation counts alone.",
+    "first_step": "Investigate one public claim, open supporting and contrasting papers, and record what the evidence actually shows.",
+    "last_reviewed": "2026-07-25"
+  }
+]

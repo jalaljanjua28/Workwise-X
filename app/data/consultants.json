@@ -1,0 +1,103 @@
+[
+  {
+    "id": "showcase-technology-consultant",
+    "user_id": null,
+    "display_name": "Technology Transformation Specialist",
+    "headline": "Example profile: software, data and AI workflow adoption",
+    "bio": "This non-bookable showcase profile demonstrates how an approved consultant listing can present qualifications, scope, languages and conflict disclosures. Replace it with a verified human profile through the administrative approval workflow.",
+    "qualifications": [
+      "Software architecture and delivery",
+      "AI-assisted development governance",
+      "Professional workflow measurement"
+    ],
+    "track_ids": [
+      "software-developer",
+      "web-app-developer",
+      "mobile-developer",
+      "qa-test-engineer",
+      "data-analyst",
+      "product-manager",
+      "engineering-leader",
+      "cs-student"
+    ],
+    "languages": [
+      "English"
+    ],
+    "years_experience": 12,
+    "meeting_url": null,
+    "conflict_statement": "Showcase listing only. No products, courses or vendors are sponsored.",
+    "status": "approved",
+    "accepting_bookings": false,
+    "created_at": "2026-07-26T00:00:00Z",
+    "updated_at": "2026-07-26T00:00:00Z",
+    "approved_at": "2026-07-26T00:00:00Z",
+    "approved_by": "seed"
+  },
+  {
+    "id": "showcase-business-consultant",
+    "user_id": null,
+    "display_name": "Business Workflow Specialist",
+    "headline": "Example profile: operations, finance and customer-workflow improvement",
+    "bio": "This non-bookable showcase profile illustrates the marketplace structure for business professionals. Production administrators should verify identity, experience, qualifications, insurance where relevant, and conflicts before enabling bookings.",
+    "qualifications": [
+      "Operations and process improvement",
+      "Financial workflow controls",
+      "Change-management facilitation"
+    ],
+    "track_ids": [
+      "administrative-professional",
+      "project-manager",
+      "operations-logistics",
+      "accountant-bookkeeper",
+      "finance-analyst",
+      "customer-support",
+      "sales-business-development",
+      "hr-recruiter",
+      "small-business-owner",
+      "freelancer-consultant"
+    ],
+    "languages": [
+      "English",
+      "Urdu"
+    ],
+    "years_experience": 10,
+    "meeting_url": null,
+    "conflict_statement": "Showcase listing only. Any future referral or sponsorship must be disclosed.",
+    "status": "approved",
+    "accepting_bookings": false,
+    "created_at": "2026-07-26T00:00:00Z",
+    "updated_at": "2026-07-26T00:00:00Z",
+    "approved_at": "2026-07-26T00:00:00Z",
+    "approved_by": "seed"
+  },
+  {
+    "id": "showcase-regulated-consultant",
+    "user_id": null,
+    "display_name": "Responsible AI Practice Specialist",
+    "headline": "Example profile: education and regulated-workflow governance",
+    "bio": "This non-bookable showcase profile demonstrates a cautious listing for education, legal-support and healthcare-administration workflows. It does not provide legal, medical or employment advice and cannot replace the accountable licensed professional.",
+    "qualifications": [
+      "Responsible AI governance",
+      "Education and professional-services workflow review",
+      "Privacy and human-oversight design"
+    ],
+    "track_ids": [
+      "teacher-educator",
+      "researcher-academic",
+      "legal-paralegal",
+      "healthcare-administration"
+    ],
+    "languages": [
+      "English"
+    ],
+    "years_experience": 15,
+    "meeting_url": null,
+    "conflict_statement": "Showcase listing only; no professional advice or endorsement is offered.",
+    "status": "approved",
+    "accepting_bookings": false,
+    "created_at": "2026-07-26T00:00:00Z",
+    "updated_at": "2026-07-26T00:00:00Z",
+    "approved_at": "2026-07-26T00:00:00Z",
+    "approved_by": "seed"
+  }
+]

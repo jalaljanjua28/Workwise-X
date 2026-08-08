@@ -1,0 +1,797 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="WorkWise-X turns AI anxiety into a practical, task-based 90-day professional adaptation plan with human accountability and measurable evidence.">
+  <meta name="theme-color" content="#071a2c">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="WorkWise-X">
+  <meta property="og:title" content="WorkWise-X | Turn AI anxiety into a professional advantage">
+  <meta property="og:description" content="Map your real work, identify useful AI opportunities and build a focused 90-day plan without generic reassurance.">
+  <meta property="og:url" content="https://workwise-x.com/">
+  <meta property="og:image" content="https://workwise-x.com/static/assets/social-preview.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="WorkWise-X presentation cover: turn AI anxiety into a professional advantage">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="WorkWise-X | Turn AI anxiety into a professional advantage">
+  <meta name="twitter:description" content="Build a practical, task-based 90-day professional adaptation plan with human accountability and measurable evidence.">
+  <meta name="twitter:image" content="https://workwise-x.com/static/assets/social-preview.png">
+  <link rel="canonical" href="https://workwise-x.com/">
+  <title>WorkWise-X | AI Advantage Navigator</title>
+  <link rel="icon" href="/static/assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/static/css/styles.css">
+  <script src="/static/js/app.js" defer></script>
+  <script src="/static/js/platform.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to content</a>
+
+  <header class="site-header" id="top">
+    <div class="shell header-inner">
+      <button class="brand" type="button" data-view-target="home" aria-label="WorkWise-X home">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 48 48" role="img">
+            <path d="M11 32c2-10 8-17 19-21-2 7-1 13 7 18-8 1-14 5-18 11-1-4-4-7-8-8Z"></path>
+            <circle cx="30" cy="19" r="3"></circle>
+          </svg>
+        </span>
+        <span class="brand-copy">
+          <strong>WorkWise-X</strong>
+          <small>AI Advantage Navigator</small>
+        </span>
+      </button>
+
+      <button class="mobile-nav-toggle" id="mobile-nav-toggle" type="button" aria-expanded="false" aria-controls="primary-nav">
+        <span></span><span></span><span></span><span class="sr-only">Open navigation</span>
+      </button>
+
+      <nav class="primary-nav" id="primary-nav" aria-label="Primary navigation">
+        <button type="button" data-view-target="home">Home</button>
+        <button type="button" data-view-target="platform">Platform</button>
+        <button type="button" data-view-target="assessment">Assessment</button>
+        <button type="button" data-view-target="resources">Learning library</button>
+        <button type="button" data-view-target="history" id="history-nav" class="hidden">My reports</button>
+      </nav>
+
+      <div class="header-actions">
+        <span class="mode-pill" id="ai-mode-pill" title="Analysis mode">Loading…</span>
+        <a class="button button-ghost header-presentation" href="/presentation.pdf" target="_blank" rel="noopener">Presentation</a>
+        <button type="button" class="button button-ghost" id="auth-open-button">Sign in</button>
+        <div class="user-menu hidden" id="user-menu">
+          <button type="button" class="user-menu-button" id="user-menu-button" aria-expanded="false">
+            <span class="avatar" id="user-avatar">A</span>
+            <span id="user-first-name">Account</span>
+          </button>
+          <div class="user-menu-popover hidden" id="user-menu-popover">
+            <p id="user-email"></p>
+            <button type="button" data-view-target="platform">Platform home</button>
+            <button type="button" data-view-target="passport">Skill Passport</button>
+            <button type="button" data-view-target="organizations">Organizations</button>
+            <button type="button" data-view-target="history">Saved reports</button>
+            <button type="button" data-view-target="account">Account & privacy</button>
+            <button type="button" data-view-target="admin" id="admin-menu-link" class="hidden">Administration</button>
+            <button type="button" id="logout-button">Sign out</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <div class="verification-banner hidden" id="verification-banner"><div class="shell"><span><strong>Verify your email.</strong> Verification protects account recovery and professional evidence sharing.</span><button type="button" id="verification-banner-button">Send verification link</button></div></div>
+
+  <main id="main-content">
+    <section class="app-view active" id="view-home" data-view="home">
+      <section class="hero">
+        <div class="hero-grid shell">
+          <div class="hero-copy">
+            <p class="eyebrow"><span></span> Built for professionals across changing fields</p>
+            <h1>Turn AI anxiety into a <em>professional advantage.</em></h1>
+            <p class="hero-lede">See which parts of your work AI can automate, where it can accelerate you, and which human capabilities will make you more valuable. Leave with a focused 90-day plan—not generic reassurance.</p>
+            <div class="hero-actions">
+              <button class="button button-primary button-large" type="button" data-view-target="assessment">
+                Build my AI advantage plan
+                <span aria-hidden="true">→</span>
+              </button>
+              <a class="button button-secondary button-large" href="/presentation.pdf" target="_blank" rel="noopener">
+                View presentation PDF
+                <span aria-hidden="true">↗</span>
+              </a>
+              <button class="button button-ghost button-large" type="button" id="voice-hero-button">
+                <span class="mic-icon" aria-hidden="true">●</span>
+                Talk to the consultant
+              </button>
+            </div>
+            <div class="trust-row" aria-label="Product principles">
+              <span><b>✓</b> Task-based guidance</span>
+              <span><b>✓</b> Human judgment protected</span>
+              <span><b>✓</b> Privacy-first</span>
+            </div>
+          </div>
+
+          <div class="hero-visual" aria-label="Illustration of a career moving from concern to confidence">
+            <div class="orbit orbit-one"></div>
+            <div class="orbit orbit-two"></div>
+            <div class="hero-panel">
+              <div class="panel-topline">
+                <span class="status-dot"></span>
+                <span>Your AI opportunity map</span>
+                <small>Preview</small>
+              </div>
+              <div class="preview-role">
+                <div class="preview-icon">AI+</div>
+                <div><small>Current work</small><strong>Your real profession</strong></div>
+                <span>→</span>
+                <div><small>Next position</small><strong>AI-enabled professional</strong></div>
+              </div>
+              <div class="preview-bars">
+                <div><span>Augmentation opportunity</span><b>88</b><i style="--score:88%"></i></div>
+                <div><span>Human advantage</span><b>76</b><i style="--score:76%"></i></div>
+                <div><span>Learning momentum</span><b>82</b><i style="--score:82%"></i></div>
+              </div>
+              <div class="preview-map">
+                <span class="tag automate">Automate drafts</span>
+                <span class="tag accelerate">Accelerate delivery</span>
+                <span class="tag human">Lead decisions</span>
+                <span class="tag develop">Develop judgment</span>
+              </div>
+            </div>
+            <div class="floating-card floating-one"><b>30</b><span>days to first measured win</span></div>
+            <div class="floating-card floating-two"><span class="shield">✓</span><span>Human-reviewed<br>recommendations</span></div>
+          </div>
+        </div>
+      </section>
+
+      <section class="problem-strip">
+        <div class="shell problem-grid">
+          <div>
+            <p class="eyebrow dark"><span></span> The real challenge</p>
+            <h2>AI is changing tasks faster than people can interpret the change.</h2>
+          </div>
+          <div class="problem-points">
+            <article><strong>01</strong><div><h3>Fear without a task map</h3><p>Headlines discuss whole jobs. Your real exposure depends on what you actually do each day.</p></div></article>
+            <article><strong>02</strong><div><h3>Too many disconnected tools</h3><p>A long tool list does not create capability. You need the right first experiment and a verification method.</p></div></article>
+            <article><strong>03</strong><div><h3>Learning without evidence</h3><p>Courses matter only when they lead to reliable work, measurable improvement and stronger judgment.</p></div></article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section shell" id="how-it-works">
+        <div class="section-heading centered">
+          <p class="eyebrow"><span></span> A practical consultancy process</p>
+          <h2>From uncertainty to a defensible action plan</h2>
+          <p>Your assessment is transformed into a task map, a learning route and a portfolio project that demonstrates professional value.</p>
+        </div>
+        <div class="process-grid">
+          <article><span>1</span><div class="process-icon">◎</div><h3>Map your real work</h3><p>Describe your role, routine tasks, responsibilities, tools, experience and concerns.</p></article>
+          <article><span>2</span><div class="process-icon">◇</div><h3>Separate exposure from opportunity</h3><p>Classify work into automate, accelerate, human-led and develop—not “safe” versus “replaced.”</p></article>
+          <article><span>3</span><div class="process-icon">↗</div><h3>Follow a 90-day route</h3><p>Use selected tools and reviewed public resources in a paced learn–build–verify cycle.</p></article>
+          <article><span>4</span><div class="process-icon">✓</div><h3>Produce evidence</h3><p>Complete a project showing measured gains, tests, review decisions and human accountability.</p></article>
+        </div>
+      </section>
+
+      <section class="section tracks-section">
+        <div class="shell">
+          <div class="section-heading split-heading">
+            <div><p class="eyebrow"><span></span> V3 career pathways</p><h2>Start with the profession and tasks you actually perform</h2></div>
+            <p>Twenty-eight pathways adapt the task map, tools, experiments, learning route and portfolio evidence to the user's actual work.</p>
+          </div>
+          <div class="track-controls card" aria-label="Career pathway filters">
+            <label class="search-field"><span>Search pathways</span><input id="track-search" type="search" placeholder="Search accountant, teacher, developer, designer…"></label>
+            <label><span>Career sector</span><select id="track-category-filter"><option value="all">All sectors</option></select></label>
+            <div class="track-count" id="track-count" aria-live="polite">28 pathways</div>
+          </div>
+          <div class="track-grid" id="home-track-grid" aria-live="polite"></div>
+          <div class="empty-state hidden" id="track-empty"><h2>No matching pathway</h2><p>Try a broader title or choose all sectors. The task assessment will still personalize the closest track.</p></div>
+        </div>
+      </section>
+
+      <section class="section shell human-value-section">
+        <div class="human-value-card">
+          <div>
+            <p class="eyebrow light"><span></span> Our principle</p>
+            <h2>Do not compete with AI at producing the first draft.</h2>
+            <p>Become the professional who defines the right problem, directs the system, detects weak output and remains accountable for a reliable result.</p>
+            <button class="button button-light" type="button" data-view-target="assessment">Find my strongest human advantage →</button>
+          </div>
+          <div class="value-ladder">
+            <div><span>Less durable</span><strong>Routine output</strong><p>Boilerplate, formatting and generic first drafts</p></div>
+            <i>↓</i>
+            <div><span>More durable</span><strong>Supervised outcomes</strong><p>Requirements, verification, security and deployment</p></div>
+            <i>↓</i>
+            <div class="highlight"><span>Highest leverage</span><strong>Professional judgment</strong><p>Trade-offs, trust, accountability and user understanding</p></div>
+          </div>
+        </div>
+      </section>
+
+      <section class="cta-section">
+        <div class="shell cta-inner">
+          <div><p class="eyebrow light"><span></span> Begin with evidence</p><h2>Your field is changing. Build the skills to direct that change.</h2></div>
+          <button class="button button-light button-large" type="button" data-view-target="assessment">Create my free plan <span>→</span></button>
+        </div>
+      </section>
+    </section>
+
+    <section class="app-view" id="view-assessment" data-view="assessment">
+      <div class="assessment-page shell">
+        <div class="assessment-intro">
+          <button class="back-link" type="button" data-view-target="home">← Back to overview</button>
+          <p class="eyebrow"><span></span> Personalized assessment</p>
+          <h1>Build your AI advantage plan</h1>
+          <p>Answer from your real work, not from what a job description says. The report is coaching guidance—not an employment-risk prediction.</p>
+          <div class="privacy-note"><span>✓</span><p><strong>Keep professional data safe.</strong> Do not enter confidential source code, employer secrets, customer records, credentials or personal identifiers.</p></div>
+        </div>
+
+        <div class="assessment-layout">
+          <aside class="assessment-sidebar" aria-label="Assessment progress">
+            <ol id="assessment-step-list">
+              <li class="active" data-step-indicator="1"><span>1</span><div><strong>Your professional profile</strong><small>Role and experience</small></div></li>
+              <li data-step-indicator="2"><span>2</span><div><strong>Your real work</strong><small>Tasks and responsibility</small></div></li>
+              <li data-step-indicator="3"><span>3</span><div><strong>Your AI readiness</strong><small>Usage and confidence</small></div></li>
+              <li data-step-indicator="4"><span>4</span><div><strong>Your direction</strong><small>Goals and consent</small></div></li>
+            </ol>
+            <div class="sidebar-help">
+              <strong>What you receive</strong>
+              <ul><li>Six readiness scores</li><li>Task-by-task opportunity map</li><li>Three measured experiments</li><li>Career pathways and 90-day plan</li><li>Saved action workspace</li></ul>
+            </div>
+          </aside>
+
+          <form class="assessment-form card" id="assessment-form" novalidate>
+            <div class="form-progress"><span id="form-progress-label">Step 1 of 4</span><div><i id="form-progress-bar"></i></div></div>
+
+            <fieldset class="form-step active" data-step="1">
+              <legend>Your professional profile</legend>
+              <p class="step-description">This establishes the context behind your day-to-day work.</p>
+              <div class="field-grid two">
+                <label class="field"><span>Professional track *</span><select name="track_id" id="assessment-track" required><option value="">Select your track</option></select><small id="track-help">Choose the closest match; your task list will make the report specific.</small></label>
+                <label class="field"><span>Current role title *</span><input name="role_title" type="text" maxlength="120" placeholder="e.g., Administrative coordinator, teacher, accountant, app developer" required></label>
+                <label class="field"><span>Industry or work domain *</span><input name="industry" type="text" maxlength="120" placeholder="e.g., Healthcare, education, retail, software, construction" required></label>
+                <label class="field"><span>Work setting *</span><select name="work_setting" required><option value="employee">Employee</option><option value="freelancer">Freelancer / contractor</option><option value="business_owner">Business owner</option><option value="student">Student</option><option value="job_seeker">Job seeker / career returner</option></select></label>
+                <label class="field"><span>Seniority *</span><select name="seniority" required><option value="">Select level</option><option value="student">Student / new graduate</option><option value="junior">Junior / entry level</option><option value="mid">Mid-level</option><option value="senior">Senior / specialist</option><option value="lead">Team lead</option><option value="manager">Manager</option><option value="founder">Founder / independent owner</option></select></label>
+                <label class="field"><span>Years of relevant experience *</span><input name="years_experience" type="number" min="0" max="50" value="1" required></label>
+              </div>
+              <label class="field"><span>Education and important qualifications *</span><textarea name="education" rows="3" maxlength="600" placeholder="Degree, diploma, licence, certification, apprenticeship or self-taught background" required></textarea></label>
+              <label class="field"><span>Skills, software, systems or platforms</span><input name="languages_frameworks" type="text" maxlength="1200" placeholder="e.g., Excel, QuickBooks, Canva, Python, Salesforce, curriculum design (comma separated)"></label>
+            </fieldset>
+
+            <fieldset class="form-step" data-step="2">
+              <legend>Your real work</legend>
+              <p class="step-description">Task-level detail is more useful than a job title. Enter at least three recurring activities.</p>
+              <label class="field"><span>Daily or weekly tasks * <small>one task per line</small></span><textarea name="daily_tasks" rows="8" maxlength="3500" placeholder="Prepare weekly reports&#10;Respond to customers or stakeholders&#10;Analyze information and make recommendations&#10;Review work for quality, accuracy or compliance" required></textarea><small>Include routine work and decisions that require judgment.</small></label>
+              <label class="field"><span>Tools currently used</span><input name="tools_currently_used" type="text" maxlength="1000" placeholder="e.g., Microsoft 365, Google Workspace, QuickBooks, Jira, Canva, ChatGPT (comma separated)"></label>
+              <div class="field">
+                <span>Responsibilities you personally carry</span>
+                <div class="checkbox-grid" id="responsibility-grid">
+                  <label><input type="checkbox" name="responsibilities" value="requirements"><span>Planning / requirements</span></label>
+                  <label><input type="checkbox" name="responsibilities" value="architecture"><span>Systems / architecture</span></label>
+                  <label><input type="checkbox" name="responsibilities" value="implementation"><span>Implementation / delivery</span></label>
+                  <label><input type="checkbox" name="responsibilities" value="testing"><span>Testing / quality checks</span></label>
+                  <label><input type="checkbox" name="responsibilities" value="security"><span>Security / privacy</span></label>
+                  <label><input type="checkbox" name="responsibilities" value="production_support"><span>Operations / support</span></label>
+                  <label><input type="checkbox" name="responsibilities" value="research_analysis"><span>Research / analysis</span></label>
+                  <label><input type="checkbox" name="responsibilities" value="writing_documentation"><span>Writing / documentation</span></label>
+                  <label><input type="checkbox" name="responsibilities" value="administration"><span>Administration / coordination</span></label>
+                  <label><input type="checkbox" name="responsibilities" value="customer_service"><span>Customer service</span></label>
+                  <label><input type="checkbox" name="responsibilities" value="client_communication"><span>Client / stakeholder communication</span></label>
+                  <label><input type="checkbox" name="responsibilities" value="sales_business_development"><span>Sales / business development</span></label>
+                  <label><input type="checkbox" name="responsibilities" value="finance_budgeting"><span>Finance / budgeting</span></label>
+                  <label><input type="checkbox" name="responsibilities" value="teaching_training"><span>Teaching / training</span></label>
+                  <label><input type="checkbox" name="responsibilities" value="design_creative"><span>Design / creative work</span></label>
+                  <label><input type="checkbox" name="responsibilities" value="compliance_quality"><span>Compliance / quality</span></label>
+                  <label><input type="checkbox" name="responsibilities" value="data_handling"><span>Data handling</span></label>
+                  <label><input type="checkbox" name="responsibilities" value="product_decisions"><span>Product / service decisions</span></label>
+                  <label><input type="checkbox" name="responsibilities" value="people_management"><span>People management</span></label>
+                  <label><input type="checkbox" name="responsibilities" value="team_leadership"><span>Team leadership</span></label>
+                  <label><input type="checkbox" name="responsibilities" value="vendor_management"><span>Vendor management</span></label>
+                  <label><input type="checkbox" name="responsibilities" value="confidential_data"><span>Confidential / regulated data</span></label>
+                  <label><input type="checkbox" name="responsibilities" value="physical_on_site"><span>Physical / on-site work</span></label>
+                  <label><input type="checkbox" name="responsibilities" value="decision_making"><span>High-impact decisions</span></label>
+                </div>
+              </div>
+            </fieldset>
+
+            <fieldset class="form-step" data-step="3">
+              <legend>Your AI readiness</legend>
+              <p class="step-description">There are no “good” answers. This determines the right starting level.</p>
+              <label class="field"><span>How often do you currently use generative AI? *</span><select name="ai_usage" required><option value="">Select frequency</option><option value="never">Never</option><option value="tried">Tried it a few times</option><option value="monthly">A few times per month</option><option value="weekly">Every week</option><option value="daily">Almost every day</option></select></label>
+              <div class="range-field">
+                <div><span>Comfort using AI tools *</span><output id="ai-comfort-output">3 — Developing</output></div>
+                <input name="ai_comfort" id="ai-comfort" type="range" min="1" max="5" value="3">
+                <div class="range-labels"><span>Not comfortable</span><span>Very comfortable</span></div>
+              </div>
+              <div class="range-field">
+                <div><span>Concern about AI affecting your work *</span><output id="concern-output">3 — Concerned</output></div>
+                <input name="concern_level" id="concern-level" type="range" min="1" max="5" value="3">
+                <div class="range-labels"><span>Low concern</span><span>Very high concern</span></div>
+              </div>
+              <div class="field-grid two">
+                <label class="field"><span>Hours available for learning each week *</span><input name="learning_hours_per_week" type="number" min="1" max="25" value="4" required><small>A focused 3–5 hours per week can make the roadmap useful.</small></label>
+                <label class="field"><span>Hours spent on repetitive work each week</span><input name="repetitive_hours_per_week" type="number" min="0" max="40" step="0.5" value="4"><small>Used only for a conservative planning estimate—not a guaranteed saving.</small></label>
+                <label class="field"><span>Current workplace AI policy</span><select name="ai_policy_status"><option value="not_sure">Not sure</option><option value="not_allowed">Not allowed</option><option value="limited">Allowed for limited tasks</option><option value="approved">Approved tools available</option><option value="personal_only">Personal learning only</option></select></label>
+              </div>
+            </fieldset>
+
+            <fieldset class="form-step" data-step="4">
+              <legend>Your direction</legend>
+              <p class="step-description">Tell the consultant what progress would mean for you.</p>
+              <label class="field"><span>What would you like to be able to do in the next 3–12 months? *</span><textarea name="career_goal" rows="4" maxlength="700" placeholder="e.g., Become the person who can redesign my team's reporting workflow, verify the output and show measurable value" required></textarea></label>
+              <label class="field"><span>What worries you most about AI and your work? *</span><textarea name="biggest_concern" rows="4" maxlength="700" placeholder="e.g., I worry that routine parts of my job will become cheaper before I learn how to supervise AI-assisted work" required></textarea></label>
+              <div class="review-box" id="assessment-review"><strong>Before you submit</strong><p>Your report will provide coaching indicators, not a scientifically validated probability of job loss. It will not guarantee employment outcomes.</p></div>
+              <label class="consent-field"><input type="checkbox" name="consent_professional_data" required><span>I consent to this professional information being analyzed to produce my report. I confirm that I have not entered confidential, proprietary or personally identifying information.</span></label>
+              <div class="save-reminder" id="guest-save-reminder"><span>ⓘ</span><p>You are using guest mode. The report will appear now but will not be stored after you leave. <button type="button" id="sign-in-from-form">Sign in first to save it.</button></p></div>
+            </fieldset>
+
+            <div class="form-error hidden" id="assessment-error" role="alert"></div>
+            <div class="form-actions">
+              <button class="button button-ghost hidden" id="assessment-prev" type="button">← Previous</button>
+              <span></span>
+              <button class="button button-primary" id="assessment-next" type="button">Continue →</button>
+              <button class="button button-primary hidden" id="assessment-submit" type="submit">Create my plan <span>→</span></button>
+            </div>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <section class="app-view" id="view-results" data-view="results">
+      <div class="results-page shell" id="report-root">
+        <div class="report-loading hidden" id="report-loading" aria-live="polite">
+          <div class="loading-orb"><i></i><i></i><i></i></div>
+          <h2>Mapping your work to AI opportunities</h2>
+          <p>Building scores, task recommendations and your 90-day route…</p>
+          <div class="loading-steps"><span class="active">Analyzing tasks</span><span>Designing experiments</span><span>Matching pathways</span><span>Building roadmap</span></div>
+        </div>
+
+        <div class="report-content hidden" id="report-content">
+          <div class="report-toolbar no-print">
+            <button class="back-link" type="button" data-view-target="assessment">← Update assessment</button>
+            <div>
+              <button class="button button-ghost" id="report-feedback-button" type="button">Was this useful?</button>
+              <button class="button button-secondary" id="print-report-button" type="button">Print / save PDF</button>
+            </div>
+          </div>
+
+          <header class="report-hero">
+            <div>
+              <p class="eyebrow light"><span></span> Your AI advantage report</p>
+              <h1 id="report-headline">Your personalized direction</h1>
+              <p id="report-transition"></p>
+              <div class="report-meta"><span id="report-mode-badge">Structured analysis</span><span id="report-date"></span><span id="report-save-state"></span></div>
+            </div>
+            <div class="report-next-step"><small>Start here</small><p id="report-next-step"></p></div>
+          </header>
+
+          <div class="report-warning hidden" id="report-warning"></div>
+
+          <section class="report-section">
+            <div class="score-intro">
+              <div><p class="section-kicker">Coaching indicators</p><h2>Your readiness at a glance</h2></div>
+              <p>These scores organize your priorities. They are not scientific job-loss probabilities.</p>
+            </div>
+            <div class="score-grid" id="score-grid"></div>
+          </section>
+
+          <section class="report-section insight-grid">
+            <article class="insight-card positive"><span>01</span><h3>What remains valuable</h3><p id="report-reassurance"></p></article>
+            <article class="insight-card candid"><span>02</span><h3>What is changing</h3><p id="report-reality"></p></article>
+          </section>
+
+          <section class="report-section productivity-section">
+            <div class="report-section-heading"><div><p class="section-kicker">Planning estimate—not a promise</p><h2>Your first productivity opportunity</h2></div><p>Measure the full workflow, including setup, review, correction and rework.</p></div>
+            <div class="productivity-grid">
+              <article><span>Repetitive baseline</span><strong id="productivity-baseline">0 h/week</strong></article>
+              <article><span>Conservative rate</span><strong id="productivity-rate">0%</strong></article>
+              <article><span>Potentially reclaimed</span><strong id="productivity-weekly">0 h/week</strong></article>
+              <article><span>Annual planning view</span><strong id="productivity-annual">0 hours</strong></article>
+            </div>
+            <div class="estimate-notes"><p id="productivity-assumptions"></p><strong id="productivity-warning"></strong></div>
+          </section>
+
+          <section class="report-section">
+            <div class="report-section-heading"><div><p class="section-kicker">Baseline → assist → review → measure</p><h2>Your three productivity experiments</h2></div><p>Run one experiment at a time. Stop or redesign it when quality, privacy or review effort is worse.</p></div>
+            <div class="experiment-grid" id="experiment-grid"></div>
+          </section>
+
+          <section class="report-section">
+            <div class="report-section-heading"><div><p class="section-kicker">Your work, separated clearly</p><h2>AI opportunity map</h2></div><p>Use automation selectively. Keep high-consequence decisions accountable to a person.</p></div>
+            <div class="map-legend"><span class="automate">Automate</span><span class="accelerate">Accelerate</span><span class="human_led">Human-led</span><span class="develop">Develop</span></div>
+            <div class="task-map-grid" id="task-map-grid"></div>
+          </section>
+
+          <section class="report-section strengths-grid">
+            <article class="list-card"><div class="list-card-icon">+</div><h2>Strengths to compound</h2><ul id="strength-list"></ul></article>
+            <article class="list-card"><div class="list-card-icon">↗</div><h2>Skills to prioritize</h2><ul id="gap-list"></ul></article>
+          </section>
+
+          <section class="report-section pathway-workplace-grid">
+            <div>
+              <div class="report-section-heading compact"><div><p class="section-kicker">Do not discard your domain experience</p><h2>Adjacent career pathways</h2></div></div>
+              <div class="pathway-list" id="career-pathway-list"></div>
+            </div>
+            <article class="workplace-card">
+              <p class="section-kicker">From private experiment to approved practice</p>
+              <h2>How to discuss AI at work</h2>
+              <blockquote id="workplace-opening"></blockquote>
+              <h3>Questions to ask</h3><ul id="workplace-questions"></ul>
+              <h3>Non-negotiable boundaries</h3><ul id="workplace-boundaries"></ul>
+              <div class="pilot-request"><strong>Pilot request</strong><p id="workplace-pilot"></p></div>
+            </article>
+          </section>
+
+          <section class="report-section">
+            <div class="report-section-heading"><div><p class="section-kicker">Learn → build → verify → lead</p><h2>Your 30/60/90-day roadmap</h2></div><p>The estimated effort adapts to your available weekly learning time.</p></div>
+            <div class="roadmap-grid" id="roadmap-grid"></div>
+          </section>
+
+          <section class="report-section progress-workspace no-print" id="progress-workspace">
+            <div class="report-section-heading"><div><p class="section-kicker">Your execution workspace</p><h2>Turn the report into completed evidence</h2></div><p id="progress-save-note">Sign in to synchronize progress across devices; guest progress stays in this browser.</p></div>
+            <div class="progress-summary"><div><span id="progress-count">0 of 0 actions complete</span><div class="progress-track"><i id="progress-bar"></i></div></div><strong id="progress-percent">0%</strong></div>
+            <div class="progress-action-list" id="progress-action-list"></div>
+            <div class="progress-fields">
+              <label class="field"><span>Current focus</span><input id="progress-current-focus" maxlength="500" placeholder="e.g., Baseline my weekly reporting task"></label>
+              <label class="field"><span>Total learning / experiment hours logged</span><input id="progress-hours" type="number" min="0" max="500" step="0.25" value="0"></label>
+              <label class="field wide"><span>Evidence notes</span><textarea id="progress-notes" maxlength="4000" rows="5" placeholder="Record before/after time, quality, errors, human corrections and the decision to keep, revise or stop. Never store confidential information here."></textarea></label>
+            </div>
+            <div class="progress-actions"><span id="progress-status" aria-live="polite">Not saved yet.</span><button class="button button-primary" id="save-progress-button" type="button">Save progress</button></div>
+          </section>
+
+          <section class="report-section split-report-section">
+            <div>
+              <div class="report-section-heading compact"><div><p class="section-kicker">Start small</p><h2>Recommended tools</h2></div></div>
+              <div class="recommendation-list" id="tool-list"></div>
+            </div>
+            <div>
+              <div class="report-section-heading compact"><div><p class="section-kicker">Reviewed public material</p><h2>Learning route</h2></div></div>
+              <div class="recommendation-list" id="resource-list"></div>
+            </div>
+          </section>
+
+          <section class="report-section portfolio-card" id="portfolio-card">
+            <div class="portfolio-heading"><div><p class="section-kicker">Evidence beats claims</p><h2 id="portfolio-title"></h2></div><span>90-day portfolio</span></div>
+            <p id="portfolio-problem"></p>
+            <div class="portfolio-columns">
+              <div><h3>Deliverables</h3><ol id="portfolio-deliverables"></ol></div>
+              <div><h3>Human review checklist</h3><ul id="portfolio-review"></ul></div>
+            </div>
+            <div class="evidence-box"><strong>Evidence of value</strong><p id="portfolio-evidence"></p><div class="metric-chips" id="progress-metric-list"></div></div>
+          </section>
+
+          <section class="report-section split-report-section routine-privacy">
+            <div><div class="report-section-heading compact"><div><p class="section-kicker">Sustainable progress</p><h2>Your weekly rhythm</h2></div></div><div class="routine-list" id="weekly-routine"></div></div>
+            <div class="privacy-card"><span class="shield-large">✓</span><p class="section-kicker">Professional guardrails</p><h2>Keep data and decisions safe</h2><ul id="privacy-list"></ul></div>
+          </section>
+
+          <section class="report-section consultant-section no-print">
+            <div class="consultant-intro">
+              <p class="eyebrow light"><span></span> Continue the consultancy</p>
+              <h2>Ask how to apply the plan to your situation</h2>
+              <p>Use text for focused questions or start an optional natural voice conversation. Do not share confidential information.</p>
+              <div class="consultant-actions">
+                <button class="button button-light" id="start-voice-button" type="button"><span class="mic-icon">●</span> Start voice consultation</button>
+                <button class="button button-outline-light hidden" id="stop-voice-button" type="button">Stop voice</button>
+              </div>
+              <div class="voice-status" id="voice-status" aria-live="polite"><span></span><p>Voice is not connected.</p></div>
+              <div class="voice-transcript hidden" id="voice-transcript"><strong>Live transcript</strong><p></p></div>
+            </div>
+            <div class="chat-card">
+              <div class="chat-header"><div class="consultant-avatar">AI</div><div><strong>Career consultant</strong><span id="chat-mode-label">Ready</span></div></div>
+              <div class="chat-messages" id="chat-messages" aria-live="polite">
+                <div class="chat-message assistant">Ask about a tool, a roadmap action, privacy, your productivity experiments, career pathways or how to discuss AI adoption at work.</div>
+              </div>
+              <form class="chat-form" id="chat-form">
+                <label class="sr-only" for="chat-input">Ask the consultant</label>
+                <textarea id="chat-input" maxlength="2000" rows="2" placeholder="Ask a follow-up question…" required></textarea>
+                <button type="submit" aria-label="Send question">→</button>
+              </form>
+            </div>
+          </section>
+
+          <footer class="report-footer">
+            <p id="report-disclaimer"></p>
+            <button class="button button-primary no-print" type="button" data-view-target="assessment">Create another plan</button>
+          </footer>
+        </div>
+      </div>
+    </section>
+
+    <section class="app-view" id="view-resources" data-view="resources">
+      <div class="library-page shell">
+        <div class="library-hero">
+          <div><p class="eyebrow"><span></span> Reviewed learning library</p><h1>Learn only what supports your next professional step.</h1><p>V3 uses a curated catalog so reports resolve recommendations to reviewed public or vendor resources instead of inventing links.</p></div>
+          <div class="library-stat"><strong id="resource-count">0</strong><span>reviewed resources</span><small>Catalog reviewed July 28, 2026</small></div>
+        </div>
+        <div class="library-controls card">
+          <label><span>Professional track</span><select id="resource-track-filter"><option value="all">All tracks</option></select></label>
+          <label><span>Format</span><select id="resource-type-filter"><option value="all">All formats</option></select></label>
+          <label class="search-field"><span>Search</span><input id="resource-search" type="search" placeholder="Search title, provider or outcome"></label>
+        </div>
+        <div class="resource-grid" id="resource-grid"></div>
+        <div class="empty-state hidden" id="resource-empty"><h2>No matching resources</h2><p>Remove a filter or search using a broader term.</p></div>
+      </div>
+    </section>
+
+    <section class="app-view" id="view-history" data-view="history">
+      <div class="history-page shell">
+        <div class="history-heading"><div><p class="eyebrow"><span></span> Your private workspace</p><h1>Saved AI advantage reports</h1><p>Reopen a report to continue the text or voice consultation with the same context.</p></div><button class="button button-primary" type="button" data-view-target="assessment">New assessment</button></div>
+        <div class="history-auth-required card hidden" id="history-auth-required"><h2>Sign in to save and reopen reports</h2><p>Guest reports are intentionally not stored.</p><button class="button button-primary" id="history-sign-in" type="button">Sign in or create account</button></div>
+        <div class="history-list" id="history-list"></div>
+        <div class="empty-state hidden" id="history-empty"><h2>No saved reports yet</h2><p>Complete an assessment while signed in and it will appear here.</p><button class="button button-primary" type="button" data-view-target="assessment">Create my first plan</button></div>
+      </div>
+    </section>
+
+    <section class="app-view" id="view-platform" data-view="platform">
+      <div class="platform-page shell">
+        <header class="platform-hero">
+          <div>
+            <p class="eyebrow"><span></span> V3 professional adaptation platform</p>
+            <h1>Move from advice to measured capability.</h1>
+            <p>Keep the proven readiness plan from V2, then prove skills through guided labs, reviewed evidence, human consultation, organizational pilots and dated career intelligence.</p>
+          </div>
+          <button class="button button-primary" type="button" data-view-target="assessment">Start or update my assessment</button>
+        </header>
+        <div class="platform-stat-grid" id="platform-stat-grid" aria-live="polite"></div>
+        <div class="platform-module-grid">
+          <article class="platform-module-card"><span class="module-number">01</span><h2>Trust & account control</h2><p>Email verification, password recovery, revocable sessions, data export, deletion and usage ceilings.</p><button type="button" data-view-target="account">Manage my account →</button></article>
+          <article class="platform-module-card"><span class="module-number">02</span><h2>AI Skill Passport</h2><p>Document projects, human corrections, verification, measured outcomes and independent endorsements.</p><button type="button" data-view-target="passport">Build my passport →</button></article>
+          <article class="platform-module-card"><span class="module-number">03</span><h2>Guided professional labs</h2><p>Practice on synthetic scenarios with acceptance criteria, privacy controls and a human-review stage.</p><button type="button" data-view-target="labs">Open guided labs →</button></article>
+          <article class="platform-module-card"><span class="module-number">04</span><h2>Human consultant marketplace</h2><p>Request a qualified review, preserve conflicts disclosure and turn credible work into an endorsement.</p><button type="button" data-view-target="consultants">Find human review →</button></article>
+          <article class="platform-module-card"><span class="module-number">05</span><h2>Company & institution workspace</h2><p>Set approved tools, prohibit sensitive data, assign labs and review privacy-protected team aggregates.</p><button type="button" data-view-target="organizations">Open team workspace →</button></article>
+          <article class="platform-module-card"><span class="module-number">06</span><h2>Career intelligence</h2><p>Track sourced, dated developments by profession—without turning headlines into personal job-loss claims.</p><button type="button" data-view-target="intelligence">View intelligence →</button></article>
+        </div>
+        <div class="platform-principle card"><strong>The platform’s evidence standard</strong><p>Watching content is not proof of capability. Strong evidence records the original problem, the AI contribution, human corrections, verification performed, privacy boundaries and the measured final result.</p></div>
+      </div>
+    </section>
+
+    <section class="app-view" id="view-passport" data-view="passport">
+      <div class="platform-page shell">
+        <header class="workspace-heading"><div><p class="eyebrow"><span></span> Professional AI Skill Passport</p><h1>Show how you use AI responsibly—not merely that you used it.</h1><p>Build a private evidence record, submit work for independent review and create time-limited public links.</p></div><button class="button button-secondary" type="button" data-view-target="labs">Complete a guided lab</button></header>
+        <div class="auth-required card hidden" id="passport-auth-required"><h2>Sign in to build a Skill Passport</h2><p>Your evidence and share controls belong to your private account.</p><button class="button button-primary platform-sign-in" type="button">Sign in or create account</button></div>
+        <div id="passport-content" class="hidden">
+          <div class="metric-strip" id="passport-summary"></div>
+          <div class="two-column-workspace">
+            <section class="card workspace-form-card">
+              <div class="card-heading"><div><span class="section-kicker">Add evidence</span><h2>Document one professional outcome</h2></div></div>
+              <form id="passport-evidence-form" class="platform-form">
+                <div class="form-row"><label class="field"><span>Evidence title</span><input name="title" minlength="3" maxlength="160" required placeholder="AI-assisted release-note workflow"></label><label class="field"><span>Professional track</span><select name="track_id" id="passport-track" required><option value="">Select a track</option></select></label></div>
+                <label class="field"><span>Evidence type</span><select name="evidence_type"><option value="workflow_project">Workflow project</option><option value="case_study">Case study</option><option value="course_completion">Course completion with applied evidence</option><option value="manager_review">Manager review</option><option value="consultant_review">Consultant review</option></select></label>
+                <label class="field"><span>Problem</span><textarea name="problem" minlength="10" maxlength="2000" rows="3" required placeholder="What professional problem existed before AI was introduced?"></textarea></label>
+                <label class="field"><span>AI contribution</span><textarea name="ai_contribution" minlength="5" maxlength="2000" rows="3" required placeholder="What did the tool draft, classify, analyze or accelerate?"></textarea></label>
+                <label class="field"><span>Human contribution</span><textarea name="human_contribution" minlength="10" maxlength="2000" rows="3" required placeholder="What did you decide, correct, verify or approve?"></textarea></label>
+                <label class="field"><span>Verification performed</span><textarea name="verification_performed" minlength="10" maxlength="2000" rows="3" required placeholder="Tests, source checks, reconciliation, review checklist…"></textarea></label>
+                <label class="field"><span>Result</span><textarea name="result" minlength="10" maxlength="2000" rows="3" required placeholder="What changed and how was value measured?"></textarea></label>
+                <div class="form-row three"><label class="field"><span>Baseline minutes</span><input name="baseline_minutes" type="number" min="0" step="0.1"></label><label class="field"><span>Final minutes</span><input name="final_minutes" type="number" min="0" step="0.1"></label><label class="field"><span>Corrections made</span><input name="corrections_count" type="number" min="0" value="0"></label></div>
+                <label class="field"><span>Skills demonstrated</span><input name="skills" maxlength="600" placeholder="Verification, workflow design, security review"></label>
+                <label class="field"><span>Optional evidence link</span><input name="evidence_url" type="url" maxlength="1000" placeholder="https://…"></label>
+                <label class="check-field"><input name="privacy_confirmed" type="checkbox" required><span>This evidence contains no confidential, personal, regulated or employer-proprietary information.</span></label>
+                <div class="form-error hidden" id="passport-form-error"></div>
+                <button class="button button-primary full" type="submit">Save draft evidence</button>
+              </form>
+            </section>
+            <aside class="card share-card">
+              <div class="card-heading"><div><span class="section-kicker">Controlled sharing</span><h2>Time-limited public passport</h2></div></div>
+              <p>Create a revocable link. By default, only independently verified evidence is shown.</p>
+              <form id="passport-share-form" class="platform-form compact-form">
+                <label class="field"><span>Link label</span><input name="label" value="Professional AI Skill Passport" minlength="3" maxlength="120" required></label>
+                <div class="form-row"><label class="field"><span>Expires in days</span><input name="expires_in_days" type="number" min="1" max="365" value="90" required></label><label class="check-field inline-check"><input name="include_unverified" type="checkbox"><span>Include submitted drafts</span></label></div>
+                <button class="button button-secondary full" type="submit">Create secure link</button>
+              </form>
+              <div class="share-result hidden" id="passport-share-result"></div>
+              <div class="compact-list" id="passport-share-list"></div>
+            </aside>
+          </div>
+          <section class="workspace-section"><div class="section-heading split-heading"><div><p class="eyebrow"><span></span> Evidence record</p><h2>Your professional proof</h2></div><p>Submit a draft when it is ready for an approved consultant or administrator to review.</p></div><div class="evidence-grid" id="passport-evidence-list"></div><div class="empty-state hidden" id="passport-empty"><h2>No evidence yet</h2><p>Complete a guided lab or document a measured workflow above.</p></div></section>
+        </div>
+      </div>
+    </section>
+
+    <section class="app-view" id="view-labs" data-view="labs">
+      <div class="platform-page shell">
+        <header class="workspace-heading"><div><p class="eyebrow"><span></span> Guided professional labs</p><h1>Practice with synthetic scenarios before touching real work.</h1><p>Each lab includes a bounded brief, deliverables, a review checklist, privacy rules and a completion threshold.</p></div><button class="button button-secondary" type="button" data-view-target="passport">View my evidence</button></header>
+        <div class="library-controls card"><label><span>Professional track</span><select id="lab-track-filter"><option value="">All professions</option></select></label><label><span>Difficulty</span><select id="lab-level-filter"><option value="all">All levels</option><option value="beginner">Beginner</option><option value="intermediate">Intermediate</option><option value="advanced">Advanced</option></select></label><label class="search-field"><span>Search labs</span><input id="lab-search" type="search" placeholder="Search testing, accounting, teaching…"></label></div>
+        <div class="lab-grid" id="lab-grid"></div>
+        <div class="empty-state hidden" id="lab-empty"><h2>No matching lab</h2><p>Choose a broader profession or difficulty.</p></div>
+        <section class="lab-workspace card hidden" id="lab-workspace">
+          <button type="button" class="panel-close" id="lab-close" aria-label="Close lab">×</button>
+          <div class="lab-detail-header"><div><span class="section-kicker" id="lab-detail-level"></span><h2 id="lab-detail-title"></h2><p id="lab-detail-summary"></p></div><span class="time-badge" id="lab-detail-time"></span></div>
+          <div class="lab-detail-grid"><div><h3>Synthetic brief</h3><p id="lab-detail-brief"></p><h3>Deliverables</h3><ul id="lab-detail-deliverables"></ul></div><div><h3>Learning objectives</h3><ul id="lab-detail-objectives"></ul><div class="privacy-callout"><strong>Privacy boundary</strong><p id="lab-detail-privacy"></p></div></div></div>
+          <form id="lab-submission-form" class="platform-form">
+            <input type="hidden" name="lab_id"><label class="field"><span>Professional track for this attempt</span><select name="track_id" id="lab-submit-track" required><option value="">Select a track</option></select></label>
+            <label class="field"><span>Your response and deliverables</span><textarea name="response" minlength="40" maxlength="12000" rows="9" required placeholder="Describe the completed workflow, decisions, outputs and checks…"></textarea></label>
+            <fieldset class="checklist-fieldset"><legend>Human-review checklist</legend><div id="lab-checklist"></div></fieldset>
+            <label class="field"><span>Reflection</span><textarea name="reflection" maxlength="3000" rows="4" placeholder="What did the AI miss? What did you correct? What remains risky?"></textarea></label>
+            <label class="check-field"><input name="privacy_confirmed" type="checkbox" required><span>I used only synthetic or public information and did not include credentials, personal data or confidential material.</span></label>
+            <div class="form-error hidden" id="lab-form-error"></div><button class="button button-primary" type="submit">Submit lab attempt</button>
+          </form>
+          <div class="lab-result hidden" id="lab-result"></div>
+        </section>
+        <section class="workspace-section auth-only hidden" id="lab-attempts-section"><div class="section-heading split-heading"><div><p class="eyebrow"><span></span> My attempts</p><h2>Practice history</h2></div><p>Passing creates submitted passport evidence; independent review is still required.</p></div><div class="compact-list" id="lab-attempt-list"></div></section>
+      </div>
+    </section>
+
+    <section class="app-view" id="view-consultants" data-view="consultants">
+      <div class="platform-page shell">
+        <header class="workspace-heading"><div><p class="eyebrow"><span></span> Human consultant marketplace</p><h1>Add qualified judgment where AI should not decide alone.</h1><p>Consultants disclose qualifications, scope and conflicts. Approval is a platform review—not a guarantee of advice quality or a substitute for licensed professional responsibility.</p></div><button class="button button-secondary" type="button" data-view-target="passport">Prepare evidence first</button></header>
+        <div class="library-controls card"><label><span>Professional track</span><select id="consultant-track-filter"><option value="">All tracks</option></select></label><div class="marketplace-notice" id="consultant-notice"></div></div>
+        <div class="consultant-grid" id="consultant-grid"></div>
+        <section class="booking-panel card hidden" id="booking-panel"><button type="button" class="panel-close" id="booking-close">×</button><h2 id="booking-consultant-name">Request a consultation</h2><form id="booking-form" class="platform-form"><input type="hidden" name="consultant_id"><label class="field"><span>Topic</span><textarea name="topic" minlength="10" maxlength="500" rows="3" required></textarea></label><label class="field"><span>Requested times</span><textarea name="requested_times" rows="3" required placeholder="One date and time per line, including timezone"></textarea></label><label class="field"><span>Optional notes</span><textarea name="notes" maxlength="1500" rows="3"></textarea></label><label class="check-field"><input name="consent_share_report" type="checkbox"><span>Allow this consultant to use my selected assessment as session context.</span></label><button class="button button-primary" type="submit">Send request</button></form></section>
+        <div class="two-column-workspace marketplace-workspace">
+          <section class="card auth-only hidden" id="consultant-application-card"><div class="card-heading"><div><span class="section-kicker">Join the marketplace</span><h2>Apply as a human consultant</h2></div></div><p>Applications remain pending until an administrator verifies identity, qualifications and conflicts.</p><form id="consultant-application-form" class="platform-form"><label class="field"><span>Professional headline</span><input name="headline" minlength="10" maxlength="180" required></label><label class="field"><span>Professional biography</span><textarea name="bio" minlength="80" maxlength="3000" rows="5" required></textarea></label><label class="field"><span>Qualifications</span><input name="qualifications" required placeholder="One per comma"></label><label class="field"><span>Supported track IDs</span><input name="track_ids" required placeholder="software-developer, qa-test-engineer"></label><div class="form-row"><label class="field"><span>Languages</span><input name="languages" value="English"></label><label class="field"><span>Years of experience</span><input name="years_experience" type="number" min="1" max="60" required></label></div><label class="field"><span>Meeting URL (optional)</span><input name="meeting_url" type="url" placeholder="https://…"></label><label class="field"><span>Conflict disclosure</span><textarea name="conflict_statement" minlength="10" maxlength="1000" rows="3" required></textarea></label><button class="button button-secondary full" type="submit">Submit application</button></form><div id="consultant-application-status"></div></section>
+          <section class="card auth-only hidden"><div class="card-heading"><div><span class="section-kicker">Session workflow</span><h2>My bookings</h2></div></div><div class="compact-list" id="booking-list"></div></section>
+        </div>
+        <section class="card auth-only hidden" id="endorsement-card"><div class="card-heading"><div><span class="section-kicker">Approved consultants</span><h2>Endorse reviewed evidence</h2></div></div><form id="endorsement-form" class="platform-form horizontal-form"><label class="field"><span>Evidence ID</span><input name="evidence_id" required></label><label class="field"><span>Skills confirmed</span><input name="skills_confirmed" required placeholder="Verification, workflow design"></label><label class="field grow"><span>Review statement</span><textarea name="statement" minlength="20" maxlength="1500" rows="3" required></textarea></label><button class="button button-primary" type="submit">Verify and endorse</button></form></section>
+      </div>
+    </section>
+
+    <section class="app-view" id="view-organizations" data-view="organizations">
+      <div class="platform-page shell">
+        <header class="workspace-heading"><div><p class="eyebrow"><span></span> Company & institution workspace</p><h1>Adopt AI with explicit rules, bounded pilots and privacy-protected measurement.</h1><p>Organizations control approved tools, prohibited data, assignments and aggregate learning indicators. Private employee concerns and individual reports are not exposed.</p></div></header>
+        <div class="auth-required card hidden" id="organizations-auth-required"><h2>Sign in to join or create an organization</h2><p>Team policies and membership are private account features.</p><button class="button button-primary platform-sign-in" type="button">Sign in or create account</button></div>
+        <div id="organizations-content" class="hidden">
+          <div class="two-column-workspace org-entry-grid">
+            <section class="card"><div class="card-heading"><div><span class="section-kicker">New workspace</span><h2>Create an organization</h2></div></div><form id="organization-create-form" class="platform-form"><label class="field"><span>Name</span><input name="name" minlength="3" maxlength="160" required></label><label class="field"><span>Organization type</span><select name="organization_type"><option value="company">Company</option><option value="college">College</option><option value="university">University</option><option value="employment_agency">Employment agency</option><option value="government">Government</option><option value="association">Professional association</option><option value="nonprofit">Nonprofit</option><option value="other">Other</option></select></label><label class="field"><span>Description</span><textarea name="description" maxlength="2000" rows="3"></textarea></label><button class="button button-primary full" type="submit">Create workspace</button></form><div class="share-result hidden" id="organization-invite-result"></div></section>
+            <section class="card"><div class="card-heading"><div><span class="section-kicker">Existing workspace</span><h2>Join with an invite code</h2></div></div><form id="organization-join-form" class="platform-form"><label class="field"><span>Invite code</span><input name="invite_code" minlength="8" maxlength="200" required></label><button class="button button-secondary full" type="submit">Join organization</button></form><div class="compact-list" id="organization-list"></div></section>
+          </div>
+          <section class="organization-detail card hidden" id="organization-detail"><div class="org-detail-heading"><div><span class="section-kicker" id="org-role"></span><h2 id="org-name"></h2><p id="org-description"></p></div><div><button class="button button-secondary hidden" id="org-rotate-invite" type="button">Rotate invite code</button><button class="panel-close" id="org-close" type="button">×</button></div></div><div class="metric-strip" id="org-dashboard"></div><div class="org-tabs"><button type="button" class="active" data-org-tab="policy">Policy</button><button type="button" data-org-tab="assignments">Assignments</button><button type="button" data-org-tab="members">Members</button></div><div class="org-panel active" data-org-panel="policy"><form id="org-policy-form" class="platform-form"><label class="field"><span>Approved tool IDs</span><input name="approved_tools" placeholder="chatgpt, github-copilot"></label><label class="field"><span>Prohibited data categories</span><textarea name="prohibited_data" rows="4"></textarea></label><div class="form-row"><label class="check-field"><input name="human_review_required" type="checkbox" checked><span>Human review required</span></label><label class="check-field"><input name="external_ai_allowed" type="checkbox"><span>External AI tools allowed</span></label></div><label class="field"><span>Policy statement</span><textarea name="policy_statement" maxlength="4000" rows="5"></textarea></label><label class="field"><span>Version</span><input name="version" value="1.0"></label><button class="button button-primary" type="submit">Save policy</button></form></div><div class="org-panel" data-org-panel="assignments"><form id="org-assignment-form" class="platform-form"><div class="form-row"><label class="field"><span>Title</span><input name="title" minlength="3" maxlength="180" required></label><label class="field"><span>Due date</span><input name="due_date" type="date"></label></div><label class="field"><span>Description</span><textarea name="description" rows="3"></textarea></label><label class="field"><span>Lab IDs</span><input name="lab_ids" placeholder="lab-ai-workflow-baseline"></label><label class="field"><span>Track IDs</span><input name="track_ids" placeholder="software-developer"></label><button class="button button-primary" type="submit">Create assignment</button></form><div class="compact-list" id="org-assignment-list"></div></div><div class="org-panel" data-org-panel="members"><div class="compact-list" id="org-member-list"></div></div></section>
+        </div>
+      </div>
+    </section>
+
+    <section class="app-view" id="view-intelligence" data-view="intelligence">
+      <div class="platform-page shell">
+        <header class="workspace-heading"><div><p class="eyebrow"><span></span> Sourced career intelligence</p><h1>Understand what changed, when it changed and why it matters to your profession.</h1><p>Every item carries a source, publication date, review date, confidence level and practical actions. It is evidence for planning—not a personal employment guarantee.</p></div></header>
+        <div class="library-controls card"><label><span>Professional track</span><select id="intelligence-track-filter"><option value="">All professions</option></select></label><label class="search-field"><span>Search</span><input id="intelligence-search" type="search" placeholder="Search skills, policy, software, privacy…"></label><div class="track-count" id="intelligence-count"></div></div>
+        <div class="intelligence-grid" id="intelligence-grid"></div><div class="empty-state hidden" id="intelligence-empty"><h2>No matching update</h2><p>Remove a filter or use a broader search.</p></div>
+      </div>
+    </section>
+
+    <section class="app-view" id="view-account" data-view="account">
+      <div class="platform-page shell narrow-page">
+        <header class="workspace-heading"><div><p class="eyebrow"><span></span> Account, privacy & security</p><h1>Control your identity, sessions and stored data.</h1><p>Manage verification, password security, data export and deletion from one place.</p></div></header>
+        <div class="auth-required card hidden" id="account-auth-required"><h2>Sign in to manage your account</h2><button class="button button-primary platform-sign-in" type="button">Sign in</button></div>
+        <div id="account-content" class="hidden account-grid">
+          <section class="card"><div class="card-heading"><div><span class="section-kicker">Profile</span><h2>Account identity</h2></div><span class="status-badge" id="account-verification-status"></span></div><form id="account-profile-form" class="platform-form"><label class="field"><span>Name</span><input name="name" minlength="2" maxlength="100" required></label><label class="field"><span>Email</span><input name="email" disabled></label><label class="check-field"><input name="consent_professional_data" type="checkbox" checked required><span>I consent to analysis and storage of the professional information I choose to submit.</span></label><button class="button button-primary" type="submit">Save profile</button></form><button class="button button-secondary hidden" type="button" id="send-verification-button">Send verification link</button></section>
+          <section class="card"><div class="card-heading"><div><span class="section-kicker">Security</span><h2>Active sessions</h2></div></div><div class="compact-list" id="account-session-list"></div><form id="change-password-form" class="platform-form"><label class="field"><span>Current password</span><input name="current_password" type="password" required></label><label class="field"><span>New password</span><input name="new_password" type="password" minlength="10" required></label><button class="button button-secondary" type="submit">Change password and revoke other sessions</button></form></section>
+          <section class="card"><div class="card-heading"><div><span class="section-kicker">Data rights</span><h2>Export or delete</h2></div></div><p>Export produces JSON containing your account profile, assessments, progress and owned platform records. Password hashes and private share tokens are excluded.</p><button class="button button-secondary" id="account-export-button" type="button">Download my data export</button><hr><form id="account-delete-form" class="platform-form danger-form"><label class="field"><span>Password</span><input name="password" type="password" required></label><label class="field"><span>Type DELETE MY ACCOUNT</span><input name="confirmation" required></label><button class="button button-danger" type="submit">Permanently delete my account</button></form></section>
+          <section class="card"><div class="card-heading"><div><span class="section-kicker">Usage protection</span><h2>Monthly operation ceilings</h2></div></div><div class="metric-strip vertical-metrics" id="account-usage"></div><p class="muted">Ceilings protect accounts and Google Cloud costs. They are not a paid subscription meter in V3.</p></section>
+        </div>
+      </div>
+    </section>
+
+    <section class="app-view" id="view-admin" data-view="admin">
+      <div class="platform-page shell">
+        <header class="workspace-heading"><div><p class="eyebrow"><span></span> Platform administration</p><h1>Govern content, people, calibration and audit history.</h1><p>The administrative console is visible only to configured administrator email addresses.</p></div></header>
+        <div class="auth-required card" id="admin-auth-required"><h2>Administrator access required</h2><p>Sign in with an email listed in <code>ADMIN_EMAILS</code>.</p></div>
+        <div id="admin-content" class="hidden">
+          <div class="platform-stat-grid" id="admin-overview"></div>
+          <div class="admin-grid">
+            <section class="card"><div class="card-heading"><div><span class="section-kicker">Marketplace</span><h2>Consultant applications</h2></div></div><div class="compact-list" id="admin-consultants"></div></section>
+            <section class="card"><div class="card-heading"><div><span class="section-kicker">Calibration</span><h2>Professional feedback</h2></div></div><div id="admin-calibration"></div><form id="calibration-note-form" class="platform-form"><label class="field"><span>Finding title</span><input name="title" minlength="5" required></label><label class="field"><span>Finding</span><textarea name="finding" minlength="20" rows="3" required></textarea></label><label class="field"><span>Action</span><textarea name="action" minlength="10" rows="3" required></textarea></label><button class="button button-secondary" type="submit">Record calibration action</button></form></section>
+            <section class="card"><div class="card-heading"><div><span class="section-kicker">Content console</span><h2>Publish a reviewed override</h2></div></div><p>Submit a complete JSON payload. Overrides are versioned records over the bundled base catalog and can be removed without editing source files.</p><form id="content-override-form" class="platform-form"><div class="form-row"><label class="field"><span>Type</span><select name="content_type"><option value="track">Career track</option><option value="tool">Tool</option><option value="resource">Resource</option><option value="lab">Lab</option></select></label><label class="field"><span>Content ID</span><input name="content_id" required></label></div><label class="field"><span>JSON payload</span><textarea name="payload" rows="10" required placeholder='{"title":"…"}'></textarea></label><label class="field"><span>Review due date</span><input name="review_due_at" type="date"></label><button class="button button-primary" type="submit">Publish override</button></form><div class="compact-list" id="admin-overrides"></div></section>
+            <section class="card admin-wide">
+              <div class="card-heading"><div><span class="section-kicker">Career intelligence</span><h2>Publish a sourced, dated update</h2></div></div>
+              <p>Create attributable professional updates with review and expiry dates. Public items are educational signals, not personal employment predictions.</p>
+              <form id="intelligence-admin-form" class="platform-form">
+                <div class="form-row">
+                  <label class="field"><span>Title</span><input name="title" minlength="8" maxlength="220" required></label>
+                  <label class="field"><span>Confidence</span><select name="confidence"><option value="high">High</option><option value="medium">Medium</option><option value="low">Low</option></select></label>
+                </div>
+                <label class="field"><span>Summary</span><textarea name="summary" minlength="20" maxlength="3000" rows="4" required></textarea></label>
+                <div class="form-row">
+                  <label class="field"><span>Implications, one per line</span><textarea name="implications" rows="5" required></textarea></label>
+                  <label class="field"><span>Recommended actions, one per line</span><textarea name="recommended_actions" rows="5" required></textarea></label>
+                </div>
+                <div class="form-row">
+                  <label class="field"><span>Source name</span><input name="source_name" minlength="2" maxlength="160" required></label>
+                  <label class="field"><span>HTTPS source URL</span><input name="source_url" type="url" placeholder="https://…" required></label>
+                </div>
+                <div class="form-row three">
+                  <label class="field"><span>Published date</span><input name="published_at" type="date" required></label>
+                  <label class="field"><span>Reviewed date</span><input name="reviewed_at" type="date" required></label>
+                  <label class="field"><span>Expires date</span><input name="expires_at" type="date"></label>
+                </div>
+                <div class="form-row three">
+                  <label class="field"><span>Track IDs</span><input name="track_ids" value="*" placeholder="* or software-developer,…"></label>
+                  <label class="field"><span>Sector/category IDs</span><input name="category_ids" placeholder="technology-data,…"></label>
+                  <label class="field"><span>Tags</span><input name="tags" placeholder="skills, policy, tools"></label>
+                </div>
+                <button class="button button-primary" type="submit">Publish intelligence item</button>
+              </form>
+              <div class="compact-list" id="admin-intelligence"></div>
+            </section>
+            <section class="card"><div class="card-heading"><div><span class="section-kicker">Accounts</span><h2>Recent users</h2></div></div><div class="compact-list" id="admin-users"></div></section>
+            <section class="card admin-wide"><div class="card-heading"><div><span class="section-kicker">Traceability</span><h2>Recent audit events</h2></div></div><div class="audit-table" id="admin-audit"></div></section>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="app-view" id="view-public-passport" data-view="public-passport">
+      <div class="platform-page shell narrow-page"><div class="public-passport-header"><span class="brand-mark small"><svg viewBox="0 0 48 48"><path d="M11 32c2-10 8-17 19-21-2 7-1 13 7 18-8 1-14 5-18 11-1-4-4-7-8-8Z"></path><circle cx="30" cy="19" r="3"></circle></svg></span><div><p class="eyebrow"><span></span> Shared professional evidence</p><h1 id="public-passport-title">Professional AI Skill Passport</h1><p id="public-passport-owner"></p></div></div><div class="notice-card" id="public-passport-notice">Loading shared evidence…</div><div class="evidence-grid" id="public-passport-evidence"></div><div class="compact-list" id="public-passport-endorsements"></div><p class="report-disclaimer" id="public-passport-disclaimer"></p></div>
+    </section>
+
+    <section class="app-view" id="view-privacy" data-view="privacy">
+      <div class="platform-page shell narrow-page legal-page">
+        <header class="workspace-heading"><div><p class="eyebrow"><span></span> Public information</p><h1>Privacy notice</h1><p>How WorkWise-X handles the information you choose to provide.</p></div></header>
+        <article class="card legal-card">
+          <p class="legal-updated">Effective August 3, 2026</p>
+          <h2>Information collected</h2><p>WorkWise-X stores account details, professional profile inputs, reports, progress, evidence you submit, account-session records, usage counters, feedback and email-delivery metadata. Do not submit passwords, financial account information, health records, client secrets or proprietary employer material.</p>
+          <h2>How information is used</h2><p>Information is used to provide assessments, saved workspaces, account recovery, progress tracking, evidence sharing, safety controls, service reliability and administration. When live AI analysis is enabled, relevant assessment or consultation content may be sent to the configured AI provider to generate the requested response. Built-in planning remains available when live AI is not configured.</p>
+          <h2>Storage and access</h2><p>The public deployment is designed for Google Cloud services, including Cloud Run, Firestore and Secret Manager. Access should be limited to the application runtime and authorized administrators. Passwords are stored as one-way hashes; SMTP and application secrets belong in Secret Manager.</p>
+          <h2>Your controls</h2><p>Signed-in users can review active sessions, revoke sessions, export account data and request account deletion from Account &amp; privacy. Public Skill Passport links are optional, revocable and should contain only information the user has chosen to share.</p>
+          <h2>Cookies and logs</h2><p>The platform uses a secure HTTP-only session cookie for authentication. Operational logs may contain request metadata and error types, but password-reset secrets are placed in URL fragments so browsers do not send them in HTTP requests.</p>
+          <h2>Retention and changes</h2><p>Account information remains available while the account is active and may persist temporarily in infrastructure logs or backups according to the configured cloud retention policies. This notice may be updated as the service changes; the effective date above identifies this version.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="app-view" id="view-terms" data-view="terms">
+      <div class="platform-page shell narrow-page legal-page">
+        <header class="workspace-heading"><div><p class="eyebrow"><span></span> Public information</p><h1>Terms of use</h1><p>Practical boundaries for responsible use of WorkWise-X.</p></div></header>
+        <article class="card legal-card">
+          <p class="legal-updated">Effective August 3, 2026</p>
+          <h2>Educational guidance</h2><p>WorkWise-X provides educational career-planning and productivity guidance. It does not guarantee employment, promotion, income, certification, legal compliance or a particular professional outcome.</p>
+          <h2>Human responsibility</h2><p>AI-generated and built-in guidance can be incomplete, inaccurate or outdated. Users remain responsible for reviewing recommendations, protecting confidential information and making professional, legal, financial, medical and employment decisions with qualified human advice where appropriate.</p>
+          <h2>Accounts and security</h2><p>Provide accurate account information, keep credentials private and use password recovery only for accounts you control. One-time recovery links expire, work once and must not be shared. The service may suspend activity that threatens users, infrastructure or data integrity.</p>
+          <h2>Acceptable use</h2><p>Do not use the platform to violate law, impersonate others, probe security controls, distribute malicious content, misuse public evidence links or upload material you lack permission to process. Do not enter proprietary, classified or highly sensitive personal information.</p>
+          <h2>Professional evidence and external resources</h2><p>Users are responsible for the accuracy and permissions of evidence they submit or share. External learning resources and consultant information may change; users should verify current availability, credentials and suitability independently.</p>
+          <h2>Service availability</h2><p>The service may be updated, limited or temporarily unavailable for security, maintenance, cloud-provider disruption or abuse prevention. Use of the platform after revised terms are published indicates acceptance of the updated version.</p>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="shell footer-grid">
+      <div class="footer-brand"><span class="brand-mark small"><svg viewBox="0 0 48 48"><path d="M11 32c2-10 8-17 19-21-2 7-1 13 7 18-8 1-14 5-18 11-1-4-4-7-8-8Z"></path><circle cx="30" cy="19" r="3"></circle></svg></span><div><strong>WorkWise-X</strong><p>AI Advantage Navigator for practical, responsible professional growth.</p></div></div>
+      <div><strong>Platform</strong><button data-view-target="platform">Platform home</button><button data-view-target="assessment">Assessment</button><button data-view-target="passport">Skill Passport</button><button data-view-target="labs">Guided labs</button></div>
+      <div><strong>Principles</strong><span>Task-based analysis</span><span>Human accountability</span><span>Privacy by design</span></div>
+      <div><strong>Public information</strong><a href="/presentation.pdf" target="_blank" rel="noopener">Presentation PDF</a><button data-view-target="privacy">Privacy notice</button><button data-view-target="terms">Terms of use</button></div>
+    </div>
+    <div class="shell footer-bottom"><span>© <span id="footer-year"></span> WorkWise-X</span><span>Educational guidance—not an employment guarantee.</span></div>
+  </footer>
+
+  <div class="modal-backdrop hidden" id="auth-modal" role="dialog" aria-modal="true" aria-labelledby="auth-modal-title">
+    <div class="modal-card">
+      <button class="modal-close" id="auth-close-button" type="button" aria-label="Close">×</button>
+      <div class="modal-heading"><span class="brand-mark small"><svg viewBox="0 0 48 48"><path d="M11 32c2-10 8-17 19-21-2 7-1 13 7 18-8 1-14 5-18 11-1-4-4-7-8-8Z"></path><circle cx="30" cy="19" r="3"></circle></svg></span><h2 id="auth-modal-title">Save your progress</h2><p>Create an account to keep reports and continue consultation later.</p></div>
+      <div class="auth-tabs" role="tablist"><button class="active" type="button" data-auth-tab="login">Sign in</button><button type="button" data-auth-tab="register">Create account</button></div>
+      <form class="auth-form active" id="login-form" data-auth-panel="login">
+        <label class="field"><span>Email</span><input type="email" name="email" autocomplete="email" required></label>
+        <label class="field"><span>Password</span><input type="password" name="password" autocomplete="current-password" required></label>
+        <div class="form-error hidden" data-auth-error></div>
+        <button class="button button-primary full" type="submit">Sign in</button>
+        <button class="text-button" type="button" id="forgot-password-button">Forgot password?</button>
+      </form>
+      <form class="auth-form" id="register-form" data-auth-panel="register">
+        <label class="field"><span>Name</span><input type="text" name="name" autocomplete="name" minlength="2" maxlength="100" required></label>
+        <label class="field"><span>Email</span><input type="email" name="email" autocomplete="email" required></label>
+        <label class="field"><span>Password</span><input type="password" name="password" autocomplete="new-password" minlength="10" maxlength="128" required><small>At least 10 characters and three of: lowercase, uppercase, number, symbol.</small></label>
+        <label class="check-field"><input type="checkbox" name="accept_terms" required><span>I accept the platform terms and understand that guidance is educational, not an employment guarantee.</span></label>
+        <label class="check-field"><input type="checkbox" name="consent_professional_data" required><span>I consent to analysis and storage of the professional information I choose to submit.</span></label>
+        <div class="form-error hidden" data-auth-error></div>
+        <button class="button button-primary full" type="submit">Create account</button>
+      </form>
+      <form class="auth-form" id="password-reset-request-form" data-auth-panel="reset-request"><button class="back-link" type="button" data-auth-return>← Back to sign in</button><h3>Reset your password</h3><p class="auth-help">Enter your account email. For privacy, the response is the same whether or not an active account exists.</p><label class="field"><span>Account email</span><input type="email" name="email" autocomplete="email" required></label><div class="form-error hidden" data-auth-error></div><button class="button button-primary full" type="submit">Send reset link</button></form>
+      <form class="auth-form" id="password-reset-confirm-form" data-auth-panel="reset-confirm"><button class="back-link" type="button" data-auth-return>← Back to sign in</button><h3>Choose a new password</h3><p class="auth-help">This one-time link expires automatically and will sign out existing sessions after the password changes.</p><input type="hidden" name="token"><label class="field"><span>New password</span><input type="password" name="new_password" autocomplete="new-password" minlength="10" maxlength="128" required><small>At least 10 characters and three of: lowercase, uppercase, number, symbol.</small></label><div class="form-error hidden" data-auth-error></div><button class="button button-primary full" type="submit">Set new password</button></form>
+      <p class="modal-privacy">Accounts store professional profiles and reports. Never enter proprietary or confidential material. Review the Privacy notice and Terms of use from the site footer.</p>
+    </div>
+  </div>
+
+  <div class="modal-backdrop hidden" id="feedback-modal" role="dialog" aria-modal="true" aria-labelledby="feedback-title">
+    <div class="modal-card compact-modal">
+      <button class="modal-close" id="feedback-close" type="button" aria-label="Close">×</button>
+      <div class="modal-heading"><h2 id="feedback-title">Was this report useful?</h2><p>Your feedback helps improve the framework.</p></div>
+      <form id="feedback-form">
+        <div class="feedback-choice"><label><input type="radio" name="helpful" value="true" required><span>Yes, it gave me a practical direction</span></label><label><input type="radio" name="helpful" value="false" required><span>Not yet, it needs improvement</span></label></div>
+        <div class="feedback-ratings"><label><span>Relevance</span><select name="relevance"><option value="">—</option><option>1</option><option>2</option><option>3</option><option>4</option><option>5</option></select></label><label><span>Accuracy</span><select name="accuracy"><option value="">—</option><option>1</option><option>2</option><option>3</option><option>4</option><option>5</option></select></label><label><span>Actionability</span><select name="actionability"><option value="">—</option><option>1</option><option>2</option><option>3</option><option>4</option><option>5</option></select></label><label><span>Tone</span><select name="tone"><option value="">—</option><option>1</option><option>2</option><option>3</option><option>4</option><option>5</option></select></label></div>
+        <label class="field"><span>Optional note</span><textarea name="note" maxlength="1000" rows="4" placeholder="What was most or least useful?"></textarea></label>
+        <button class="button button-primary full" type="submit">Send feedback</button>
+      </form>
+    </div>
+  </div>
+
+  <div class="toast-region" id="toast-region" aria-live="polite" aria-atomic="true"></div>
+  <audio id="remote-audio" autoplay></audio>
+</body>
+</html>

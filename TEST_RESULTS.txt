@@ -1,0 +1,142 @@
+WORKWISE-X V3.0.4 PUBLIC-DEPLOYMENT VALIDATION
+Validation date: 2026-08-03
+Package version: 3.0.4
+
+SCOPE
+
+This release preserves the existing WorkWise-X product purpose and platform modules:
+helping professionals turn AI anxiety into a practical, evidence-based adaptation plan.
+The review focused on correctness, consistency, reliability, password recovery,
+presentation access, Firebase/Cloud Run compatibility, and public-deployment safety.
+
+FINAL AUTOMATED RESULTS
+
+1. Application test suite
+   Command: python3 -m pytest -q
+   Result: 36 passed.
+
+   Coverage includes:
+   - assessment and deterministic planning behavior;
+   - account registration, authentication and deletion;
+   - Firebase-compatible `__session` authentication;
+   - canonical CSRF/session token validation and tamper rejection;
+   - email-verification and password-reset token handling;
+   - atomic one-time token claiming;
+   - password reset revoking existing sessions and outstanding reset links;
+   - generic public reset-request responses;
+   - SMTP failure recording without exposing delivery details publicly;
+   - platform modules, labs, consultants, organizations and intelligence feeds;
+   - health/readiness endpoints and presentation PDF delivery;
+   - public origin and sender-address configuration validation.
+
+2. Catalog and governance validation
+   Command: python3 scripts/validate_catalog.py
+   Result: passed.
+
+   Validated the internal consistency and cross-references of the career pathways,
+   tools, resources, guided labs, demonstration consultant profiles and seeded
+   career-intelligence records.
+
+3. Google Cloud deployment-script simulation
+   Command: python3 scripts/deploy_smoke.py
+   Result: passed.
+
+   The simulation verified the command construction and control flow for:
+   - required Google Cloud APIs;
+   - runtime/service identities;
+   - Firestore Native configuration;
+   - Secret Manager values and IAM access;
+   - Gmail/SMTP password secret mapping without command-line disclosure;
+   - Cloud Run source deployment using the included Dockerfile;
+   - instance/concurrency guardrails and required environment variables;
+   - Cloud Scheduler create/update behavior;
+   - post-deployment health, readiness and presentation checks.
+
+   This is a deterministic simulation. It does not create or modify real cloud resources.
+
+4. Headless browser validation
+   Command: python3 scripts/browser_smoke.py
+   Result: passed in Chromium.
+
+   Verified:
+   - branded public home page and navigation;
+   - public presentation-PDF links;
+   - account, forgot-password and reset-password interfaces;
+   - Privacy and Terms views;
+   - six platform modules and their bundled content;
+   - mobile navigation and no material horizontal overflow at 390 x 844;
+   - no page errors or error-level console output during the tested journeys.
+
+5. Package and static validation
+   Command: python3 scripts/verify_package.py
+   Result: passed.
+
+   Verification includes:
+   - required files and V3.0.4 version consistency;
+   - Python compilation;
+   - Bash syntax for deployment/settings/local-run scripts;
+   - browser JavaScript parsing with Node.js;
+   - duplicate HTML-ID and missing-asset checks;
+   - unsafe browser sink checks;
+   - accidental credential-pattern scanning;
+   - Dockerfile and deployment-contract checks;
+   - password-reset, presentation, sitemap and social-preview requirements;
+   - absence of the prior deployment tenant/project identity;
+   - execution of the deployment-script simulation.
+
+6. Presentation PDF preflight
+   Command:
+   python3 /home/oai/skills/pdfs/scripts/pdf_preflight.py app/static/presentation.pdf
+   Result: passed.
+
+   Verified that the eight-page PDF opens correctly, is not encrypted, contains no
+   embedded JavaScript, and is suitable for direct browser delivery.
+
+7. Additional runtime/static checks
+   - Bash syntax passed for all included shell scripts.
+   - Node.js syntax parsing passed for the bundled browser JavaScript.
+   - Python compilation passed for application, tests and scripts.
+   - Desktop and mobile presentation/home-page layouts were visually inspected.
+
+PUBLIC-RELEASE IMPROVEMENTS VERIFIED
+
+- Secure email password-recovery workflow with expiring, single-use reset tokens.
+- Reset secrets are carried in URL fragments and removed from browser history before use.
+- Successful password changes revoke existing sessions and invalidate other reset links.
+- SMTP credentials are stored in Google Secret Manager and are not placed in the ZIP.
+- SMTP errors are recorded operationally while the public response remains generic.
+- Firebase Hosting compatibility through the `__session` cookie contract.
+- Public `/presentation.pdf` route plus main-page, header and footer presentation links.
+- Editable PowerPoint source retained under docs/presentation-source.
+- `/api/health` and `/readyz` deployment/readiness checks.
+- Privacy and Terms pages, canonical/social metadata, social preview, robots.txt and sitemap.
+- Generic Firebase/GoDaddy helpers without a hard-coded prior Google Cloud project.
+
+LIVE CHECKS STILL REQUIRED BY THE OWNER
+
+The package was not deployed into the owner's Google Cloud, Firebase, Gmail or GoDaddy
+accounts from this environment. Before broad publicity, complete these external checks:
+
+1. Deploy to the intended Google Cloud project and verify `/api/health`, `/readyz`,
+   `/presentation.pdf`, account registration, login and permanent account deletion.
+2. Configure a Google App Password or another SMTP provider and send reset emails to
+   at least two real mail providers; check inbox and spam placement.
+3. Verify that one reset link works once, reused links fail, earlier reset links fail
+   after a successful reset, old sessions are logged out and the old password fails.
+4. Deploy Firebase Hosting, connect workwise-x.com, and confirm DNS/TLS is Connected.
+5. Run the supplied Firebase cookie smoke test against both the Firebase URL and the
+   custom domain.
+6. Configure Cloud Billing budgets/alerts, monitoring, backups and an operational
+   process for failed-email outbox records.
+7. Obtain jurisdiction-appropriate legal/privacy review, accessibility testing and
+   an independent penetration test before a high-traffic or regulated launch.
+8. Treat the bundled consultant profiles as demonstrations until real professionals
+   have been verified and approved.
+9. Continue editorial review of time-sensitive career-intelligence sources and expiry dates.
+
+CONCLUSION
+
+V3.0.4 is a validated public-deployment candidate for Google Cloud Run, Firebase Hosting
+and a GoDaddy-managed custom domain. The local test, browser, package, deployment-simulation
+and PDF-preflight checks pass. Final production acceptance remains dependent on the live
+SMTP, cloud-resource, DNS/TLS and operational checks listed above.

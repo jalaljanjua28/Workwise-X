@@ -1,0 +1,271 @@
+[
+  {
+    "id": "wef-future-jobs-2025",
+    "title": "Employers expect major job transformation alongside technology-driven growth",
+    "summary": "The World Economic Forum Future of Jobs Report 2025 describes substantial job creation and displacement through 2030 and identifies AI, big data, networks and cybersecurity among the fastest-growing skill areas. Treat the report as an employer-survey signal rather than a prediction for any individual worker.",
+    "implications": [
+      "Profession-specific AI literacy should be paired with domain expertise.",
+      "Career plans should include technology skills and durable human judgment."
+    ],
+    "recommended_actions": [
+      "Select one measured workflow experiment relevant to your current role.",
+      "Build evidence of verification, communication and responsible tool use."
+    ],
+    "source_name": "World Economic Forum — Future of Jobs Report 2025",
+    "source_url": "https://www.weforum.org/publications/the-future-of-jobs-report-2025/",
+    "published_at": "2025-01-07",
+    "reviewed_at": "2026-07-28",
+    "expires_at": "2027-07-26",
+    "track_ids": [
+      "*"
+    ],
+    "category_ids": [],
+    "tags": [
+      "skills",
+      "workforce",
+      "global"
+    ],
+    "confidence": "high",
+    "status": "published",
+    "created_by": "seed",
+    "created_at": "2026-07-26T00:00:00Z",
+    "updated_at": "2026-07-28T00:00:00Z"
+  },
+  {
+    "id": "ilo-genai-jobs-index-2025",
+    "title": "ILO index emphasizes task transformation rather than automatic whole-job replacement",
+    "summary": "The International Labour Organization refined global index evaluates occupational exposure to generative AI. Its framing supports task-level analysis: exposure means that parts of work may change, not that an entire occupation will necessarily disappear.",
+    "implications": [
+      "Assess daily tasks instead of assigning one risk label to a job title.",
+      "Worker transition plans should include consultation, training and safeguards."
+    ],
+    "recommended_actions": [
+      "Map tasks into automate, accelerate, human-led and develop categories.",
+      "Discuss approved tools and data boundaries with an employer before use."
+    ],
+    "source_name": "International Labour Organization — Generative AI and Jobs: A Refined Global Index",
+    "source_url": "https://www.ilo.org/publications/generative-ai-and-jobs-refined-global-index-occupational-exposure",
+    "published_at": "2025-05-20",
+    "reviewed_at": "2026-07-28",
+    "expires_at": "2027-07-26",
+    "track_ids": [
+      "*"
+    ],
+    "category_ids": [],
+    "tags": [
+      "exposure",
+      "tasks",
+      "labour"
+    ],
+    "confidence": "high",
+    "status": "published",
+    "created_by": "seed",
+    "created_at": "2026-07-26T00:00:00Z",
+    "updated_at": "2026-07-28T00:00:00Z"
+  },
+  {
+    "id": "bls-software-outlook-2025",
+    "title": "U.S. outlook continues to project growth for software developers, QA analysts and testers",
+    "summary": "The U.S. Bureau of Labor Statistics occupational outlook projects faster-than-average growth for software developers, quality assurance analysts and testers over 2024–2034. This does not guarantee a particular role, but it argues against treating software work as a uniformly disappearing profession.",
+    "implications": [
+      "Routine implementation may change while system, quality and product responsibilities remain important.",
+      "Developers should prove they can test, secure, explain and operate AI-assisted code."
+    ],
+    "recommended_actions": [
+      "Complete the secure-feature guided lab.",
+      "Build a portfolio case study documenting human corrections to generated code."
+    ],
+    "source_name": "U.S. Bureau of Labor Statistics — Software Developers, QA Analysts, and Testers",
+    "source_url": "https://www.bls.gov/ooh/computer-and-information-technology/software-developers.htm",
+    "published_at": "2025-08-28",
+    "reviewed_at": "2026-07-28",
+    "expires_at": "2027-08-28",
+    "track_ids": [
+      "software-developer",
+      "web-app-developer",
+      "mobile-developer",
+      "qa-test-engineer",
+      "engineering-leader",
+      "cs-student"
+    ],
+    "category_ids": [
+      "technology-data"
+    ],
+    "tags": [
+      "software",
+      "outlook",
+      "testing"
+    ],
+    "confidence": "high",
+    "status": "published",
+    "created_by": "seed",
+    "created_at": "2026-07-26T00:00:00Z",
+    "updated_at": "2026-07-28T00:00:00Z"
+  },
+  {
+    "id": "bls-information-security-outlook-2025",
+    "title": "Information-security roles retain strong projected demand",
+    "summary": "The U.S. Bureau of Labor Statistics projects strong growth for information security analysts over 2024–2034. AI can assist detection and analysis, but incident judgment, organizational context, adversarial thinking and accountable response remain central.",
+    "implications": [
+      "AI-assisted security workflows require strict data controls and evidence discipline.",
+      "Professionals should learn to challenge hypotheses and define escalation thresholds."
+    ],
+    "recommended_actions": [
+      "Use only fictional logs in the security-triage lab.",
+      "Document where AI recommendations require analyst confirmation."
+    ],
+    "source_name": "U.S. Bureau of Labor Statistics — Information Security Analysts",
+    "source_url": "https://www.bls.gov/ooh/computer-and-information-technology/information-security-analysts.htm",
+    "published_at": "2025-08-28",
+    "reviewed_at": "2026-07-28",
+    "expires_at": "2027-08-28",
+    "track_ids": [
+      "cybersecurity-professional",
+      "it-support"
+    ],
+    "category_ids": [
+      "technology-data"
+    ],
+    "tags": [
+      "cybersecurity",
+      "outlook",
+      "risk"
+    ],
+    "confidence": "high",
+    "status": "published",
+    "created_by": "seed",
+    "created_at": "2026-07-26T00:00:00Z",
+    "updated_at": "2026-07-28T00:00:00Z"
+  },
+  {
+    "id": "oecd-ai-exposure-measure",
+    "title": "OECD's 2026 exposure measure maps AI capabilities to occupational requirements",
+    "summary": "The OECD 2026 measure maps AI capabilities across cognitive, social and physical domains to occupational requirements. It is designed as a forward-looking, transparent and updateable way to assess how AI may affect work, skills and education; exposure still describes capability overlap rather than a guaranteed employment outcome.",
+    "implications": [
+      "Readiness scores should be transparent guidance, not scientific job-loss probabilities.",
+      "Organizations should validate recommendations with real workflow evidence."
+    ],
+    "recommended_actions": [
+      "Record a baseline before adopting an AI workflow.",
+      "Review productivity and error rates together rather than measuring speed alone."
+    ],
+    "source_name": "OECD — The OECD AI Exposure Measure",
+    "source_url": "https://www.oecd.org/en/publications/2026/05/the-oecd-ai-exposure-measure_489cfd42.html",
+    "published_at": "2026-05-26",
+    "reviewed_at": "2026-07-28",
+    "expires_at": "2027-05-26",
+    "track_ids": [
+      "*"
+    ],
+    "category_ids": [],
+    "tags": [
+      "measurement",
+      "exposure",
+      "policy"
+    ],
+    "confidence": "high",
+    "status": "published",
+    "created_by": "seed",
+    "created_at": "2026-07-26T00:00:00Z",
+    "updated_at": "2026-07-28T00:00:00Z"
+  },
+  {
+    "id": "nist-ai-rmf",
+    "title": "NIST AI Risk Management Framework remains a useful baseline while revision work continues",
+    "summary": "NIST AI RMF 1.0 organizes voluntary risk management around Govern, Map, Measure and Manage. NIST states that version 1.0 is being revised, so organizations can use the current framework and playbook as a baseline while monitoring official updates and retaining sector-specific legal and professional controls.",
+    "implications": [
+      "AI pilots need owners, risk mapping, measurement and response plans.",
+      "Organizations should maintain approved-tool and prohibited-data policies."
+    ],
+    "recommended_actions": [
+      "Use the organization policy centre to name approved tools and prohibited data.",
+      "Define incident, review and stop conditions before a team pilot."
+    ],
+    "source_name": "NIST — AI Risk Management Framework",
+    "source_url": "https://www.nist.gov/itl/ai-risk-management-framework",
+    "published_at": "2023-01-26",
+    "reviewed_at": "2026-07-28",
+    "expires_at": "2027-01-28",
+    "track_ids": [
+      "*"
+    ],
+    "category_ids": [],
+    "tags": [
+      "governance",
+      "risk",
+      "organization"
+    ],
+    "confidence": "high",
+    "status": "published",
+    "created_by": "seed",
+    "created_at": "2026-07-26T00:00:00Z",
+    "updated_at": "2026-07-28T00:00:00Z"
+  },
+  {
+    "id": "unesco-ai-education-guidance",
+    "title": "Education guidance stresses human agency, privacy and age-appropriate use",
+    "summary": "UNESCO guidance on generative AI in education and research emphasizes human-centred use, privacy protection, validation and institutional capacity. Educators should not place identifiable student information into unapproved tools.",
+    "implications": [
+      "Teachers remain responsible for correctness, pedagogy, accessibility and safeguarding.",
+      "Institutions need clear policies before classroom or assessment use."
+    ],
+    "recommended_actions": [
+      "Use fictional learners in guided labs.",
+      "Verify every generated answer and document teacher adaptations."
+    ],
+    "source_name": "UNESCO — Guidance for Generative AI in Education and Research",
+    "source_url": "https://unesdoc.unesco.org/ark:/48223/pf0000386693",
+    "published_at": "2023-09-07",
+    "reviewed_at": "2026-07-28",
+    "expires_at": "2027-07-26",
+    "track_ids": [
+      "teacher-educator",
+      "researcher-academic"
+    ],
+    "category_ids": [
+      "education-knowledge"
+    ],
+    "tags": [
+      "education",
+      "privacy",
+      "human agency"
+    ],
+    "confidence": "high",
+    "status": "published",
+    "created_by": "seed",
+    "created_at": "2026-07-26T00:00:00Z",
+    "updated_at": "2026-07-28T00:00:00Z"
+  },
+  {
+    "id": "privacy-commissioner-canada-generative-ai",
+    "title": "Canadian privacy guidance calls for necessity, safeguards and accountability",
+    "summary": "Canadian privacy regulators have published principles for responsible, trustworthy and privacy-protective generative AI. Organizations should minimize personal information, establish authority and accountability, and assess risks before deployment.",
+    "implications": [
+      "Consumer AI tools should not receive personal or regulated data without authorization and controls.",
+      "Privacy review belongs in every professional workflow experiment."
+    ],
+    "recommended_actions": [
+      "Use synthetic data during learning.",
+      "Document permitted data, retention, access and human-review rules before production use."
+    ],
+    "source_name": "Office of the Privacy Commissioner of Canada — Principles for responsible generative AI",
+    "source_url": "https://www.priv.gc.ca/en/privacy-topics/technology/artificial-intelligence/gd_principles_ai/",
+    "published_at": "2023-12-07",
+    "reviewed_at": "2026-07-28",
+    "expires_at": "2027-07-26",
+    "track_ids": [
+      "*"
+    ],
+    "category_ids": [],
+    "tags": [
+      "privacy",
+      "Canada",
+      "governance"
+    ],
+    "confidence": "high",
+    "status": "published",
+    "created_by": "seed",
+    "created_at": "2026-07-26T00:00:00Z",
+    "updated_at": "2026-07-28T00:00:00Z"
+  }
+]

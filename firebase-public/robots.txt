@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://workwise-x.com/sitemap.xml

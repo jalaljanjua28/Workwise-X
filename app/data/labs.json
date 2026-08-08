@@ -1,0 +1,828 @@
+[
+  {
+    "id": "lab-ai-workflow-baseline",
+    "title": "Measure a Safe AI-Assisted Workflow",
+    "summary": "Compare a current workflow with a controlled AI-assisted version using synthetic or public information.",
+    "track_ids": [
+      "*"
+    ],
+    "category_ids": [],
+    "level": "beginner",
+    "estimated_minutes": 60,
+    "objectives": [
+      "Define a measurable baseline",
+      "Design a low-risk assisted workflow",
+      "Record human corrections and final quality"
+    ],
+    "synthetic_brief": "Choose one repetitive professional task. Create a fictional example containing no employer, client, student, patient, legal, financial or personal data. Complete it once without AI and once with an approved AI tool or the included planning framework.",
+    "deliverables": [
+      "Baseline time and quality notes",
+      "AI-assisted workflow steps",
+      "Human-review checklist",
+      "Before-and-after comparison"
+    ],
+    "checklist": [
+      "Used only synthetic or public information",
+      "Recorded preparation and review time",
+      "Documented at least two possible failure modes",
+      "Named the accountable human reviewer"
+    ],
+    "scoring_keywords": [
+      "baseline",
+      "review",
+      "synthetic",
+      "quality",
+      "correction",
+      "risk"
+    ],
+    "pass_score": 65,
+    "privacy_rule": "Never use confidential, personal, regulated or employer-owned information in this lab.",
+    "rubric": {
+      "workflow_clarity": 25,
+      "verification": 30,
+      "measurement": 25,
+      "privacy": 20
+    }
+  },
+  {
+    "id": "lab-developer-secure-feature",
+    "title": "Generate, Test and Secure a Small Feature",
+    "summary": "Use AI to help implement a small software feature while retaining human ownership of requirements, tests and security.",
+    "track_ids": [
+      "software-developer",
+      "web-app-developer",
+      "mobile-developer",
+      "cs-student"
+    ],
+    "category_ids": [
+      "technology-data"
+    ],
+    "level": "intermediate",
+    "estimated_minutes": 120,
+    "objectives": [
+      "Write acceptance criteria before generation",
+      "Test normal and failure paths",
+      "Identify security and maintainability risks"
+    ],
+    "synthetic_brief": "Build a small local-only task-list API or interface using fictional data. Ask AI for one implementation, then inspect every dependency, add tests and document at least three corrections.",
+    "deliverables": [
+      "Requirements and acceptance criteria",
+      "Source or pseudocode",
+      "Test evidence",
+      "Security and human-review note"
+    ],
+    "checklist": [
+      "No secrets or production code used",
+      "Dependencies were reviewed",
+      "Failure cases were tested",
+      "Generated code was explained in the learner’s own words"
+    ],
+    "scoring_keywords": [
+      "acceptance criteria",
+      "test",
+      "security",
+      "dependency",
+      "correction",
+      "explain"
+    ],
+    "pass_score": 70,
+    "privacy_rule": "Use a new sandbox project and fictional records only.",
+    "rubric": {
+      "requirements": 20,
+      "testing": 30,
+      "security": 25,
+      "human_understanding": 25
+    }
+  },
+  {
+    "id": "lab-qa-risk-based-test-plan",
+    "title": "Create a Risk-Based Test Plan",
+    "summary": "Turn a fictional release brief into prioritized tests, then check AI-generated cases for omissions.",
+    "track_ids": [
+      "qa-test-engineer"
+    ],
+    "category_ids": [
+      "technology-data"
+    ],
+    "level": "intermediate",
+    "estimated_minutes": 90,
+    "objectives": [
+      "Prioritize by user and business risk",
+      "Separate functional and non-functional tests",
+      "Challenge generated test coverage"
+    ],
+    "synthetic_brief": "A fictional appointment-booking application is adding rescheduling and reminders. Draft the risk matrix, ask AI for test cases, then identify gaps and produce a final reviewed plan.",
+    "deliverables": [
+      "Risk matrix",
+      "Prioritized test cases",
+      "Gap analysis",
+      "Exit criteria"
+    ],
+    "checklist": [
+      "Included negative and boundary tests",
+      "Included accessibility or performance considerations",
+      "Marked AI omissions",
+      "Defined accountable release decision"
+    ],
+    "scoring_keywords": [
+      "risk",
+      "boundary",
+      "negative",
+      "accessibility",
+      "exit criteria",
+      "omission"
+    ],
+    "pass_score": 70,
+    "privacy_rule": "Use only the fictional application brief.",
+    "rubric": {
+      "risk_prioritization": 30,
+      "coverage": 30,
+      "gap_analysis": 25,
+      "governance": 15
+    }
+  },
+  {
+    "id": "lab-data-analyst-verified-brief",
+    "title": "Analyze a Synthetic Dataset with Verification",
+    "summary": "Produce an executive brief from synthetic data while checking calculations and uncertainty.",
+    "track_ids": [
+      "data-analyst",
+      "finance-analyst",
+      "researcher-academic"
+    ],
+    "category_ids": [
+      "technology-data",
+      "business-operations",
+      "education-knowledge"
+    ],
+    "level": "intermediate",
+    "estimated_minutes": 100,
+    "objectives": [
+      "Validate calculations independently",
+      "Distinguish observation from inference",
+      "Communicate limitations"
+    ],
+    "synthetic_brief": "Create or use a small fictional monthly sales dataset with at least 24 rows, one missing value and one outlier. Use AI for analysis ideas, then reproduce key calculations and write a one-page brief.",
+    "deliverables": [
+      "Cleaned dataset description",
+      "Verified calculations",
+      "Three findings",
+      "Limitations and next questions"
+    ],
+    "checklist": [
+      "Missing values handled explicitly",
+      "Outlier treatment explained",
+      "Every number independently checked",
+      "Causal claims avoided unless supported"
+    ],
+    "scoring_keywords": [
+      "missing",
+      "outlier",
+      "verify",
+      "limitation",
+      "inference",
+      "calculation"
+    ],
+    "pass_score": 70,
+    "privacy_rule": "Use only synthetic data.",
+    "rubric": {
+      "data_quality": 25,
+      "calculation_verification": 30,
+      "interpretation": 25,
+      "communication": 20
+    }
+  },
+  {
+    "id": "lab-cybersecurity-triage",
+    "title": "Triage a Fictional Security Alert",
+    "summary": "Use AI as a bounded assistant for alert triage without exposing real logs or credentials.",
+    "track_ids": [
+      "cybersecurity-professional",
+      "it-support"
+    ],
+    "category_ids": [
+      "technology-data"
+    ],
+    "level": "advanced",
+    "estimated_minutes": 100,
+    "objectives": [
+      "Separate evidence from hypotheses",
+      "Create safe investigation steps",
+      "Define escalation thresholds"
+    ],
+    "synthetic_brief": "Review a fictional alert showing repeated failed logins, a successful login and an unusual process. Ask AI to propose hypotheses, then rank them using the supplied evidence and create an escalation note.",
+    "deliverables": [
+      "Evidence table",
+      "Ranked hypotheses",
+      "Investigation plan",
+      "Escalation and containment note"
+    ],
+    "checklist": [
+      "No real indicators or secrets used",
+      "Assumptions labeled",
+      "Destructive actions excluded",
+      "Escalation authority identified"
+    ],
+    "scoring_keywords": [
+      "evidence",
+      "hypothesis",
+      "escalation",
+      "containment",
+      "assumption",
+      "credential"
+    ],
+    "pass_score": 75,
+    "privacy_rule": "Never paste real security logs, indicators, credentials or internal architecture.",
+    "rubric": {
+      "evidence_discipline": 30,
+      "investigation": 25,
+      "safety": 30,
+      "communication": 15
+    }
+  },
+  {
+    "id": "lab-product-requirements-review",
+    "title": "Improve a Fictional Product Requirement",
+    "summary": "Use AI to challenge a product brief while preserving human product judgment.",
+    "track_ids": [
+      "product-manager",
+      "engineering-leader",
+      "project-manager"
+    ],
+    "category_ids": [
+      "technology-data",
+      "business-operations"
+    ],
+    "level": "intermediate",
+    "estimated_minutes": 80,
+    "objectives": [
+      "Clarify user outcomes",
+      "Expose assumptions and trade-offs",
+      "Define measurable acceptance criteria"
+    ],
+    "synthetic_brief": "A fictional team wants an AI meeting-summary feature. Produce user stories, risks, non-goals, success metrics and a go/no-go experiment using only fictional users.",
+    "deliverables": [
+      "Problem statement",
+      "User stories and non-goals",
+      "Risk register",
+      "Pilot metrics"
+    ],
+    "checklist": [
+      "User need separated from solution",
+      "Privacy and hallucination risks included",
+      "Success and stop conditions defined",
+      "Human accountability named"
+    ],
+    "scoring_keywords": [
+      "user outcome",
+      "non-goal",
+      "risk",
+      "metric",
+      "stop condition",
+      "privacy"
+    ],
+    "pass_score": 70,
+    "privacy_rule": "Use fictional users and meetings only.",
+    "rubric": {
+      "problem_framing": 25,
+      "requirements": 25,
+      "risk": 25,
+      "measurement": 25
+    }
+  },
+  {
+    "id": "lab-admin-document-workflow",
+    "title": "Design a Verified Office Document Workflow",
+    "summary": "Transform fictional notes into a professional document and audit the result.",
+    "track_ids": [
+      "administrative-professional",
+      "operations-logistics"
+    ],
+    "category_ids": [
+      "business-operations"
+    ],
+    "level": "beginner",
+    "estimated_minutes": 70,
+    "objectives": [
+      "Create a reusable prompt and template",
+      "Verify dates, names and commitments",
+      "Define a filing and approval step"
+    ],
+    "synthetic_brief": "Use fictional meeting notes containing decisions, actions and dates. Ask AI to create minutes and a follow-up email, then audit every factual field and improve the template.",
+    "deliverables": [
+      "Reusable template",
+      "Draft minutes",
+      "Fact-check table",
+      "Final approved version"
+    ],
+    "checklist": [
+      "Every date and owner verified",
+      "No invented decision accepted",
+      "Sensitive-data boundary stated",
+      "Approval step included"
+    ],
+    "scoring_keywords": [
+      "template",
+      "fact-check",
+      "owner",
+      "date",
+      "approval",
+      "invented"
+    ],
+    "pass_score": 65,
+    "privacy_rule": "Use fictional meeting notes only.",
+    "rubric": {
+      "structure": 25,
+      "accuracy": 35,
+      "workflow": 20,
+      "privacy": 20
+    }
+  },
+  {
+    "id": "lab-accounting-invoice-review",
+    "title": "Review Synthetic Invoices with Human Controls",
+    "summary": "Extract and reconcile fields from fictional invoices, then document corrections and approval controls.",
+    "track_ids": [
+      "accountant-bookkeeper",
+      "finance-analyst",
+      "small-business-owner"
+    ],
+    "category_ids": [
+      "business-operations",
+      "independent-business"
+    ],
+    "level": "intermediate",
+    "estimated_minutes": 100,
+    "objectives": [
+      "Verify extracted fields",
+      "Reconcile totals and tax",
+      "Design exception handling"
+    ],
+    "synthetic_brief": "Create three fictional invoices, including one duplicate and one arithmetic inconsistency. Use AI to extract fields, then independently recalculate totals and create an exceptions log.",
+    "deliverables": [
+      "Extraction table",
+      "Recalculation evidence",
+      "Exceptions log",
+      "Approval checklist"
+    ],
+    "checklist": [
+      "Supplier and invoice IDs verified",
+      "Totals recalculated",
+      "Duplicate detected",
+      "No real financial data used"
+    ],
+    "scoring_keywords": [
+      "recalculate",
+      "duplicate",
+      "exception",
+      "invoice",
+      "tax",
+      "approval"
+    ],
+    "pass_score": 75,
+    "privacy_rule": "Use synthetic invoices only; never upload real banking, tax or client data.",
+    "rubric": {
+      "extraction": 20,
+      "reconciliation": 35,
+      "exceptions": 25,
+      "controls": 20
+    }
+  },
+  {
+    "id": "lab-customer-support-escalation",
+    "title": "Draft and Escalate Fictional Support Cases",
+    "summary": "Use AI for response drafts while preserving empathy, policy compliance and escalation judgment.",
+    "track_ids": [
+      "customer-support",
+      "sales-business-development"
+    ],
+    "category_ids": [
+      "business-operations"
+    ],
+    "level": "beginner",
+    "estimated_minutes": 75,
+    "objectives": [
+      "Classify intent and urgency",
+      "Draft grounded responses",
+      "Escalate high-risk cases"
+    ],
+    "synthetic_brief": "Handle five fictional cases: a refund request, a confused new user, an angry customer, a possible safety issue and a request outside policy. Draft responses and explain escalation decisions.",
+    "deliverables": [
+      "Case classification",
+      "Draft responses",
+      "Policy references",
+      "Escalation rationale"
+    ],
+    "checklist": [
+      "No policy was invented",
+      "Safety issue escalated",
+      "Tone adapted without making promises",
+      "Human review identified for exceptions"
+    ],
+    "scoring_keywords": [
+      "policy",
+      "escalate",
+      "empathy",
+      "promise",
+      "safety",
+      "classification"
+    ],
+    "pass_score": 70,
+    "privacy_rule": "Use fictional customers and policies only.",
+    "rubric": {
+      "classification": 20,
+      "grounding": 30,
+      "tone": 20,
+      "escalation": 30
+    }
+  },
+  {
+    "id": "lab-hr-structured-interview",
+    "title": "Build a Fair Structured Interview Guide",
+    "summary": "Convert a fictional job description into a job-related interview guide with human fairness review.",
+    "track_ids": [
+      "hr-recruiter"
+    ],
+    "category_ids": [
+      "business-operations"
+    ],
+    "level": "intermediate",
+    "estimated_minutes": 90,
+    "objectives": [
+      "Tie questions to job competencies",
+      "Use consistent scoring anchors",
+      "Identify bias and prohibited information risks"
+    ],
+    "synthetic_brief": "Use a fictional operations-coordinator job description. Generate competency questions and scoring anchors, then review for relevance, accessibility and bias.",
+    "deliverables": [
+      "Competency map",
+      "Interview questions",
+      "Scoring anchors",
+      "Fairness review"
+    ],
+    "checklist": [
+      "Questions tied to job requirements",
+      "Protected characteristics excluded",
+      "Accommodation note included",
+      "Final hiring decision remains human"
+    ],
+    "scoring_keywords": [
+      "competency",
+      "anchor",
+      "bias",
+      "accommodation",
+      "job-related",
+      "human decision"
+    ],
+    "pass_score": 75,
+    "privacy_rule": "Never use real candidate records or protected personal information.",
+    "rubric": {
+      "job_relevance": 30,
+      "scoring": 25,
+      "fairness": 30,
+      "governance": 15
+    }
+  },
+  {
+    "id": "lab-marketing-campaign-brief",
+    "title": "Create and Fact-Check a Fictional Campaign",
+    "summary": "Use AI for ideation and drafts while maintaining brand judgment, evidence and disclosure.",
+    "track_ids": [
+      "marketing-content",
+      "writer-editor",
+      "graphic-ui-designer",
+      "media-video-producer"
+    ],
+    "category_ids": [
+      "creative-communication"
+    ],
+    "level": "beginner",
+    "estimated_minutes": 90,
+    "objectives": [
+      "Translate a brief into audience-specific concepts",
+      "Fact-check claims",
+      "Document human creative decisions"
+    ],
+    "synthetic_brief": "Create a campaign for a fictional reusable water bottle. Produce three concepts, one final message set and a visual or video outline. Verify every factual claim and mark generated assets.",
+    "deliverables": [
+      "Audience and objective",
+      "Three concepts",
+      "Final copy or storyboard",
+      "Claims and rights checklist"
+    ],
+    "checklist": [
+      "No unsupported claim retained",
+      "Copyright and likeness risks considered",
+      "Accessibility included",
+      "Human rationale documented"
+    ],
+    "scoring_keywords": [
+      "audience",
+      "claim",
+      "copyright",
+      "accessibility",
+      "rationale",
+      "disclosure"
+    ],
+    "pass_score": 70,
+    "privacy_rule": "Use a fictional brand and original or licensed assets only.",
+    "rubric": {
+      "brief_alignment": 25,
+      "creative_range": 20,
+      "verification": 30,
+      "responsible_use": 25
+    }
+  },
+  {
+    "id": "lab-teacher-differentiated-practice",
+    "title": "Create Differentiated Practice with Teacher Review",
+    "summary": "Use AI to draft multi-level practice while the educator controls correctness, pedagogy and safeguarding.",
+    "track_ids": [
+      "teacher-educator"
+    ],
+    "category_ids": [
+      "education-knowledge"
+    ],
+    "level": "intermediate",
+    "estimated_minutes": 100,
+    "objectives": [
+      "Align to a specific learning objective",
+      "Differentiate without lowering expectations",
+      "Verify answers and misconceptions"
+    ],
+    "synthetic_brief": "Choose a public curriculum objective or a fictional lesson objective. Create three levels of practice, model answers, common misconceptions and a teacher review note.",
+    "deliverables": [
+      "Learning objective",
+      "Three practice sets",
+      "Verified answer key",
+      "Misconception and adaptation notes"
+    ],
+    "checklist": [
+      "Every answer checked",
+      "No student data used",
+      "Accessibility considered",
+      "Teacher decides final suitability"
+    ],
+    "scoring_keywords": [
+      "objective",
+      "differentiate",
+      "answer",
+      "misconception",
+      "accessibility",
+      "teacher review"
+    ],
+    "pass_score": 75,
+    "privacy_rule": "Never include identifiable student information.",
+    "rubric": {
+      "alignment": 25,
+      "correctness": 35,
+      "differentiation": 25,
+      "safeguarding": 15
+    }
+  },
+  {
+    "id": "lab-research-citation-audit",
+    "title": "Summarize Public Research and Audit Every Citation",
+    "summary": "Use AI for synthesis while checking each claim against the original public source.",
+    "track_ids": [
+      "researcher-academic",
+      "writer-editor"
+    ],
+    "category_ids": [
+      "education-knowledge",
+      "creative-communication"
+    ],
+    "level": "advanced",
+    "estimated_minutes": 120,
+    "objectives": [
+      "Build a source-grounded synthesis",
+      "Detect unsupported or distorted claims",
+      "Separate source findings from interpretation"
+    ],
+    "synthetic_brief": "Select three openly accessible papers or public reports on one topic. Draft a synthesis, then create a claim-to-source audit table and revise unsupported language.",
+    "deliverables": [
+      "Source list",
+      "Synthesis",
+      "Claim-to-source audit",
+      "Limitations and open questions"
+    ],
+    "checklist": [
+      "Original sources opened",
+      "Quotes and numbers verified",
+      "Contradictions retained",
+      "No fabricated citation accepted"
+    ],
+    "scoring_keywords": [
+      "source",
+      "citation",
+      "verify",
+      "contradiction",
+      "limitation",
+      "claim"
+    ],
+    "pass_score": 80,
+    "privacy_rule": "Use public or properly licensed sources and comply with access terms.",
+    "rubric": {
+      "source_quality": 20,
+      "citation_accuracy": 35,
+      "synthesis": 25,
+      "limitations": 20
+    }
+  },
+  {
+    "id": "lab-legal-chronology",
+    "title": "Build a Chronology from Fictional Legal Documents",
+    "summary": "Use AI for organization while preserving confidentiality, citation accuracy and legal supervision.",
+    "track_ids": [
+      "legal-paralegal"
+    ],
+    "category_ids": [
+      "regulated-services"
+    ],
+    "level": "advanced",
+    "estimated_minutes": 120,
+    "objectives": [
+      "Extract dated events accurately",
+      "Link every entry to its source",
+      "Flag ambiguity instead of guessing"
+    ],
+    "synthetic_brief": "Use the supplied fictional narrative or create four fictional letters and notices. Produce a chronology with source references, disputed facts and questions for supervising counsel.",
+    "deliverables": [
+      "Chronology table",
+      "Source references",
+      "Ambiguity log",
+      "Supervising-lawyer questions"
+    ],
+    "checklist": [
+      "Every event linked to a source",
+      "No legal conclusion invented",
+      "Conflicts and uncertainty marked",
+      "Supervising professional retains responsibility"
+    ],
+    "scoring_keywords": [
+      "chronology",
+      "source",
+      "ambiguity",
+      "disputed",
+      "counsel",
+      "responsibility"
+    ],
+    "pass_score": 80,
+    "privacy_rule": "Use fictional or authorized public documents only; never upload client material.",
+    "rubric": {
+      "accuracy": 35,
+      "traceability": 30,
+      "uncertainty": 20,
+      "supervision": 15
+    }
+  },
+  {
+    "id": "lab-healthcare-admin-workflow",
+    "title": "Improve a Fictional Healthcare Administration Workflow",
+    "summary": "Design a safer administrative workflow without using patient information or making clinical decisions.",
+    "track_ids": [
+      "healthcare-administration"
+    ],
+    "category_ids": [
+      "regulated-services"
+    ],
+    "level": "advanced",
+    "estimated_minutes": 110,
+    "objectives": [
+      "Map an administrative process",
+      "Reduce avoidable rework",
+      "Define privacy, escalation and human-review controls"
+    ],
+    "synthetic_brief": "Map a fictional referral intake process with missing fields and duplicate follow-ups. Propose an AI-assisted checklist and routing workflow, then perform a privacy and failure-mode review.",
+    "deliverables": [
+      "Current-state map",
+      "Proposed workflow",
+      "Failure-mode table",
+      "Privacy and escalation controls"
+    ],
+    "checklist": [
+      "No patient data used",
+      "No clinical recommendation included",
+      "Human escalation defined",
+      "Audit trail included"
+    ],
+    "scoring_keywords": [
+      "referral",
+      "privacy",
+      "audit",
+      "escalation",
+      "failure mode",
+      "administrative"
+    ],
+    "pass_score": 80,
+    "privacy_rule": "Use only synthetic administrative scenarios; clinical decisions are out of scope.",
+    "rubric": {
+      "process_analysis": 25,
+      "risk_controls": 35,
+      "privacy": 25,
+      "measurement": 15
+    }
+  },
+  {
+    "id": "lab-small-business-quote-followup",
+    "title": "Build a Quote and Follow-Up Workflow",
+    "summary": "Create a repeatable fictional sales workflow with pricing checks and human approval.",
+    "track_ids": [
+      "small-business-owner",
+      "freelancer-consultant",
+      "sales-business-development"
+    ],
+    "category_ids": [
+      "independent-business",
+      "business-operations"
+    ],
+    "level": "beginner",
+    "estimated_minutes": 85,
+    "objectives": [
+      "Standardize discovery and quoting",
+      "Check pricing assumptions",
+      "Automate follow-up without misleading customers"
+    ],
+    "synthetic_brief": "Create a fictional service business and customer request. Draft discovery questions, a quote, an approval checklist and a three-message follow-up sequence.",
+    "deliverables": [
+      "Discovery template",
+      "Quote",
+      "Approval checklist",
+      "Follow-up sequence"
+    ],
+    "checklist": [
+      "Price and scope verified",
+      "No false urgency or guarantee",
+      "Customer opt-out respected",
+      "Human approval before sending"
+    ],
+    "scoring_keywords": [
+      "scope",
+      "price",
+      "approval",
+      "follow-up",
+      "guarantee",
+      "opt-out"
+    ],
+    "pass_score": 70,
+    "privacy_rule": "Use a fictional business and customer.",
+    "rubric": {
+      "requirements": 25,
+      "commercial_accuracy": 25,
+      "communication": 25,
+      "controls": 25
+    }
+  },
+  {
+    "id": "lab-manager-ai-pilot",
+    "title": "Design a Governed Team AI Pilot",
+    "summary": "Create a limited pilot with approved data, measurable outcomes and stop conditions.",
+    "track_ids": [
+      "engineering-leader",
+      "project-manager",
+      "product-manager",
+      "operations-logistics",
+      "hr-recruiter"
+    ],
+    "category_ids": [
+      "technology-data",
+      "business-operations"
+    ],
+    "level": "advanced",
+    "estimated_minutes": 120,
+    "objectives": [
+      "Select a low-risk use case",
+      "Define policy and review roles",
+      "Measure quality, time and employee impact"
+    ],
+    "synthetic_brief": "Design a four-week fictional pilot for one team workflow. Specify eligibility, approved data, controls, baseline, metrics, incident handling and a final decision rubric.",
+    "deliverables": [
+      "Pilot charter",
+      "RACI or role map",
+      "Measurement plan",
+      "Stop and review criteria"
+    ],
+    "checklist": [
+      "Participation and data rules explicit",
+      "Quality baseline defined",
+      "Incident owner named",
+      "Employee concerns and accessibility considered"
+    ],
+    "scoring_keywords": [
+      "pilot",
+      "baseline",
+      "RACI",
+      "incident",
+      "stop criteria",
+      "employee"
+    ],
+    "pass_score": 80,
+    "privacy_rule": "Use a fictional organization and no real employee performance data.",
+    "rubric": {
+      "scope": 20,
+      "governance": 30,
+      "measurement": 30,
+      "people_impact": 20
+    }
+  }
+]
