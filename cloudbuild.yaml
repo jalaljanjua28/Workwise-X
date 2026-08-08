@@ -8,3 +8,5 @@ steps:
       - --project=$PROJECT_ID
       - --quiet
 timeout: 1800s
+options:
+  logging: CLOUD_LOGGING_ONLY
