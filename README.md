@@ -18,7 +18,7 @@ This release concentrates on public-launch reliability rather than changing the 
 - Privacy Notice and Terms of Use views linked from the public site.
 - Canonical signed-token checks for CSRF and session cookies.
 - `/readyz` storage-readiness endpoint and expanded `/api/health` launch signals.
-- Project-neutral Firebase/Cloud Run deployment helpers with no tenant project pinned in the package.
+- Project-neutral App Engine deployment helpers with no tenant project pinned in the package.
 
 ## Core platform scope retained
 
@@ -41,10 +41,7 @@ Browser
   ▼
 GoDaddy DNS
   ▼
-Firebase Hosting
-  │ all-path rewrite; __session forwarded
-  ▼
-Cloud Run — FastAPI / WorkWise-X
+App Engine — FastAPI / WorkWise-X
   ├── deterministic planner and optional OpenAI services
   ├── accounts, email recovery, Passport, labs and organizations
   ├── public presentation PDF
@@ -66,10 +63,10 @@ Upload and extract the ZIP in Google Cloud Shell:
 cd ~
 unzip -o workwise-x-v3.0.4-email-reset-presentation-public-ready.zip
 cd ~/workwise-x-v3.0.4
-chmod +x deploy.sh deploy_firebase_hosting.sh set_public_domain.sh update_*.sh
+chmod +x deploy.sh set_public_domain.sh update_*.sh
 ```
 
-Deploy Cloud Run, Firestore, secrets and Scheduler:
+Deploy App Engine, Firestore, secrets and Scheduler:
 
 ```bash
 ./deploy.sh YOUR_GOOGLE_CLOUD_PROJECT_ID
@@ -90,20 +87,13 @@ https://myaccount.google.com/apppasswords
 
 Use the 16-character App Password as the SMTP password, not the normal Gmail password.
 
-Deploy Firebase Hosting:
-
-```bash
-PUBLIC_DOMAIN="workwise-x.com" \
-./deploy_firebase_hosting.sh YOUR_GOOGLE_CLOUD_PROJECT_ID
-```
-
-When Firebase shows the custom domain as connected, finalize the canonical public URL:
+When the App Engine custom domain is connected, finalize the canonical public URL:
 
 ```bash
 ./set_public_domain.sh workwise-x.com YOUR_GOOGLE_CLOUD_PROJECT_ID
 ```
 
-GoDaddy remains the DNS registrar. Enter only the DNS records Firebase displays for the custom domain; do not guess the verification or certificate records.
+GoDaddy remains the DNS registrar. Enter the DNS records required by App Engine domain mapping; do not guess verification or certificate records.
 
 ## Final checks
 
@@ -137,7 +127,7 @@ Complete one real browser test before publicity:
 - [`RELEASE_NOTES_3.0.4.md`](RELEASE_NOTES_3.0.4.md)
 - [`PRE_DEPLOYMENT_AUDIT.md`](PRE_DEPLOYMENT_AUDIT.md)
 - [`TEST_RESULTS.txt`](TEST_RESULTS.txt)
-- [`docs/FIREBASE_WORKWISE_DEPLOYMENT.md`](docs/FIREBASE_WORKWISE_DEPLOYMENT.md)
+- [`docs/APP_ENGINE_DEPLOYMENT.md`](docs/APP_ENGINE_DEPLOYMENT.md)
 - [`docs/ARCHITECTURE.md`](docs/ARCHITECTURE.md)
 - [`docs/SECURITY.md`](docs/SECURITY.md)
 - [`docs/OPERATIONS.md`](docs/OPERATIONS.md)

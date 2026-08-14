@@ -3,15 +3,15 @@
 ## Implemented controls
 
 - Argon2 password hashing.
-- A single Firebase-compatible `__session` cookie that is signed, HttpOnly, SameSite=Lax and Secure in production.
-- Server-tracked, revocable sessions for V3 logins, with direct-Cloud-Run migration support for the previous cookie name.
+- A single `__session` cookie that is signed, HttpOnly, SameSite=Lax and Secure in production.
+- Server-tracked, revocable sessions for V3 logins, with backward-compatible reads for the previous cookie name.
 - Signed, session-bound CSRF tokens returned by `/api/session` and required in the `X-CSRF-Token` header; no second active CSRF cookie.
 - Authentication burst limits and atomic durable identity/global operation quotas shared across instances.
 - One-megabyte request limit by default.
 - Security response headers and restrictive same-origin asset design.
 - Generic production errors without provider bodies or secrets.
 - OpenAI and SMTP secrets remain server-side in Secret Manager.
-- The scheduler credential is stored in Secret Manager and passed only to the Cloud Run revision and Scheduler job.
+- The scheduler credential is stored in Secret Manager and passed only to the App Engine deployment and Scheduler job.
 - Per-object ownership checks and organization role checks.
 - Hashed verification, reset, public-share and organization-invite tokens; public-share and invite lookup keys reveal no raw bearer value.
 - HTTPS-only external content and intelligence links.

@@ -122,7 +122,7 @@ def create_app(settings_override: Settings | None = None) -> FastAPI:
     ) -> JSONResponse:
         logger.info("Validation error request_id=%s errors=%s", getattr(request.state, "request_id", ""), exc.errors())
         return JSONResponse(
-            status_code=status.HTTP_422_UNPROCESSABLE_CONTENT,
+            status_code=status.HTTP_422_UNPROCESSABLE_ENTITY,
             content={
                 "detail": "Please correct the highlighted information.",
                 "errors": _safe_validation_errors(exc.errors()),
@@ -181,7 +181,7 @@ def create_app(settings_override: Settings | None = None) -> FastAPI:
                 return CareerReport.model_validate(report_context)
             except Exception as exc:
                 raise HTTPException(
-                    status_code=status.HTTP_422_UNPROCESSABLE_CONTENT,
+                    status_code=status.HTTP_422_UNPROCESSABLE_ENTITY,
                     detail="The report context is invalid. Reopen the assessment and try again.",
                 ) from exc
         return None
@@ -345,7 +345,7 @@ def create_app(settings_override: Settings | None = None) -> FastAPI:
         verify_csrf(request, settings)
         if not catalog.has_track(profile.track_id):
             raise HTTPException(
-                status_code=status.HTTP_422_UNPROCESSABLE_CONTENT,
+                status_code=status.HTTP_422_UNPROCESSABLE_ENTITY,
                 detail="Select a supported professional track.",
             )
         user = await current_user(request)
@@ -472,7 +472,7 @@ def create_app(settings_override: Settings | None = None) -> FastAPI:
         ]
         if invalid:
             raise HTTPException(
-                status_code=status.HTTP_422_UNPROCESSABLE_CONTENT,
+                status_code=status.HTTP_422_UNPROCESSABLE_ENTITY,
                 detail="One or more roadmap actions do not belong to this assessment.",
             )
         progress = ProgressRecord(
@@ -575,6 +575,8 @@ def create_app(settings_override: Settings | None = None) -> FastAPI:
 
     index_file = static_dir / "index.html"
     presentation_file = static_dir / "presentation.pdf"
+    robots_file = settings.public_site_dir / "robots.txt"
+    sitemap_file = settings.public_site_dir / "sitemap.xml"
 
     @app.get("/presentation.pdf", include_in_schema=False)
     async def presentation_pdf() -> FileResponse:
@@ -586,13 +588,25 @@ def create_app(settings_override: Settings | None = None) -> FastAPI:
             headers={"Content-Disposition": 'inline; filename="WorkWise-X-Presentation.pdf"'},
         )
 
+    @app.get("/robots.txt", include_in_schema=False)
+    async def robots_txt() -> FileResponse:
+        if not robots_file.is_file():
+            raise HTTPException(status_code=status.HTTP_404_NOT_FOUND, detail="robots.txt not found.")
+        return FileResponse(robots_file, media_type="text/plain; charset=utf-8")
+
+    @app.get("/sitemap.xml", include_in_schema=False)
+    async def sitemap_xml() -> FileResponse:
+        if not sitemap_file.is_file():
+            raise HTTPException(status_code=status.HTTP_404_NOT_FOUND, detail="sitemap.xml not found.")
+        return FileResponse(sitemap_file, media_type="application/xml; charset=utf-8")
+
     @app.get("/", include_in_schema=False)
     async def index() -> FileResponse:
         return FileResponse(index_file)
 
     @app.get("/{path:path}", include_in_schema=False)
     async def spa_fallback(path: str) -> Response:
-        if path.startswith("api/") or path in {"healthz", "readyz", "presentation.pdf"}:
+        if path.startswith("api/") or path in {"healthz", "readyz", "presentation.pdf", "robots.txt", "sitemap.xml"}:
             raise HTTPException(status_code=status.HTTP_404_NOT_FOUND, detail="Not found.")
         candidate = (static_dir / path).resolve()
         try:

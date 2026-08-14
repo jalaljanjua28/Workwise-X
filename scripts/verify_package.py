@@ -60,7 +60,6 @@ def require_files() -> None:
         ".gitignore",
         ".dockerignore",
         ".gcloudignore",
-        ".firebaserc",
         "Dockerfile",
         "Makefile",
         "Procfile",
@@ -69,26 +68,24 @@ def require_files() -> None:
         "TEST_RESULTS.txt",
         "PRE_DEPLOYMENT_AUDIT.md",
         "RELEASE_NOTES_3.0.4.md",
-        "firebase.json",
         "deploy.sh",
-        "deploy_firebase_hosting.sh",
         "set_public_domain.sh",
         "update_openai_secret.sh",
         "update_email_settings.sh",
         "update_platform_settings.sh",
-        "firebase-public/robots.txt",
-        "firebase-public/sitemap.xml",
-        "docs/FIREBASE_WORKWISE_DEPLOYMENT.md",
+        "public-site/robots.txt",
+        "public-site/sitemap.xml",
+        "docs/APP_ENGINE_DEPLOYMENT.md",
         "docs/presentation-source/WorkWise-X-Presentation.pptx",
         "app/static/presentation.pdf",
         "app/static/assets/social-preview.png",
-        "scripts/firebase_cookie_smoke.py",
+        "scripts/app_engine_config.py",
         "scripts/browser_smoke.py",
         "scripts/deploy_smoke.py",
         "scripts/validate_catalog.py",
         "scripts/verify_package.py",
         "tests/test_api.py",
-        "tests/test_firebase_hosting.py",
+        "tests/test_session_cookie.py",
         "tests/test_platform.py",
         "tests/test_public_release.py",
         "app/main.py",
@@ -123,16 +120,17 @@ def verify_python_javascript_and_shell() -> None:
             fail(f"Python compilation failed in {folder}")
     run([sys.executable, "scripts/validate_catalog.py"])
     run([sys.executable, "scripts/deploy_smoke.py"])
-    for script in (
-        "deploy.sh",
-        "update_openai_secret.sh",
-        "update_email_settings.sh",
-        "update_platform_settings.sh",
-        "run_local.sh",
-        "deploy_firebase_hosting.sh",
-        "set_public_domain.sh",
-    ):
-        run(["bash", "-n", script])
+    bash = shutil.which("bash")
+    if bash:
+        for script in (
+            "deploy.sh",
+            "update_openai_secret.sh",
+            "update_email_settings.sh",
+            "update_platform_settings.sh",
+            "run_local.sh",
+            "set_public_domain.sh",
+        ):
+            run([bash, "-n", script])
     if shutil.which("node"):
         run(["node", "--check", "app/static/js/app.js"])
         run(["node", "--check", "app/static/js/platform.js"])
@@ -210,8 +208,8 @@ def verify_frontend_and_presentation() -> None:
     social = ROOT / "app/static/assets/social-preview.png"
     if social.stat().st_size < 20_000 or not social.read_bytes().startswith(b"\x89PNG"):
         fail("social preview image is missing or invalid")
-    robots = (ROOT / "firebase-public/robots.txt").read_text(encoding="utf-8")
-    sitemap = (ROOT / "firebase-public/sitemap.xml").read_text(encoding="utf-8")
+    robots = (ROOT / "public-site/robots.txt").read_text(encoding="utf-8")
+    sitemap = (ROOT / "public-site/sitemap.xml").read_text(encoding="utf-8")
     if "https://workwise-x.com/sitemap.xml" not in robots or "https://workwise-x.com/" not in sitemap:
         fail("robots.txt and sitemap.xml are not aligned with the public domain")
 
@@ -235,9 +233,9 @@ def verify_catalog_files() -> None:
 def verify_deployment_contract() -> None:
     deploy = (ROOT / "deploy.sh").read_text(encoding="utf-8")
     required_fragments = (
-        "gcloud run deploy",
-        "--source=.",
-        "--max-instances=",
+        "gcloud app deploy",
+        "appengine.googleapis.com",
+        "--max-instances",
         "SCHEDULER_LOCATION",
         "firestore.googleapis.com",
         "secretmanager.googleapis.com",
@@ -246,38 +244,21 @@ def verify_deployment_contract() -> None:
         "CRON_SECRET",
         "SMTP_PASSWORD",
         "EMAIL_DELIVERY_MODE",
-        "SESSION_COOKIE_NAME=__session",
+        "SESSION_COOKIE_NAME",
         "PUBLIC_BASE_URL",
         "/api/cron/intelligence/expire",
         "/api/health",
         "/readyz",
         "/presentation.pdf",
+        "/robots.txt",
+        "/sitemap.xml",
         '"version":"3.0.4"',
     )
     missing = [fragment for fragment in required_fragments if fragment not in deploy]
     if missing:
         fail("deployment script is missing: " + ", ".join(missing))
-    if "--max=" in deploy:
-        fail("deployment script contains the obsolete --max flag")
     if '--update-headers="X-Cron-Secret=' not in deploy or '--headers="X-Cron-Secret=' not in deploy:
         fail("Scheduler create/update credential headers are incomplete")
-
-    firebase = json.loads((ROOT / "firebase.json").read_text(encoding="utf-8"))
-    rewrite = firebase["hosting"]["rewrites"][0]
-    run_config = rewrite.get("run", {})
-    if rewrite.get("source") != "**":
-        fail("Firebase Hosting does not rewrite all application paths")
-    if run_config.get("serviceId") != "ai-advantage-navigator":
-        fail("Firebase Hosting targets the wrong Cloud Run service")
-    if run_config.get("region") != "northamerica-northeast2":
-        fail("Firebase Hosting targets the wrong Cloud Run region")
-
-    firebaserc = json.loads((ROOT / ".firebaserc").read_text(encoding="utf-8"))
-    if firebaserc.get("projects"):
-        fail(".firebaserc must not leak or pin a tenant project")
-    hosting_helper = (ROOT / "deploy_firebase_hosting.sh").read_text(encoding="utf-8")
-    if 'Path(".firebaserc").write_text' in hosting_helper:
-        fail("Firebase deployment helper must not persist a tenant project in .firebaserc")
 
 
 def verify_security_contract() -> None:
@@ -291,7 +272,7 @@ def verify_security_contract() -> None:
 
     requirements = {
         "canonical signed-token validation": "is_canonical_urlsafe_token" in security and "is_canonical_urlsafe_token(token)" in auth,
-        "Firebase-safe session cookie": 'session_cookie_name: str = "__session"' in config,
+        "canonical session cookie": 'session_cookie_name: str = "__session"' in config,
         "fragment account links": '/#{parameter}=' in routes,
         "atomic local token claim": "def claim_auth_token" in local and "consumed_at IS NULL" in local,
         "atomic Firestore token claim": "@firestore.transactional" in firestore,

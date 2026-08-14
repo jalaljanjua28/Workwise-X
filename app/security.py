@@ -53,7 +53,7 @@ class RequestSizeLimitMiddleware:
                 return
             if declared_length > self.max_bytes:
                 await JSONResponse(
-                    status_code=status.HTTP_413_CONTENT_TOO_LARGE,
+                    status_code=status.HTTP_413_REQUEST_ENTITY_TOO_LARGE,
                     content={"detail": "Request body is too large."},
                 )(scope, receive, send)
                 return
@@ -74,7 +74,7 @@ class RequestSizeLimitMiddleware:
             received_bytes += len(message.get("body", b""))
             if received_bytes > self.max_bytes:
                 await JSONResponse(
-                    status_code=status.HTTP_413_CONTENT_TOO_LARGE,
+                    status_code=status.HTTP_413_REQUEST_ENTITY_TOO_LARGE,
                     content={"detail": "Request body is too large."},
                 )(scope, receive, send)
                 return
@@ -177,7 +177,7 @@ def is_canonical_urlsafe_token(token: str) -> bool:
 
 
 def _csrf_binding(request: Request, settings: Settings) -> str:
-    """Bind the readable CSRF token to the browser's Firebase-safe session cookie."""
+    """Bind the readable CSRF token to the current browser session cookie."""
 
     raw_session = request.cookies.get(settings.session_cookie_name) or request.cookies.get(
         settings.legacy_session_cookie_name
@@ -190,9 +190,8 @@ def _csrf_binding(request: Request, settings: Settings) -> str:
 def create_csrf_token(request: Request, settings: Settings) -> str:
     """Return a signed CSRF token without creating a second browser cookie.
 
-    Firebase Hosting strips every incoming cookie except ``__session`` before a
-    request reaches Cloud Run. A signed custom-header token preserves CSRF
-    protection while keeping authentication compatible with that proxy.
+    A signed custom-header token preserves CSRF protection without requiring a
+    second readable browser cookie.
     """
 
     serializer = URLSafeTimedSerializer(settings.session_secret, salt=_CSRF_SALT)

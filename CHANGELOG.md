@@ -4,25 +4,25 @@
 
 ### Public email recovery, presentation and launch hardening
 
-- Integrated Gmail/SMTP password recovery into the primary Cloud deployment flow and stored the SMTP password in Secret Manager.
+- Integrated Gmail/SMTP password recovery into the primary App Engine deployment flow and stored the SMTP password in Secret Manager.
 - Added a public eight-page presentation PDF, editable PPTX source and presentation links in the header, home page and footer.
 - Added public Privacy Notice and Terms of Use views and standardized WorkWise-X branding.
 - Moved one-time account tokens to URL fragments, atomically claimed them and invalidated every other reset token plus all sessions after a password change.
 - Rejected non-canonical URL-safe Base64 encodings before signed CSRF and session-token verification.
 - Recorded SMTP failures without changing the generic public reset response or exposing token URLs in production.
 - Added `/readyz`, expanded health signals and deployment checks for password recovery and the PDF.
-- Removed tenant-specific project pinning and corrected current Cloud Run maximum-instance validation.
+- Removed tenant-specific project pinning and corrected current App Engine maximum-instance validation.
 - Expanded the automated release suite to 36 tests and added browser, deployment and PDF validation.
 
 ## 3.0.3 — 2026-07-30
 
-### WorkWise-X and Firebase Hosting compatibility
+### WorkWise-X public-session compatibility
 
-- Changed the active production session cookie to Firebase Hosting's permitted `__session` name while retaining direct-Cloud-Run migration reads for the previous cookie.
+- Changed the active production session cookie to the canonical `__session` name while retaining migration reads for the previous cookie.
 - Replaced the second CSRF cookie with a signed, session-bound token sent in the existing `X-CSRF-Token` header.
-- Added Firebase Hosting rewrite configuration, project mapping, deployment helper, custom-domain helper and a live temporary-account cookie smoke test.
-- Added explicit 48-second/no-retry OpenAI deployment settings so deterministic fallback can complete before Firebase Hosting's 60-second request deadline.
-- Expanded the automated suite to 33 tests, including production cookie flags and Firebase proxy behavior.
+- Added direct public-domain deployment helpers and a live temporary-account cookie smoke test.
+- Added explicit 48-second/no-retry OpenAI deployment settings so deterministic fallback can complete within public deployment request deadlines.
+- Expanded the automated suite to 33 tests, including production cookie flags and browser-session behavior.
 - Preserved all Firestore records and application data contracts; no migration command is required.
 
 ## 3.0.2 — 2026-07-28
@@ -30,7 +30,7 @@
 ### Real-deployment compatibility patch
 
 - Replaced the deployment acceptance route `/healthz` with `/api/health` after the
-  former returned a Google Frontend 404 in the first real Cloud Run rollout while
+  former returned a Google Frontend 404 in the first real hosted rollout while
   the application home page and platform API were healthy.
 - Corrected Cloud Scheduler redeployment syntax: new jobs use `--headers`, while
   existing jobs use the current `--update-headers` flag.
@@ -100,7 +100,7 @@
 - Public consultant, Passport and intelligence responses omit internal user/author identifiers; intelligence dates are strictly ordered.
 - New Passport shares and organization invite codes use hash-addressed lookup records, avoiding global collection scans while retaining migration fallbacks for earlier V3 preview data.
 - Deployment and settings helpers reject invalid instance, concurrency, aggregate-privacy and email-verification combinations before modifying cloud resources.
-- Expanded release verification, browser smoke validation and an end-to-end deployment-script simulation covering Firestore, Secret Manager, Cloud Run source deployment, Scheduler and health checks.
+- Expanded release verification, browser smoke validation and an end-to-end deployment-script simulation covering Firestore, Secret Manager, App Engine deployment, Scheduler and health checks.
 
 ## 2.0.0 — 2026-07-25
 

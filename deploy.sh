@@ -3,11 +3,10 @@ set -Eeuo pipefail
 
 cd "$(dirname "$0")"
 
-SERVICE_NAME="${SERVICE_NAME:-ai-advantage-navigator}"
+APP_ENGINE_SERVICE="${APP_ENGINE_SERVICE:-default}"
 REGION="${REGION:-northamerica-northeast2}"
 FIRESTORE_LOCATION="${FIRESTORE_LOCATION:-northamerica-northeast2}"
 RUNTIME_SA_NAME="${RUNTIME_SA_NAME:-ai-advantage-runtime}"
-BUILD_SA_NAME="${BUILD_SA_NAME:-ai-advantage-build}"
 SESSION_SECRET_NAME="${SESSION_SECRET_NAME:-ai-advantage-session-secret}"
 OPENAI_SECRET_NAME="${OPENAI_SECRET_NAME:-ai-advantage-openai-key}"
 CRON_SECRET_NAME="${CRON_SECRET_NAME:-ai-advantage-cron-secret}"
@@ -24,7 +23,6 @@ OPENAI_MAX_RETRIES="${OPENAI_MAX_RETRIES:-0}"
 REALTIME_MODEL="${REALTIME_MODEL:-gpt-realtime-2.1-mini}"
 REALTIME_VOICE="${REALTIME_VOICE:-marin}"
 MAX_INSTANCES="${MAX_INSTANCES:-3}"
-CONCURRENCY="${CONCURRENCY:-40}"
 MONTHLY_ASSESSMENT_QUOTA="${MONTHLY_ASSESSMENT_QUOTA:-20}"
 MONTHLY_CONSULT_QUOTA="${MONTHLY_CONSULT_QUOTA:-250}"
 MONTHLY_REALTIME_SESSION_QUOTA="${MONTHLY_REALTIME_SESSION_QUOTA:-40}"
@@ -39,6 +37,7 @@ SMTP_USERNAME_VALUE="${SMTP_USERNAME:-}"
 SMTP_PASSWORD_VALUE="${SMTP_PASSWORD:-}"
 SMTP_STARTTLS_VALUE="${SMTP_STARTTLS:-true}"
 EMAIL_FROM_VALUE="${EMAIL_FROM:-}"
+PUBLIC_BASE_URL_VALUE="${PUBLIC_BASE_URL:-}"
 ROTATE_SMTP_PASSWORD="${ROTATE_SMTP_PASSWORD:-false}"
 ADMIN_EMAILS_VALUE="${ADMIN_EMAILS:-}"
 
@@ -93,7 +92,6 @@ require_boolean() {
 }
 
 require_positive_integer "MAX_INSTANCES" "$MAX_INSTANCES"
-require_positive_integer "CONCURRENCY" "$CONCURRENCY"
 require_non_negative_integer "MONTHLY_ASSESSMENT_QUOTA" "$MONTHLY_ASSESSMENT_QUOTA"
 require_non_negative_integer "MONTHLY_CONSULT_QUOTA" "$MONTHLY_CONSULT_QUOTA"
 require_non_negative_integer "MONTHLY_REALTIME_SESSION_QUOTA" "$MONTHLY_REALTIME_SESSION_QUOTA"
@@ -136,8 +134,6 @@ if [[ -z "$ADMIN_EMAILS_VALUE" && -t 0 ]]; then
   echo
   read -r -p "Platform administrator email (optional; press Enter to configure later): " ADMIN_EMAILS_VALUE
 fi
-# gcloud's comma-delimited env flag cannot safely carry comma-separated email lists.
-# V3 accepts semicolons as well, so normalize here.
 ADMIN_EMAILS_VALUE="${ADMIN_EMAILS_VALUE//,/;}"
 
 latest_enabled_secret_version() {
@@ -186,11 +182,26 @@ ensure_generated_secret() {
   printf '%s' "$version"
 }
 
+access_secret_value() {
+  local secret_name="$1"
+  local version="$2"
+  local value
+  if ! value="$(gcloud secrets versions access "$version" --secret="$secret_name" --project="$PROJECT_ID" 2>/dev/null)"; then
+    gcloud secrets add-iam-policy-binding "$secret_name" \
+      --member="$ACTIVE_MEMBER" \
+      --role="roles/secretmanager.secretAccessor" \
+      --project "$PROJECT_ID" \
+      --quiet >/dev/null
+    value="$(gcloud secrets versions access "$version" --secret="$secret_name" --project="$PROJECT_ID")"
+  fi
+  printf '%s' "$value"
+}
+
 echo "Deploying WorkWise-X V3.0.4"
 echo "Project:        $PROJECT_ID"
 echo "Region:         $REGION"
 echo "Firestore:      $FIRESTORE_LOCATION"
-echo "Service:        $SERVICE_NAME"
+echo "Service:        $APP_ENGINE_SERVICE"
 echo "Max instances:  $MAX_INSTANCES"
 echo "Scheduler:      $SCHEDULER_LOCATION"
 echo "Active account: $ACTIVE_ACCOUNT"
@@ -199,7 +210,7 @@ gcloud config set project "$PROJECT_ID" >/dev/null
 
 echo "Enabling required Google Cloud APIs..."
 gcloud services enable \
-  run.googleapis.com \
+  appengine.googleapis.com \
   cloudbuild.googleapis.com \
   artifactregistry.googleapis.com \
   firestore.googleapis.com \
@@ -209,75 +220,32 @@ gcloud services enable \
   cloudscheduler.googleapis.com \
   --project "$PROJECT_ID" --quiet
 
-ensure_service_account "$RUNTIME_SA_NAME" "WorkWise-X runtime"
-ensure_service_account "$BUILD_SA_NAME" "WorkWise-X source build"
-
-RUNTIME_SA_EMAIL="${RUNTIME_SA_NAME}@${PROJECT_ID}.iam.gserviceaccount.com"
-BUILD_SA_EMAIL="${BUILD_SA_NAME}@${PROJECT_ID}.iam.gserviceaccount.com"
-
-SMTP_SECRET_VERSION=""
-if [[ "$EMAIL_DELIVERY_MODE" == "smtp" ]]; then
-  if [[ -z "$SMTP_USERNAME_VALUE" && -t 0 ]]; then
-    echo
-    read -r -p "Gmail/SMTP account used to send password-reset email: " SMTP_USERNAME_VALUE
-  fi
-  if [[ -z "$SMTP_USERNAME_VALUE" ]]; then
-    echo "SMTP_USERNAME is required when EMAIL_DELIVERY_MODE=smtp." >&2
-    echo "For Gmail, use the full Gmail address and a Google App Password." >&2
-    exit 2
-  fi
-  if [[ -z "$EMAIL_FROM_VALUE" ]]; then
-    EMAIL_FROM_VALUE="WorkWise-X <${SMTP_USERNAME_VALUE}>"
-  fi
-  if [[ "$EMAIL_FROM_VALUE" == *,* ]]; then
-    echo "EMAIL_FROM cannot contain a comma in this deployment helper." >&2
-    exit 2
-  fi
-
-  EXISTING_SMTP_SECRET_VERSION="$(latest_enabled_secret_version "$SMTP_SECRET_NAME")"
-  if [[ -z "$SMTP_PASSWORD_VALUE" && ( -z "$EXISTING_SMTP_SECRET_VERSION" || "$ROTATE_SMTP_PASSWORD" == "true" ) && -t 0 ]]; then
-    read -r -s -p "SMTP app password (Gmail: 16-character Google App Password): " SMTP_PASSWORD_VALUE
-    printf '
-'
-  fi
-  if [[ "$SMTP_HOST_VALUE" == "smtp.gmail.com" ]]; then
-    SMTP_PASSWORD_VALUE="${SMTP_PASSWORD_VALUE//[[:space:]]/}"
-  fi
-  if [[ -n "$SMTP_PASSWORD_VALUE" ]]; then
-    if gcloud secrets describe "$SMTP_SECRET_NAME" --project "$PROJECT_ID" >/dev/null 2>&1; then
-      printf '%s' "$SMTP_PASSWORD_VALUE" | gcloud secrets versions add "$SMTP_SECRET_NAME" --data-file=- --project "$PROJECT_ID" --quiet
-    else
-      printf '%s' "$SMTP_PASSWORD_VALUE" | gcloud secrets create "$SMTP_SECRET_NAME" --replication-policy=automatic --data-file=- --project "$PROJECT_ID" --quiet
-    fi
-    unset SMTP_PASSWORD_VALUE SMTP_PASSWORD || true
-  elif [[ -z "$EXISTING_SMTP_SECRET_VERSION" ]]; then
-    echo "No SMTP password was supplied and Secret Manager has no enabled $SMTP_SECRET_NAME version." >&2
-    exit 2
-  fi
-  SMTP_SECRET_VERSION="$(latest_enabled_secret_version "$SMTP_SECRET_NAME")"
-  [[ -n "$SMTP_SECRET_VERSION" ]] || { echo "The SMTP secret has no enabled version." >&2; exit 1; }
+if ! gcloud app describe --project "$PROJECT_ID" >/dev/null 2>&1; then
+  echo "Creating the App Engine application in $REGION..."
+  gcloud app create --project "$PROJECT_ID" --region "$REGION" --quiet
 fi
 
-echo "Granting least-privilege runtime and build roles..."
+DEFAULT_HOSTNAME="$(gcloud app describe --project "$PROJECT_ID" --format='value(defaultHostname)')"
+SERVICE_URL="https://${DEFAULT_HOSTNAME}"
+if [[ -z "$PUBLIC_BASE_URL_VALUE" ]]; then
+  PUBLIC_BASE_URL_VALUE="$SERVICE_URL"
+fi
+
+ensure_service_account "$RUNTIME_SA_NAME" "WorkWise-X runtime"
+RUNTIME_SA_EMAIL="${RUNTIME_SA_NAME}@${PROJECT_ID}.iam.gserviceaccount.com"
+
+echo "Granting least-privilege runtime roles..."
 gcloud projects add-iam-policy-binding "$PROJECT_ID" \
   --member="serviceAccount:${RUNTIME_SA_EMAIL}" \
   --role="roles/datastore.user" \
   --condition=None \
   --quiet >/dev/null
 
-gcloud projects add-iam-policy-binding "$PROJECT_ID" \
-  --member="serviceAccount:${BUILD_SA_EMAIL}" \
-  --role="roles/run.builder" \
-  --condition=None \
+gcloud iam service-accounts add-iam-policy-binding "$RUNTIME_SA_EMAIL" \
+  --member="$ACTIVE_MEMBER" \
+  --role="roles/iam.serviceAccountUser" \
+  --project "$PROJECT_ID" \
   --quiet >/dev/null
-
-for service_account in "$RUNTIME_SA_EMAIL" "$BUILD_SA_EMAIL"; do
-  gcloud iam service-accounts add-iam-policy-binding "$service_account" \
-    --member="$ACTIVE_MEMBER" \
-    --role="roles/iam.serviceAccountUser" \
-    --project "$PROJECT_ID" \
-    --quiet >/dev/null
-done
 
 if ! gcloud firestore databases describe --database='(default)' --project "$PROJECT_ID" >/dev/null 2>&1; then
   echo "Creating the default Firestore Native database in $FIRESTORE_LOCATION..."
@@ -301,19 +269,46 @@ fi
 SESSION_SECRET_VERSION="$(ensure_generated_secret "$SESSION_SECRET_NAME")"
 CRON_SECRET_VERSION="$(ensure_generated_secret "$CRON_SECRET_NAME")"
 
-for secret_name in "$SESSION_SECRET_NAME" "$CRON_SECRET_NAME"; do
-  gcloud secrets add-iam-policy-binding "$secret_name" \
-    --member="serviceAccount:${RUNTIME_SA_EMAIL}" \
-    --role="roles/secretmanager.secretAccessor" \
-    --project "$PROJECT_ID" \
-    --quiet >/dev/null
-done
+SMTP_SECRET_VERSION=""
 if [[ "$EMAIL_DELIVERY_MODE" == "smtp" ]]; then
-  gcloud secrets add-iam-policy-binding "$SMTP_SECRET_NAME" \
-    --member="serviceAccount:${RUNTIME_SA_EMAIL}" \
-    --role="roles/secretmanager.secretAccessor" \
-    --project "$PROJECT_ID" \
-    --quiet >/dev/null
+  if [[ -z "$SMTP_USERNAME_VALUE" && -t 0 ]]; then
+    echo
+    read -r -p "Gmail/SMTP account used to send password-reset email: " SMTP_USERNAME_VALUE
+  fi
+  if [[ -z "$SMTP_USERNAME_VALUE" ]]; then
+    echo "SMTP_USERNAME is required when EMAIL_DELIVERY_MODE=smtp." >&2
+    echo "For Gmail, use the full Gmail address and a Google App Password." >&2
+    exit 2
+  fi
+  if [[ -z "$EMAIL_FROM_VALUE" ]]; then
+    EMAIL_FROM_VALUE="WorkWise-X <${SMTP_USERNAME_VALUE}>"
+  fi
+  if [[ "$EMAIL_FROM_VALUE" == *,* ]]; then
+    echo "EMAIL_FROM cannot contain a comma in this deployment helper." >&2
+    exit 2
+  fi
+
+  EXISTING_SMTP_SECRET_VERSION="$(latest_enabled_secret_version "$SMTP_SECRET_NAME")"
+  if [[ -z "$SMTP_PASSWORD_VALUE" && ( -z "$EXISTING_SMTP_SECRET_VERSION" || "$ROTATE_SMTP_PASSWORD" == "true" ) && -t 0 ]]; then
+    read -r -s -p "SMTP app password (Gmail: 16-character Google App Password): " SMTP_PASSWORD_VALUE
+    printf '\n'
+  fi
+  if [[ "$SMTP_HOST_VALUE" == "smtp.gmail.com" ]]; then
+    SMTP_PASSWORD_VALUE="${SMTP_PASSWORD_VALUE//[[:space:]]/}"
+  fi
+  if [[ -n "$SMTP_PASSWORD_VALUE" ]]; then
+    if gcloud secrets describe "$SMTP_SECRET_NAME" --project "$PROJECT_ID" >/dev/null 2>&1; then
+      printf '%s' "$SMTP_PASSWORD_VALUE" | gcloud secrets versions add "$SMTP_SECRET_NAME" --data-file=- --project "$PROJECT_ID" --quiet
+    else
+      printf '%s' "$SMTP_PASSWORD_VALUE" | gcloud secrets create "$SMTP_SECRET_NAME" --replication-policy=automatic --data-file=- --project "$PROJECT_ID" --quiet
+    fi
+    unset SMTP_PASSWORD_VALUE SMTP_PASSWORD || true
+  elif [[ -z "$EXISTING_SMTP_SECRET_VERSION" ]]; then
+    echo "No SMTP password was supplied and Secret Manager has no enabled $SMTP_SECRET_NAME version." >&2
+    exit 2
+  fi
+  SMTP_SECRET_VERSION="$(latest_enabled_secret_version "$SMTP_SECRET_NAME")"
+  [[ -n "$SMTP_SECRET_VERSION" ]] || { echo "The SMTP secret has no enabled version." >&2; exit 1; }
 fi
 
 HAS_OPENAI_SECRET=false
@@ -348,66 +343,118 @@ if [[ "$HAS_OPENAI_SECRET" != "true" ]]; then
   fi
 fi
 
-SECRET_MAPPINGS="SESSION_SECRET=${SESSION_SECRET_NAME}:${SESSION_SECRET_VERSION},CRON_SECRET=${CRON_SECRET_NAME}:${CRON_SECRET_VERSION}"
+if [[ -z "$EMAIL_FROM_VALUE" ]]; then
+  EMAIL_FROM_VALUE="WorkWise-X <no-reply@example.com>"
+fi
+
+SESSION_SECRET_VALUE="$(access_secret_value "$SESSION_SECRET_NAME" "$SESSION_SECRET_VERSION")"
+CRON_SECRET_VALUE="$(access_secret_value "$CRON_SECRET_NAME" "$CRON_SECRET_VERSION")"
+SMTP_PASSWORD_SECRET_VALUE=""
 if [[ "$EMAIL_DELIVERY_MODE" == "smtp" ]]; then
-  SECRET_MAPPINGS+=",SMTP_PASSWORD=${SMTP_SECRET_NAME}:${SMTP_SECRET_VERSION}"
+  SMTP_PASSWORD_SECRET_VALUE="$(access_secret_value "$SMTP_SECRET_NAME" "$SMTP_SECRET_VERSION")"
 fi
+OPENAI_SECRET_VALUE=""
 if [[ "$HAS_OPENAI_SECRET" == "true" ]]; then
-  gcloud secrets add-iam-policy-binding "$OPENAI_SECRET_NAME" \
-    --member="serviceAccount:${RUNTIME_SA_EMAIL}" \
-    --role="roles/secretmanager.secretAccessor" \
-    --project "$PROJECT_ID" \
-    --quiet >/dev/null
-  SECRET_MAPPINGS+=",OPENAI_API_KEY=${OPENAI_SECRET_NAME}:${OPENAI_SECRET_VERSION}"
+  OPENAI_SECRET_VALUE="$(access_secret_value "$OPENAI_SECRET_NAME" "$OPENAI_SECRET_VERSION")"
 fi
 
-ENV_VARS="ENVIRONMENT=production,STORAGE_BACKEND=firestore,GOOGLE_CLOUD_PROJECT=${PROJECT_ID},SESSION_COOKIE_NAME=__session,LEGACY_SESSION_COOKIE_NAME=ai_advantage_session,CSRF_COOKIE_NAME=ai_advantage_csrf,AI_ENABLED=${HAS_OPENAI_SECRET},REALTIME_ENABLED=${HAS_OPENAI_SECRET},OPENAI_MODEL=${OPENAI_MODEL},OPENAI_REASONING_EFFORT=low,OPENAI_TIMEOUT_SECONDS=${OPENAI_TIMEOUT_SECONDS},OPENAI_MAX_RETRIES=${OPENAI_MAX_RETRIES},REALTIME_MODEL=${REALTIME_MODEL},REALTIME_VOICE=${REALTIME_VOICE},ENABLE_API_DOCS=false,LOG_LEVEL=INFO,ADMIN_EMAILS=${ADMIN_EMAILS_VALUE},EMAIL_DELIVERY_MODE=${EMAIL_DELIVERY_MODE},EMAIL_FROM=${EMAIL_FROM_VALUE},SMTP_HOST=${SMTP_HOST_VALUE},SMTP_PORT=${SMTP_PORT_VALUE},SMTP_USERNAME=${SMTP_USERNAME_VALUE},SMTP_STARTTLS=${SMTP_STARTTLS_VALUE},REQUIRE_EMAIL_VERIFICATION=${REQUIRE_EMAIL_VERIFICATION},MONTHLY_ASSESSMENT_QUOTA=${MONTHLY_ASSESSMENT_QUOTA},MONTHLY_CONSULT_QUOTA=${MONTHLY_CONSULT_QUOTA},MONTHLY_REALTIME_SESSION_QUOTA=${MONTHLY_REALTIME_SESSION_QUOTA},DAILY_GLOBAL_AI_OPERATION_LIMIT=${DAILY_GLOBAL_AI_OPERATION_LIMIT},MINIMUM_ORG_AGGREGATE_MEMBERS=${MINIMUM_ORG_AGGREGATE_MEMBERS},PUBLIC_PASSPORT_ENABLED=${PUBLIC_PASSPORT_ENABLED}"
+ENV_JSON_FILE="$(mktemp)"
+APP_YAML_FILE="$(mktemp --suffix=.yaml)"
+cleanup() {
+  rm -f "$ENV_JSON_FILE" "$APP_YAML_FILE"
+}
+trap cleanup EXIT
 
-echo "Building from the included Dockerfile and deploying to Cloud Run..."
-gcloud run deploy "$SERVICE_NAME" \
-  --source=. \
-  --build-service-account="projects/${PROJECT_ID}/serviceAccounts/${BUILD_SA_EMAIL}" \
+export PROJECT_ID
+export PUBLIC_BASE_URL_VALUE
+export SESSION_SECRET_VALUE
+export CRON_SECRET_VALUE
+export SMTP_PASSWORD_SECRET_VALUE
+export OPENAI_SECRET_VALUE
+export HAS_OPENAI_SECRET
+export ADMIN_EMAILS_VALUE
+export EMAIL_DELIVERY_MODE
+export EMAIL_FROM_VALUE
+export SMTP_HOST_VALUE
+export SMTP_PORT_VALUE
+export SMTP_USERNAME_VALUE
+export SMTP_STARTTLS_VALUE
+export REQUIRE_EMAIL_VERIFICATION
+export MONTHLY_ASSESSMENT_QUOTA
+export MONTHLY_CONSULT_QUOTA
+export MONTHLY_REALTIME_SESSION_QUOTA
+export DAILY_GLOBAL_AI_OPERATION_LIMIT
+export MINIMUM_ORG_AGGREGATE_MEMBERS
+export PUBLIC_PASSPORT_ENABLED
+export OPENAI_MODEL
+export OPENAI_TIMEOUT_SECONDS
+export OPENAI_MAX_RETRIES
+export REALTIME_MODEL
+export REALTIME_VOICE
+
+python3 - "$ENV_JSON_FILE" <<'PY'
+from __future__ import annotations
+
+import json
+import os
+import sys
+from pathlib import Path
+
+payload = {
+    "ENVIRONMENT": "production",
+    "STORAGE_BACKEND": "firestore",
+    "GOOGLE_CLOUD_PROJECT": os.environ["PROJECT_ID"],
+    "SESSION_COOKIE_NAME": "__session",
+    "LEGACY_SESSION_COOKIE_NAME": "ai_advantage_session",
+    "CSRF_COOKIE_NAME": "ai_advantage_csrf",
+    "SESSION_SECRET": os.environ["SESSION_SECRET_VALUE"],
+    "CRON_SECRET": os.environ["CRON_SECRET_VALUE"],
+    "AI_ENABLED": "true" if os.environ["HAS_OPENAI_SECRET"] == "true" else "false",
+    "REALTIME_ENABLED": "true" if os.environ["HAS_OPENAI_SECRET"] == "true" else "false",
+    "OPENAI_MODEL": os.environ["OPENAI_MODEL"],
+    "OPENAI_REASONING_EFFORT": "low",
+    "OPENAI_TIMEOUT_SECONDS": os.environ["OPENAI_TIMEOUT_SECONDS"],
+    "OPENAI_MAX_RETRIES": os.environ["OPENAI_MAX_RETRIES"],
+    "REALTIME_MODEL": os.environ["REALTIME_MODEL"],
+    "REALTIME_VOICE": os.environ["REALTIME_VOICE"],
+    "ENABLE_API_DOCS": "false",
+    "LOG_LEVEL": "INFO",
+    "ADMIN_EMAILS": os.environ["ADMIN_EMAILS_VALUE"],
+    "EMAIL_DELIVERY_MODE": os.environ["EMAIL_DELIVERY_MODE"],
+    "EMAIL_FROM": os.environ["EMAIL_FROM_VALUE"],
+    "SMTP_HOST": os.environ["SMTP_HOST_VALUE"],
+    "SMTP_PORT": os.environ["SMTP_PORT_VALUE"],
+    "SMTP_USERNAME": os.environ["SMTP_USERNAME_VALUE"],
+    "SMTP_STARTTLS": os.environ["SMTP_STARTTLS_VALUE"],
+    "REQUIRE_EMAIL_VERIFICATION": os.environ["REQUIRE_EMAIL_VERIFICATION"],
+    "MONTHLY_ASSESSMENT_QUOTA": os.environ["MONTHLY_ASSESSMENT_QUOTA"],
+    "MONTHLY_CONSULT_QUOTA": os.environ["MONTHLY_CONSULT_QUOTA"],
+    "MONTHLY_REALTIME_SESSION_QUOTA": os.environ["MONTHLY_REALTIME_SESSION_QUOTA"],
+    "DAILY_GLOBAL_AI_OPERATION_LIMIT": os.environ["DAILY_GLOBAL_AI_OPERATION_LIMIT"],
+    "MINIMUM_ORG_AGGREGATE_MEMBERS": os.environ["MINIMUM_ORG_AGGREGATE_MEMBERS"],
+    "PUBLIC_PASSPORT_ENABLED": os.environ["PUBLIC_PASSPORT_ENABLED"],
+    "PUBLIC_BASE_URL": os.environ["PUBLIC_BASE_URL_VALUE"],
+}
+if os.environ["SMTP_PASSWORD_SECRET_VALUE"]:
+    payload["SMTP_PASSWORD"] = os.environ["SMTP_PASSWORD_SECRET_VALUE"]
+if os.environ["OPENAI_SECRET_VALUE"]:
+    payload["OPENAI_API_KEY"] = os.environ["OPENAI_SECRET_VALUE"]
+Path(sys.argv[1]).write_text(json.dumps(payload, indent=2, sort_keys=True), encoding="utf-8")
+PY
+
+python3 scripts/app_engine_config.py render \
+  --output "$APP_YAML_FILE" \
+  --service-account "$RUNTIME_SA_EMAIL" \
+  --max-instances "$MAX_INSTANCES" \
+  --env-json "$ENV_JSON_FILE"
+
+echo "Deploying the generated App Engine configuration..."
+gcloud app deploy "$APP_YAML_FILE" \
   --project="$PROJECT_ID" \
-  --region="$REGION" \
-  --platform=managed \
-  --allow-unauthenticated \
-  --service-account="$RUNTIME_SA_EMAIL" \
-  --execution-environment=gen2 \
-  --port=8080 \
-  --cpu=1 \
-  --memory=1Gi \
-  --concurrency="$CONCURRENCY" \
-  --min-instances=0 \
-  --max-instances="$MAX_INSTANCES" \
-  --timeout=300 \
-  --set-env-vars="$ENV_VARS" \
-  --set-secrets="$SECRET_MAPPINGS" \
   --quiet
-
-SERVICE_URL="$(gcloud run services describe "$SERVICE_NAME" --project "$PROJECT_ID" --region "$REGION" --format='value(status.url)')"
-
-# Use the canonical service URL for verification, reset and public-passport links.
-gcloud run services update "$SERVICE_NAME" \
-  --project="$PROJECT_ID" \
-  --region="$REGION" \
-  --update-env-vars="PUBLIC_BASE_URL=${SERVICE_URL}" \
-  --quiet >/dev/null
 
 if [[ "$ENABLE_SCHEDULER" == "true" ]]; then
   echo "Configuring the daily career-intelligence expiry job..."
-  # Secret payload access is required only by the human/script creating the job.
-  # Existing jobs keep working across redeployments because this secret is stable.
-  if ! CRON_SECRET_VALUE="$(gcloud secrets versions access "$CRON_SECRET_VERSION" \
-    --secret="$CRON_SECRET_NAME" --project="$PROJECT_ID" 2>/dev/null)"; then
-    echo "Granting the active deployer access to the scheduler credential..."
-    gcloud secrets add-iam-policy-binding "$CRON_SECRET_NAME" \
-      --member="$ACTIVE_MEMBER" \
-      --role="roles/secretmanager.secretAccessor" \
-      --project="$PROJECT_ID" \
-      --quiet >/dev/null
-    CRON_SECRET_VALUE="$(gcloud secrets versions access "$CRON_SECRET_VERSION" \
-      --secret="$CRON_SECRET_NAME" --project="$PROJECT_ID")"
-  fi
   SCHEDULER_ARGS=(
     --project="$PROJECT_ID"
     --location="$SCHEDULER_LOCATION"
@@ -423,23 +470,25 @@ if [[ "$ENABLE_SCHEDULER" == "true" ]]; then
   if gcloud scheduler jobs describe "$SCHEDULER_JOB_NAME" --project="$PROJECT_ID" --location="$SCHEDULER_LOCATION" >/dev/null 2>&1; then
     if ! gcloud scheduler jobs update http "$SCHEDULER_JOB_NAME" "${SCHEDULER_ARGS[@]}" \
       --update-headers="X-Cron-Secret=${CRON_SECRET_VALUE},Content-Type=application/json" >/dev/null; then
-      echo "Warning: Cloud Run is deployed, but the existing Scheduler job could not be updated." >&2
+      echo "Warning: App Engine is deployed, but the existing Scheduler job could not be updated." >&2
     fi
   else
     if ! gcloud scheduler jobs create http "$SCHEDULER_JOB_NAME" "${SCHEDULER_ARGS[@]}" \
       --headers="X-Cron-Secret=${CRON_SECRET_VALUE},Content-Type=application/json" >/dev/null; then
-      echo "Warning: Cloud Run is deployed, but the Scheduler job could not be created." >&2
+      echo "Warning: App Engine is deployed, but the Scheduler job could not be created." >&2
     fi
   fi
-  unset CRON_SECRET_VALUE
 fi
 
 echo "Running health and platform checks..."
 for attempt in 1 2 3 4 5 6; do
   HEALTH="$(curl --fail --silent --show-error "$SERVICE_URL/api/health" 2>/dev/null || true)"
+  READY="$(curl --fail --silent --show-error "$SERVICE_URL/readyz" 2>/dev/null || true)"
   PLATFORM="$(curl --fail --silent --show-error "$SERVICE_URL/api/platform" 2>/dev/null || true)"
   PDF_STATUS="$(curl --silent --output /dev/null --write-out '%{http_code}' "$SERVICE_URL/presentation.pdf" 2>/dev/null || true)"
-  if [[ "$HEALTH" == *'"ok":true'* && "$HEALTH" == *'"version":"3.0.4"'* && "$HEALTH" == *'"presentation_pdf":true'* && "$PLATFORM" == *'"modules"'* && "$PDF_STATUS" == "200" ]]; then
+  ROBOTS_STATUS="$(curl --silent --output /dev/null --write-out '%{http_code}' "$SERVICE_URL/robots.txt" 2>/dev/null || true)"
+  SITEMAP_STATUS="$(curl --silent --output /dev/null --write-out '%{http_code}' "$SERVICE_URL/sitemap.xml" 2>/dev/null || true)"
+  if [[ "$HEALTH" == *'"ok":true'* && "$HEALTH" == *'"version":"3.0.4"'* && "$HEALTH" == *'"presentation_pdf":true'* && "$READY" == *'"ok":true'* && "$PLATFORM" == *'"modules"'* && "$PDF_STATUS" == "200" && "$ROBOTS_STATUS" == "200" && "$SITEMAP_STATUS" == "200" ]]; then
     if [[ "$EMAIL_DELIVERY_MODE" == "smtp" && "$HEALTH" != *'"password_reset_enabled":true'* ]]; then
       sleep $((attempt * 2))
       continue
@@ -474,5 +523,5 @@ done
 
 echo "Deployment finished, but the final checks did not pass." >&2
 echo "Inspect logs with:" >&2
-echo "gcloud run services logs read $SERVICE_NAME --region=$REGION --project=$PROJECT_ID --limit=100" >&2
+echo "gcloud app logs read --service=$APP_ENGINE_SERVICE --project=$PROJECT_ID --limit=100" >&2
 exit 1

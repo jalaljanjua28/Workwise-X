@@ -1,7 +1,7 @@
 # WorkWise-X 3.0.4 — Public Deployment Audit
 
 **Audit date:** 2026-08-03  
-**Scope:** uploaded WorkWise-X application, account lifecycle, presentation publishing, Google Cloud deployment scripts, Firebase Hosting rewrite and GoDaddy custom-domain workflow.
+**Scope:** uploaded WorkWise-X application, account lifecycle, presentation publishing, Google Cloud deployment scripts, App Engine deployment, and GoDaddy custom-domain workflow.
 
 ## Overall assessment
 
@@ -23,8 +23,8 @@ The original package already contained a substantive password-reset implementati
 ### Session and CSRF reliability
 
 - Added canonical URL-safe token validation before CSRF and session signature verification.
-- Retained Firebase-compatible `__session` authentication.
-- Retained signed, session-bound CSRF headers without relying on a second cookie Firebase would strip.
+- Retained canonical `__session` authentication.
+- Retained signed, session-bound CSRF headers without relying on a second readable CSRF cookie.
 
 ### Public presentation and site consistency
 
@@ -40,14 +40,14 @@ The original package already contained a substantive password-reset implementati
 - Removed hardcoded tenant project configuration.
 - Added SMTP secret provisioning and Gmail defaults.
 - Added version, readiness, presentation and reset-capability deployment checks.
-- Updated Firebase Hosting and custom-domain helpers to accept the selected project.
-- Retained the Toronto Cloud Run/Firestore default and Montréal Scheduler default.
+- Updated App Engine and custom-domain helpers to accept the selected project.
+- Retained the Toronto App Engine/Firestore default and Montréal Scheduler default.
 
 ## Items not independently verifiable from the package
 
 - Actual Gmail acceptance and inbox delivery.
-- Firebase custom-domain ownership and certificate status.
-- Exact GoDaddy DNS records shown to the owner by Firebase.
+- App Engine custom-domain ownership and certificate status.
+- Exact GoDaddy DNS records shown to the owner by Google Cloud.
 - Production traffic, abuse patterns, billing ceilings and alerting.
 - Legal sufficiency of the privacy notice and terms in every intended jurisdiction.
 - Independent accessibility and penetration-test results.

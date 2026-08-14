@@ -21,7 +21,7 @@ _KIND = re.compile(r"^[a-z][a-z0-9_]{1,50}$")
 
 
 class FirestoreStorage(Storage):
-    """Firestore-backed persistence for Cloud Run.
+    """Firestore-backed persistence for App Engine and other stateless runtimes.
 
     Platform records are kept in separate collections with normalized owner and
     organization fields. This avoids requiring a large set of composite indexes

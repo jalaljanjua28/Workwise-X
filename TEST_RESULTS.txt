@@ -7,7 +7,7 @@ SCOPE
 This release preserves the existing WorkWise-X product purpose and platform modules:
 helping professionals turn AI anxiety into a practical, evidence-based adaptation plan.
 The review focused on correctness, consistency, reliability, password recovery,
-presentation access, Firebase/Cloud Run compatibility, and public-deployment safety.
+presentation access, App Engine compatibility, and public-deployment safety.
 
 FINAL AUTOMATED RESULTS
 
@@ -18,7 +18,7 @@ FINAL AUTOMATED RESULTS
    Coverage includes:
    - assessment and deterministic planning behavior;
    - account registration, authentication and deletion;
-   - Firebase-compatible `__session` authentication;
+   - canonical `__session` authentication;
    - canonical CSRF/session token validation and tamper rejection;
    - email-verification and password-reset token handling;
    - atomic one-time token claiming;
@@ -47,8 +47,8 @@ FINAL AUTOMATED RESULTS
    - Firestore Native configuration;
    - Secret Manager values and IAM access;
    - Gmail/SMTP password secret mapping without command-line disclosure;
-   - Cloud Run source deployment using the included Dockerfile;
-   - instance/concurrency guardrails and required environment variables;
+   - App Engine deployment using the included custom runtime and Dockerfile;
+   - instance guardrails and required environment variables;
    - Cloud Scheduler create/update behavior;
    - post-deployment health, readiness and presentation checks.
 
@@ -105,16 +105,16 @@ PUBLIC-RELEASE IMPROVEMENTS VERIFIED
 - Successful password changes revoke existing sessions and invalidate other reset links.
 - SMTP credentials are stored in Google Secret Manager and are not placed in the ZIP.
 - SMTP errors are recorded operationally while the public response remains generic.
-- Firebase Hosting compatibility through the `__session` cookie contract.
+- App Engine compatibility through the canonical `__session` cookie contract.
 - Public `/presentation.pdf` route plus main-page, header and footer presentation links.
 - Editable PowerPoint source retained under docs/presentation-source.
 - `/api/health` and `/readyz` deployment/readiness checks.
 - Privacy and Terms pages, canonical/social metadata, social preview, robots.txt and sitemap.
-- Generic Firebase/GoDaddy helpers without a hard-coded prior Google Cloud project.
+- Generic App Engine/GoDaddy helpers without a hard-coded prior Google Cloud project.
 
 LIVE CHECKS STILL REQUIRED BY THE OWNER
 
-The package was not deployed into the owner's Google Cloud, Firebase, Gmail or GoDaddy
+The package was not deployed into the owner's Google Cloud, Gmail or GoDaddy
 accounts from this environment. Before broad publicity, complete these external checks:
 
 1. Deploy to the intended Google Cloud project and verify `/api/health`, `/readyz`,
@@ -123,9 +123,8 @@ accounts from this environment. Before broad publicity, complete these external 
    at least two real mail providers; check inbox and spam placement.
 3. Verify that one reset link works once, reused links fail, earlier reset links fail
    after a successful reset, old sessions are logged out and the old password fails.
-4. Deploy Firebase Hosting, connect workwise-x.com, and confirm DNS/TLS is Connected.
-5. Run the supplied Firebase cookie smoke test against both the Firebase URL and the
-   custom domain.
+4. Map App Engine to workwise-x.com and confirm DNS/TLS is connected.
+5. Confirm the `__session` cookie and custom domain both work after the final public deployment.
 6. Configure Cloud Billing budgets/alerts, monitoring, backups and an operational
    process for failed-email outbox records.
 7. Obtain jurisdiction-appropriate legal/privacy review, accessibility testing and
@@ -136,7 +135,7 @@ accounts from this environment. Before broad publicity, complete these external 
 
 CONCLUSION
 
-V3.0.4 is a validated public-deployment candidate for Google Cloud Run, Firebase Hosting
+V3.0.4 is a validated public-deployment candidate for Google Cloud App Engine
 and a GoDaddy-managed custom domain. The local test, browser, package, deployment-simulation
 and PDF-preflight checks pass. Final production acceptance remains dependent on the live
 SMTP, cloud-resource, DNS/TLS and operational checks listed above.

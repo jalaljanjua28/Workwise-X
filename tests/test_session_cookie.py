@@ -35,7 +35,7 @@ def headers(token: str) -> dict[str, str]:
     return {"X-CSRF-Token": token}
 
 
-def test_firebase_uses_only_the_forwarded_session_cookie(
+def test_uses_only_the_canonical_session_cookie(
     client: TestClient,
     profile_payload: dict,
 ) -> None:
@@ -49,8 +49,8 @@ def test_firebase_uses_only_the_forwarded_session_cookie(
     registration = client.post(
         "/api/auth/register",
         json={
-            "name": "Firebase User",
-            "email": "firebase@example.com",
+            "name": "Session Cookie User",
+            "email": "session-cookie@example.com",
             "password": "StrongPass!23",
         },
         headers=headers(guest_csrf),
@@ -73,14 +73,14 @@ def test_firebase_uses_only_the_forwarded_session_cookie(
     assert rejected_session.json()["user"] is None
     client.cookies.set("__session", valid_session_cookie)
 
-    # This is the cookie set Firebase Hosting permits to reach Cloud Run.
+    # Keep only the canonical authenticated browser session cookie.
     for cookie_name in list(client.cookies.keys()):
         if cookie_name != "__session":
             del client.cookies[cookie_name]
 
     signed_in_session = client.get("/api/session")
     assert signed_in_session.status_code == 200
-    assert signed_in_session.json()["user"]["email"] == "firebase@example.com"
+    assert signed_in_session.json()["user"]["email"] == "session-cookie@example.com"
     signed_in_csrf = signed_in_session.json()["csrf_token"]
 
     assessment = client.post(

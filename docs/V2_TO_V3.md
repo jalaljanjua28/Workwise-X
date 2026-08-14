@@ -1,6 +1,6 @@
 # Upgrading from V2 to V3
 
-V3 is designed to deploy over the V2 Cloud Run service and default Firestore database without a destructive migration command.
+V3 is designed to deploy over the V2 hosted service and default Firestore database without a destructive migration command.
 
 ## Preserved interfaces
 

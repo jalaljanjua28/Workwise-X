@@ -33,7 +33,8 @@ class Settings(BaseSettings):
     google_cloud_project: str | None = None
 
     session_secret: str = "change-me-for-production"
-    # Firebase Hosting forwards only the specially named __session cookie to Cloud Run.
+    # Retain the canonical __session name so browser cookies remain stable across
+    # deployment targets and prior public releases.
     session_cookie_name: str = "__session"
     legacy_session_cookie_name: str = "ai_advantage_session"
     session_max_age_seconds: int = Field(default=60 * 60 * 24 * 30, ge=300, le=60 * 60 * 24 * 365)
@@ -154,6 +155,10 @@ class Settings(BaseSettings):
     def data_dir(self) -> Path:
         return Path(__file__).resolve().parent / "data"
 
+    @cached_property
+    def public_site_dir(self) -> Path:
+        return self.project_root / "public-site"
+
     @property
     def secure_cookies(self) -> bool:
         return self.environment == "production"
@@ -208,7 +213,7 @@ class Settings(BaseSettings):
             )
         if self.environment == "production" and not self.public_base_url:
             logging.getLogger(__name__).warning(
-                "PUBLIC_BASE_URL is not set; account links will use the request host. Set the final Firebase/custom-domain origin for public deployment."
+                "PUBLIC_BASE_URL is not set; account links will use the request host. Set the final App Engine or custom-domain origin for public deployment."
             )
         if self.environment == "production" and self.email_delivery_mode == "console":
             logging.getLogger(__name__).warning(

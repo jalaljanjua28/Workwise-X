@@ -1,4 +1,4 @@
-# WorkWise-X public deployment: Cloud Run, Firebase Hosting and GoDaddy
+# WorkWise-X public deployment: App Engine and GoDaddy
 
 This guide deploys WorkWise-X 3.0.4 without pinning the package to one Google Cloud project.
 
@@ -8,7 +8,7 @@ This guide deploys WorkWise-X 3.0.4 without pinning the package to one Google Cl
 cd ~
 unzip -o workwise-x-v3.0.4-email-reset-presentation-public-ready.zip
 cd ~/workwise-x-v3.0.4
-chmod +x deploy.sh deploy_firebase_hosting.sh set_public_domain.sh update_*.sh
+chmod +x deploy.sh set_public_domain.sh update_*.sh
 ```
 
 ## 2. Prepare Gmail password recovery
@@ -33,8 +33,8 @@ gcloud config set project "$PROJECT_ID"
 
 Default resources:
 
-- Cloud Run service: `ai-advantage-navigator`
-- Cloud Run and Firestore region: `northamerica-northeast2`
+- App Engine service: `default`
+- App Engine and Firestore region: `northamerica-northeast2`
 - Scheduler location: `northamerica-northeast1`
 - Runtime identity: `ai-advantage-runtime@PROJECT_ID.iam.gserviceaccount.com`
 - Build identity: `ai-advantage-build@PROJECT_ID.iam.gserviceaccount.com`
@@ -42,37 +42,26 @@ Default resources:
 
 The OpenAI key is optional. Leaving it blank keeps the complete deterministic planning experience while disabling live model analysis and realtime voice.
 
-## 4. Deploy Firebase Hosting
+## 4. Connect the GoDaddy domain
 
-```bash
-PUBLIC_DOMAIN="workwise-x.com" \
-./deploy_firebase_hosting.sh "$PROJECT_ID"
-```
-
-The Hosting configuration rewrites application paths to the Cloud Run service. An empty or nearly empty `firebase-public` folder is expected because the application is served by Cloud Run.
-
-Test the Firebase URL displayed by the CLI before changing DNS.
-
-## 5. Connect the GoDaddy domain
-
-In Firebase Console, open **Hosting → Add custom domain** and enter `workwise-x.com`. Firebase displays the exact verification and routing records.
+In Google Cloud Console, create an App Engine domain mapping for `workwise-x.com`. Google Cloud displays the exact verification and routing records.
 
 In GoDaddy DNS:
 
-- enter the exact Firebase records;
-- remove only records that conflict with Firebase’s explicit instructions;
+- enter the exact App Engine records;
+- remove only records that conflict with Google Cloud’s explicit instructions;
 - do not delete mail records used by Gmail or other email services;
 - allow time for verification and certificate issuance.
 
-Optionally add `www.workwise-x.com` in Firebase and configure it to redirect to the apex domain.
+Optionally add `www.workwise-x.com` and redirect it to the apex domain.
 
-When Firebase reports the domain as connected:
+When the App Engine domain mapping reports the domain as connected:
 
 ```bash
 ./set_public_domain.sh workwise-x.com "$PROJECT_ID"
 ```
 
-This updates `PUBLIC_BASE_URL`, verifies the custom domain, checks the PDF and runs the live Firebase `__session` smoke test.
+This updates `PUBLIC_BASE_URL`, verifies the custom domain, and checks the PDF plus public root files.
 
 ## 6. Verify the public deployment
 
@@ -108,9 +97,8 @@ Use a real account you control:
 Read logs:
 
 ```bash
-gcloud run services logs read ai-advantage-navigator \
+gcloud app logs read --service=default \
   --project="$PROJECT_ID" \
-  --region=northamerica-northeast2 \
   --limit=100
 ```
 

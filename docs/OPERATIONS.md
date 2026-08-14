@@ -2,7 +2,7 @@
 
 ## Daily
 
-- Review Cloud Run errors and quota-denial spikes.
+- Review App Engine errors and quota-denial spikes.
 - Inspect new consultant applications and suspicious account activity.
 - Confirm scheduled intelligence expiry executions.
 
@@ -10,7 +10,7 @@
 
 - Review feedback calibration averages and open findings.
 - Review Passport reports or abuse complaints.
-- Check usage against the global AI ceiling and Cloud Run instance limit.
+- Check usage against the global AI ceiling and App Engine instance limit.
 - Confirm learning/tool links used in active content overrides.
 
 ## Monthly
@@ -20,7 +20,7 @@
 - Review consultant qualifications, conflict disclosures and accepting-booking status.
 - Export or back up Firestore according to the deployment owner’s recovery policy.
 - Review administrator membership and disable unused accounts/sessions.
-- Rotate long-lived secrets, including the cron credential, according to organizational policy and update both Cloud Run and Scheduler together.
+- Rotate long-lived secrets, including the cron credential, according to organizational policy and redeploy App Engine with the updated configuration.
 
 ## Incident controls
 
@@ -37,7 +37,7 @@ The package emits structured-enough application logs and audit records, but it d
 
 ## Configuration guardrails
 
-The deployment helpers validate numeric scaling/quota inputs before calling Google Cloud. Cloud Run maximum instances and concurrency must be at least one, organization aggregates require at least two members, and mandatory email verification cannot be enabled while email delivery is disabled. Initial deployment supports disabled or console email; use `update_email_settings.sh` to configure SMTP and store its password in Secret Manager.
+The deployment helpers validate numeric scaling/quota inputs before calling Google Cloud. App Engine maximum instances must be at least one, organization aggregates require at least two members, and mandatory email verification cannot be enabled while email delivery is disabled. Use `update_email_settings.sh` to configure SMTP and store its password in Secret Manager.
 
 ## Public password-recovery operations
 

@@ -10,7 +10,7 @@ from app.storage.base import Storage
 
 
 class QuotaService:
-    """Durable user and global operation ceilings shared across Cloud Run instances."""
+    """Durable user and global operation ceilings shared across stateless instances."""
 
     def __init__(self, settings: Settings, storage: Storage) -> None:
         self.settings = settings

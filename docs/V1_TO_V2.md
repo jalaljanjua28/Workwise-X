@@ -1,6 +1,6 @@
 # Upgrading from V1 to V2
 
-V2 is designed to deploy over the V1 Cloud Run service and reuse its Firestore data without a destructive migration.
+V2 is designed to deploy over the V1 hosted service and reuse its Firestore data without a destructive migration.
 
 ## Compatibility provided
 
@@ -18,7 +18,7 @@ From the V2 folder, use the same project, service and runtime service-account na
 ./deploy.sh YOUR_GOOGLE_CLOUD_PROJECT_ID
 ```
 
-By default the service name remains `ai-advantage-navigator`, so Cloud Run creates a new revision and moves traffic after the deployment succeeds.
+By default the service name remains `ai-advantage-navigator`, so the hosted deployment creates a new revision and moves traffic after the deployment succeeds.
 
 Before a production upgrade, export Firestore or create an appropriate backup under your organization’s recovery policy. Test the upgrade in a separate project when the existing deployment contains important user data.
 

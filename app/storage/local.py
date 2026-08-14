@@ -28,8 +28,9 @@ def _utc_text(value: datetime) -> str:
 class LocalStorage(Storage):
     """SQLite storage for local development and automated tests.
 
-    Cloud Run uses Firestore because its local filesystem is ephemeral. Schema
-    upgrades are additive so V1/V2 local databases can be opened by V3.
+    Production uses Firestore because the application runs on stateless
+    instances. Schema upgrades are additive so V1/V2 local databases can be
+    opened by V3.
     """
 
     def __init__(self, db_path: str) -> None:

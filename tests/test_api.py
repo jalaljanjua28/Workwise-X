@@ -56,6 +56,15 @@ def test_health_catalog_and_security_headers(client: TestClient) -> None:
     assert presentation.content.startswith(b"%PDF")
     assert len(presentation.content) > 10_000
 
+    robots = client.get("/robots.txt")
+    assert robots.status_code == 200
+    assert "Sitemap: https://workwise-x.com/sitemap.xml" in robots.text
+
+    sitemap = client.get("/sitemap.xml")
+    assert sitemap.status_code == 200
+    assert sitemap.headers["content-type"].startswith("application/xml")
+    assert "https://workwise-x.com/" in sitemap.text
+
     catalog = client.get("/api/catalog")
     assert catalog.status_code == 200
     payload = catalog.json()

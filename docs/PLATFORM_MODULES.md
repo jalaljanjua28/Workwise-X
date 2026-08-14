@@ -8,7 +8,7 @@ Account registration records terms, privacy and professional-data consent versio
 
 Administrators are resolved from `ADMIN_EMAILS`, not from a user-supplied registration field. They can review consultants, disable accounts, publish catalog overrides, publish dated intelligence, inspect aggregate calibration and read audit events.
 
-Quotas are persisted so multiple Cloud Run instances share the same accounting. Identity and global counters are committed in one storage transaction, avoiding a partial charge when one ceiling fails. In-memory fixed-window limits still protect burst-prone authentication and model endpoints.
+Quotas are persisted so multiple App Engine instances share the same accounting. Identity and global counters are committed in one storage transaction, avoiding a partial charge when one ceiling fails. In-memory fixed-window limits still protect burst-prone authentication and model endpoints.
 
 ## 2. AI Skill Passport
 

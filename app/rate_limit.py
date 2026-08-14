@@ -14,7 +14,7 @@ class _Window:
 
 
 class FixedWindowRateLimiter:
-    """Small in-memory rate limiter suitable as a lightweight Cloud Run abuse brake.
+    """Small in-memory rate limiter suitable as a lightweight instance-local abuse brake.
 
     Limits apply per container instance. For strict global enforcement, replace
     this class with Memorystore/Redis or API Gateway quotas in a later version.

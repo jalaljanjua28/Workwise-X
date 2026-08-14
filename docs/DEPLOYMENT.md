@@ -1,14 +1,14 @@
 # Google Cloud deployment contract
 
-WorkWise-X deploys as a FastAPI container on Cloud Run, with Firestore Native persistence, Secret Manager credentials, Cloud Scheduler maintenance and Firebase Hosting in front of the service.
+WorkWise-X deploys as a FastAPI custom runtime on App Engine, with Firestore Native persistence, Secret Manager-backed configuration, and Cloud Scheduler maintenance.
 
 ## Defaults
 
-- Service: `ai-advantage-navigator`
-- Cloud Run / Firestore: `northamerica-northeast2`
+- Service: `default`
+- App Engine / Firestore: `northamerica-northeast2`
 - Scheduler: `northamerica-northeast1`
 - Public domain target: `workwise-x.com`
-- Firebase-compatible session cookie: `__session`
+- Canonical session cookie: `__session`
 - Maximum instances: 3
 - OpenAI: optional
 - SMTP: enabled by the main public-deployment flow unless explicitly disabled
@@ -17,7 +17,6 @@ WorkWise-X deploys as a FastAPI container on Cloud Run, with Firestore Native pe
 
 ```bash
 ./deploy.sh PROJECT_ID
-PUBLIC_DOMAIN="workwise-x.com" ./deploy_firebase_hosting.sh PROJECT_ID
 ./set_public_domain.sh workwise-x.com PROJECT_ID
 ```
 
@@ -28,6 +27,7 @@ The scripts are designed to be rerun. Existing service accounts, Firestore data 
 - `/api/health`: application version, storage, AI mode, realtime mode, password-reset capability and presentation presence.
 - `/readyz`: durable storage readiness.
 - `/presentation.pdf`: public PDF presentation.
+- `/robots.txt` and `/sitemap.xml`: public crawl metadata served directly by the app.
 
 ## No-key mode
 
@@ -35,13 +35,12 @@ Without an OpenAI key, deterministic assessments and the retained platform modul
 
 ## SMTP
 
-The primary deployment prompts for an SMTP account and App Password. The password is stored in Secret Manager. `update_email_settings.sh` can rotate or correct the configuration later.
+The primary deployment prompts for an SMTP account and App Password. The password is stored in Secret Manager and rendered into the deployed App Engine configuration at deploy time. `update_email_settings.sh` can rotate or correct the configuration later.
 
 ## Logs
 
 ```bash
-gcloud run services logs read ai-advantage-navigator \
+gcloud app logs read --service=default \
   --project=PROJECT_ID \
-  --region=northamerica-northeast2 \
   --limit=100
 ```

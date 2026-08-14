@@ -2,12 +2,14 @@
 """Exercise deploy.sh end to end with deterministic fake gcloud and curl CLIs.
 
 This does not replace a real Google Cloud deployment. It verifies shell control flow,
-required service configuration, source-deploy arguments, Scheduler configuration and
-post-deploy health checks without needing credentials or creating cloud resources.
+required service configuration, App Engine deployment arguments, Scheduler
+configuration and post-deploy health checks without needing credentials or creating
+cloud resources.
 """
 from __future__ import annotations
 
 import os
+import shutil
 import subprocess
 import tempfile
 from pathlib import Path
@@ -52,8 +54,12 @@ if [[ "${1:-}" == "secrets" && "${2:-}" == "versions" && "${3:-}" == "access" ]]
   exit 0
 fi
 
-if [[ "${1:-}" == "run" && "${2:-}" == "services" && "${3:-}" == "describe" ]]; then
-  echo "https://ai-advantage-navigator-mock.a.run.app"
+if [[ "${1:-}" == "app" && "${2:-}" == "describe" ]]; then
+  if [[ "$*" == *"value(defaultHostname)"* ]]; then
+    echo "mock-project-123.northamerica-northeast2.r.appspot.com"
+  else
+    echo "{}"
+  fi
   exit 0
 fi
 
@@ -78,7 +84,19 @@ if [[ "$joined" == *"/api/platform"* ]]; then
   printf '%s' '{"version":"3.0.4","modules":["passport","labs","consultants","organizations","intelligence","administration"]}'
   exit 0
 fi
+if [[ "$joined" == *"/readyz"* ]]; then
+  printf '%s' '{"ok":true,"storage":"firestore"}'
+  exit 0
+fi
 if [[ "$joined" == *"/presentation.pdf"* ]]; then
+  printf '%s' '200'
+  exit 0
+fi
+if [[ "$joined" == *"/robots.txt"* ]]; then
+  printf '%s' '200'
+  exit 0
+fi
+if [[ "$joined" == *"/sitemap.xml"* ]]; then
   printf '%s' '200'
   exit 0
 fi
@@ -94,6 +112,10 @@ def fail(message: str, completed: subprocess.CompletedProcess[str] | None = None
 
 
 def main() -> None:
+    bash = shutil.which("bash")
+    if not bash:
+        print("Deployment smoke skipped: bash is not available in this environment.")
+        return
     with tempfile.TemporaryDirectory(prefix="ai-advantage-deploy-smoke-") as temporary:
         root = Path(temporary)
         bin_dir = root / "bin"
@@ -122,7 +144,7 @@ def main() -> None:
         env.pop("OPENAI_API_KEY", None)
 
         completed = subprocess.run(
-            ["bash", "deploy.sh", "mock-project-123"],
+            [bash, "deploy.sh", "mock-project-123"],
             cwd=ROOT,
             env=env,
             text=True,
@@ -136,7 +158,7 @@ def main() -> None:
         combined = completed.stdout + completed.stderr
         required_output = (
             "Deploying WorkWise-X V3.0.4",
-            "Deployment complete: https://ai-advantage-navigator-mock.a.run.app",
+            "Deployment complete: https://mock-project-123.northamerica-northeast2.r.appspot.com",
             "Password-reset email is enabled through smtp.gmail.com.",
             "Built-in planning mode is enabled",
         )
@@ -149,19 +171,11 @@ def main() -> None:
             "services enable",
             "firestore databases create",
             "--location=northamerica-northeast2",
-            "run deploy ai-advantage-navigator",
-            "--source=.",
-            "--build-service-account=projects/mock-project-123/serviceAccounts/ai-advantage-build@mock-project-123.iam.gserviceaccount.com",
-            "--service-account=ai-advantage-runtime@mock-project-123.iam.gserviceaccount.com",
-            "--max-instances=3",
-            "AI_ENABLED=false",
-            "REALTIME_ENABLED=false",
-            "EMAIL_DELIVERY_MODE=smtp",
-            "SMTP_HOST=smtp.gmail.com",
-            "SMTP_USERNAME=sender@example.com",
-            "SMTP_PASSWORD=ai-advantage-smtp-password:1",
-            "run services update ai-advantage-navigator",
-            "PUBLIC_BASE_URL=https://ai-advantage-navigator-mock.a.run.app",
+            "app deploy",
+            "app describe",
+            "secrets versions access 1 --secret=ai-advantage-session-secret",
+            "secrets versions access 1 --secret=ai-advantage-cron-secret",
+            "secrets versions access 1 --secret=ai-advantage-smtp-password",
             "scheduler jobs create http ai-advantage-intelligence-expiry",
             "--location=northamerica-northeast1",
             "/api/cron/intelligence/expire",
@@ -182,7 +196,7 @@ def main() -> None:
         update_env = dict(env)
         update_env["MOCK_SCHEDULER_EXISTS"] = "true"
         updated = subprocess.run(
-            ["bash", "deploy.sh", "mock-project-123"],
+            [bash, "deploy.sh", "mock-project-123"],
             cwd=ROOT,
             env=update_env,
             text=True,
@@ -208,7 +222,7 @@ def main() -> None:
         invalid_env = dict(env)
         invalid_env["MAX_INSTANCES"] = "0"
         invalid = subprocess.run(
-            ["bash", "deploy.sh", "mock-project-123"],
+            [bash, "deploy.sh", "mock-project-123"],
             cwd=ROOT,
             env=invalid_env,
             text=True,
@@ -223,7 +237,7 @@ def main() -> None:
 
     print(
         "Deployment smoke passed: configuration guardrails, Firestore, Secret Manager, "
-        "Cloud Run source deploy, public URL update, Scheduler and health checks followed "
+        "App Engine deploy, public URL update, Scheduler and health checks followed "
         "the V3 contract."
     )
 

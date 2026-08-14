@@ -440,10 +440,10 @@
   },
   {
     "id": "cloud-run-python",
-    "title": "Build and Deploy a Python Service to Cloud Run",
+    "title": "Build and Deploy a Python Service to App Engine",
     "provider": "Google Cloud",
     "type": "official tutorial",
-    "url": "https://cloud.google.com/run/docs/quickstarts/build-and-deploy/deploy-python-service",
+    "url": "https://cloud.google.com/appengine/docs/flexible/python/create-app",
     "level": [
       "student",
       "junior",

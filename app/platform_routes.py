@@ -152,7 +152,7 @@ def register_platform_routes(
             return cleaned
         if not (cleaned.startswith("https://") or cleaned.startswith("http://localhost")):
             raise HTTPException(
-                status_code=status.HTTP_422_UNPROCESSABLE_CONTENT,
+                status_code=status.HTTP_422_UNPROCESSABLE_ENTITY,
                 detail="Links must use HTTPS.",
             )
         return cleaned

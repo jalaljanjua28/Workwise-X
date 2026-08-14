@@ -2,7 +2,7 @@
 
 ## Design goal
 
-The platform must remain useful without an API key, preserve V2 reports, support multiple professions, prevent invented recommendations, separate automated feedback from independent verification and scale on Cloud Run without turning every module into an isolated service.
+The platform must remain useful without an API key, preserve V2 reports, support multiple professions, prevent invented recommendations, separate automated feedback from independent verification and scale on App Engine without turning every module into an isolated service.
 
 ## Runtime layers
 
@@ -30,7 +30,7 @@ V3 entity groups include sessions, auth tokens, Passport evidence/shares, lab at
 
 ### Cloud operations
 
-Cloud Run builds from the Dockerfile and runs one Uvicorn worker per instance. Durable state is external, so instances can scale horizontally. Cloud Scheduler calls the intelligence expiry endpoint daily. Application ceilings and Cloud Run maximum instances provide separate cost controls.
+App Engine deploys the included custom runtime and runs one Uvicorn worker per instance. Durable state is external, so instances can scale horizontally. Cloud Scheduler calls the intelligence expiry endpoint daily. Application ceilings and App Engine maximum instances provide separate cost controls.
 
 ## Request flow: assessment
 
